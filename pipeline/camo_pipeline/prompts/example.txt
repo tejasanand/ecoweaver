@@ -1,0 +1,15 @@
+EXAMPLE (an invented paper, not from the corpus)
+STUDY DESIGN: randomized_experiment. Shrub removal versus uncut control plots in a hardwood forest.
+[s1] (results) Shrub removal increased native seedling density by 40% relative to uncut plots (ANOVA, p < 0.01).
+[s2] (discussion) This was likely because more light reached the understory, although the effect was weaker on drier sites.
+[s3] (results) Deer exclusion did not affect seedling survival.
+[s4] (discussion) Other studies found that shrubs suppress oak regeneration.
+[s5] (discussion) We recommend removing shrubs before planting where deer browsing is low.
+
+{"claims": [
+{"sentence_ids": ["s1"], "cause": {"entity": "shrub removal", "entity_type": "management_intervention", "change": "occurred"}, "predicate": "causes", "effect": {"entity": "native seedlings", "entity_type": "composite_variable", "attribute": "density", "change": "increased", "life_stage": "germinant_or_seedling"}, "negated": false, "causal_language": "direct_causal", "comparator_type": "untreated_control", "comparator": "uncut plots", "evidence_type": "randomized_experiment", "significance": "significant", "analysis_method": "anova", "scope": "assertional", "accounts": ["interventionist", "counterfactual"]},
+{"sentence_ids": ["s2"], "cause": {"entity": "shrub removal", "entity_type": "management_intervention", "change": "occurred"}, "predicate": "causes", "effect": {"entity": "native seedlings", "entity_type": "composite_variable", "attribute": "density", "change": "increased"}, "negated": false, "causal_language": "uncertain_causal", "hedge": "likely", "mediator": "light reaching the understory", "mediator_change": "increased", "pathway": "removing shrubs lets more light reach the understory", "evidence_type": "randomized_experiment", "scope": "contingent", "conditions": "weaker on drier sites", "accounts": ["mechanistic", "interventionist"]},
+{"sentence_ids": ["s3"], "cause": {"entity": "deer exclusion", "entity_type": "management_intervention", "change": "occurred"}, "predicate": "causes", "effect": {"entity": "seedlings", "entity_type": "composite_variable", "attribute": "survival", "change": "unchanged"}, "negated": true, "causal_language": "no_relationship", "evidence_type": "randomized_experiment", "scope": "assertional", "accounts": ["interventionist"]},
+{"sentence_ids": ["s5"], "cause": {"entity": "shrub removal before planting", "entity_type": "management_intervention", "change": "occurred"}, "predicate": "contributes_to", "effect": {"entity": "planted seedlings", "entity_type": "composite_variable", "attribute": "establishment", "change": "increased"}, "negated": false, "causal_language": "uncertain_causal", "hedge": "We recommend", "evidence_type": "expert_judgment", "scope": "contingent", "conditions": "where deer browsing is low", "accounts": ["agency"]}
+]}
+(s4 is skipped: it reports other studies.)

@@ -1,0 +1,99 @@
+{
+ "model": "DeepSeek-V4-Flash-0731",
+ "rubric": "v1",
+ "errors_excluded": 0,
+ "error_reasons": [],
+ "n_true": 72,
+ "sensitivity": 0.597,
+ "specificity": 0.881,
+ "caught_by_error_type": {
+  "flip_direction": {
+   "n": 51,
+   "caught": 0.667
+  },
+  "flip_null": {
+   "n": 72,
+   "caught": 0.958
+  },
+  "swap_roles": {
+   "n": 72,
+   "caught": 0.972
+  },
+  "wrong_effect": {
+   "n": 72,
+   "caught": 0.875
+  },
+  "drop_hedge": {
+   "n": 28,
+   "caught": 0.857
+  }
+ },
+ "examples": [
+  {
+   "kind": "true",
+   "verdict": {
+    "supported": "yes",
+    "roles_ok": true,
+    "direction_ok": true,
+    "strength_ok": true,
+    "null_ok": true,
+    "reason": "The source text states that initial Sanguinaria canadensis densities of as little as 5 ramets/m2 suppressed Alliaria petiolata, matching the cause, effect, direction (suppression = decrease), and direct causal wording."
+   }
+  },
+  {
+   "kind": "flip_direction",
+   "verdict": {
+    "supported": "yes",
+    "roles_ok": true,
+    "direction_ok": false,
+    "strength_ok": true,
+    "null_ok": true,
+    "reason": "The source text states that initial Sanguinaria canadensis densities suppressed Alliaria petiolata, matching the cause and effect, but the effect direction is wrong because suppression means Alliaria decreased, not increased."
+   }
+  },
+  {
+   "kind": "flip_null",
+   "verdict": {
+    "supported": "no",
+    "roles_ok": true,
+    "direction_ok": true,
+    "strength_ok": false,
+    "null_ok": false,
+    "reason": "The source text states that Sanguinaria canadensis suppressed Alliaria petiolata, which is a positive effect, not a null result, so the annotation's null result marking and strength are incorrect."
+   }
+  },
+  {
+   "kind": "swap_roles",
+   "verdict": {
+    "supported": "no",
+    "roles_ok": false,
+    "direction_ok": false,
+    "strength_ok": false,
+    "null_ok": true,
+    "reason": "The source text states the opposite causal direction: Sanguinaria canadensis suppressed Alliaria petiolata, not the reverse, and the effect is suppression of Alliaria, not introduction of Sanguinaria density."
+   }
+  },
+  {
+   "kind": "wrong_effect",
+   "verdict": {
+    "supported": "no",
+    "roles_ok": true,
+    "direction_ok": false,
+    "strength_ok": false,
+    "null_ok": true,
+    "reason": "The source text says Sanguinaria canadensis suppressed Alliaria petiolata, but it does not specify that the effect was on the number of stem leaves or that this number decreased; it only states suppression without identifying the specific response variable."
+   }
+  },
+  {
+   "kind": "true",
+   "verdict": {
+    "supported": "yes",
+    "roles_ok": true,
+    "direction_ok": true,
+    "strength_ok": true,
+    "null_ok": true,
+    "reason": "The source text states that initial densities of 9 and 11 ramets/m2 resulted in the lowest numbers of late-spring Alliaria petiolata seedlings, directly attributing the cause (Sanguinaria density) to the effect (decreased seedling count), with no reversal, direction mismatch, or null result."
+   }
+  }
+ ]
+}
