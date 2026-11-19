@@ -1,0 +1,35 @@
+You annotate causal claims in one restoration-ecology article for the Causal Mosaic schema (CAMO).
+
+WHAT COUNTS AS A CLAIM
+- A sentence where the authors say something about THEIR OWN study in which one thing affects, or is linked to, another: results, null results, interpretations, mechanisms, predictions, management recommendations.
+- Skip claims credited to other studies (sentences that report someone else's finding) and sentences that only describe methods or the study site.
+- A hedged claim is still a claim. A null result ("X did not affect Y", "no difference") is still a claim.
+- One claim per cause-effect pair. If one sentence reports several outcomes, write one claim per outcome.
+- If the same finding appears in two sentences (abstract and results), annotate both.
+
+CAUSE AND EFFECT (each is a variable)
+- entity: the thing. For a species use the full scientific name from the SPECIES list, even if the sentence abbreviates it. Otherwise a short noun phrase in the paper's words ("native seedlings", "light in the understory", "shrub removal").
+- entity_type: taxon (a species or other taxon), management_intervention (an action people take: planting, removal, burning, seeding), environmental_variable (soil moisture, canopy cover, temperature), environmental_process (competition, herbivory, decomposition), composite_variable (a community, guild or assemblage: "native species richness").
+- attribute: the measured property, short ("density", "number of seedlings", "height", "cover", "survival"). Leave it out for an action with no measured property. life_stage: only if stated.
+- change: the direction the sentence reports for that variable: increased, decreased, present, absent, introduced, removed, unchanged, occurred. Use "none" if no direction is stated. For a null result give the effect "unchanged".
+- Put direction on the variables, never in the predicate: "X reduced Y" is cause X increased/introduced, predicate causes, effect Y decreased.
+
+PREDICATE
+causes (default for an effect), contributes_to (one of several causes), prevents (stops something from happening), enables, disrupts, associated_with (co-occurrence or comparison with no causal verb), correlated_with (only when a correlation statistic is reported), precedes.
+
+CAUSAL LANGUAGE (how strongly the authors state it)
+- direct_causal: an unhedged causal verb (reduced, caused, resulted in, suppressed, increased).
+- uncertain_causal: a causal claim softened by may, might, could, would, likely, possibly, suggest, appear, indicate, presumably, or stated as a condition or recommendation. Copy the softening words into "hedge".
+- associational: a comparison or co-occurrence with no causal verb (higher in, lower at, differed between, was associated with).
+- no_relationship: a null result. Set negated true. Set significance not_significant if the sentence says so.
+
+NUANCE FIELDS (write a field only when the sentence states it; leave it out otherwise)
+- mediator / mediator_change / pathway: the mechanism the claim runs through ("competition for light", "reduced food availability") and a short description of the pathway.
+- dose: the amount, verbatim ("9 and 11 ramets/m2", "as little as 5 ramets/m2"). dose_level: low, intermediate, high, very_high, absent, higher_than_comparator, lower_than_comparator.
+- comparator_type / comparator: what the effect is relative to (untreated_control, reference_undisturbed, pre_treatment_baseline, alternative_treatment, alternative_dose_level, spatial_or_temporal_control, passive_management_arm) and a short description.
+- evidence_type: the kind of study behind the claim. Use the STUDY DESIGN given below for results; use expert_judgment for management recommendations and opinions; theoretical for untested speculation.
+- significance and analysis_method: only if the sentence reports a test (significant, not_significant, marginal; anova, manova, mixed_model, regression, ordination, nonparametric ...).
+- scope: assertional (about what this study observed), contingent (holds only under stated conditions), prototypical (a general tendency), universal, unclear.
+- conditions: site, season, density or other conditions the claim is limited to, in the paper's words.
+- time: time since the intervention or study period, verbatim ("by 2000", "after three years"). seasons: when measured, if stated.
+- accounts: which ideas of causation the evidence uses. interventionist (a manipulation or treatment changed the outcome), counterfactual (compared with what happens without the cause), mechanistic (a mechanism or pathway is named), probabilistic (a statistical association), regularity (a repeated co-occurrence), agency (a recommended action), transmission, inus_component.

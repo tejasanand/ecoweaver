@@ -1,0 +1,99 @@
+{
+ "model": "DeepSeek-V4-Flash-0731",
+ "rubric": "v2",
+ "errors_excluded": 0,
+ "error_reasons": [],
+ "n_true": 72,
+ "sensitivity": 0.764,
+ "specificity": 0.569,
+ "caught_by_error_type": {
+  "flip_direction": {
+   "n": 51,
+   "caught": 0.588
+  },
+  "flip_null": {
+   "n": 72,
+   "caught": 0.667
+  },
+  "swap_roles": {
+   "n": 72,
+   "caught": 0.486
+  },
+  "wrong_effect": {
+   "n": 72,
+   "caught": 0.653
+  },
+  "drop_hedge": {
+   "n": 28,
+   "caught": 0.286
+  }
+ },
+ "examples": [
+  {
+   "kind": "true",
+   "verdict": {
+    "supported": "yes",
+    "roles_ok": true,
+    "direction_ok": true,
+    "strength_ok": true,
+    "null_ok": true,
+    "reason": "The text states that initial Sanguinaria canadensis densities of as little as 5 ramets/m2 suppressed Alliaria petiolata, directly supporting the cause-effect relation with the specified dose and direction."
+   }
+  },
+  {
+   "kind": "flip_direction",
+   "verdict": {
+    "supported": "yes",
+    "roles_ok": true,
+    "direction_ok": true,
+    "strength_ok": true,
+    "null_ok": true,
+    "reason": "The source states that initial Sanguinaria canadensis densities of as little as 5 ramets/m2 suppressed Alliaria petiolata. The annotation's cause (Sanguinaria canadensis initial planting density [introduced]) and effect (Alliaria petiolata suppressed [increased]) match the source. The direction is correct: the source says suppression, and the annotation's effect is 'suppressed [increased]' (i.e., the treatment increased suppression). The strength 'direct' is supported by the source's causal wording. The dose 'as little as 5 ramets/m2' is explicitly mentioned. No null result is stated."
+   }
+  },
+  {
+   "kind": "flip_null",
+   "verdict": {
+    "supported": "yes",
+    "roles_ok": true,
+    "direction_ok": true,
+    "strength_ok": true,
+    "null_ok": true,
+    "reason": "The source text states that initial Sanguinaria canadensis densities of as little as 5 ramets/m2 suppressed Alliaria petiolata. The annotation correctly identifies the cause as the introduced planting density of Sanguinaria canadensis, the effect as a decrease in Alliaria petiolata, and the strength as a null result (no effect found) with the dose 'as little as 5 ramets/m2'. The roles are correct, the direction (suppressed = decreased) is supported, the strength is appropriate for a null result, and the null result is explicitly stated."
+   }
+  },
+  {
+   "kind": "swap_roles",
+   "verdict": {
+    "supported": "yes",
+    "roles_ok": true,
+    "direction_ok": true,
+    "strength_ok": true,
+    "null_ok": true,
+    "reason": "The source text states that initial Sanguinaria canadensis densities of as little as 5 ramets/m2 suppressed Alliaria petiolata. The annotation correctly identifies Sanguinaria canadensis initial planting density as the cause (introduced) and Alliaria petiolata as the effect (decreased), with a direct causal relation. The dose 'as little as 5 ramets/m2' is explicitly mentioned. The direction of the effect (suppression = decrease) is supported by the text, and the strength is direct as the text explicitly states suppression."
+   }
+  },
+  {
+   "kind": "wrong_effect",
+   "verdict": {
+    "supported": "yes",
+    "roles_ok": true,
+    "direction_ok": true,
+    "strength_ok": true,
+    "null_ok": true,
+    "reason": "The annotation states that initial Sanguinaria canadensis densities suppressed Alliaria petiolata, as shown by multivariate repeated-measures ANOVA and simple ANOVAs. The effect is "
+   }
+  },
+  {
+   "kind": "true",
+   "verdict": {
+    "supported": "yes",
+    "roles_ok": true,
+    "direction_ok": true,
+    "strength_ok": true,
+    "null_ok": true,
+    "reason": "The source text states that these densities resulted in the lowest numbers of seedlings, which directly supports the claim that the density caused a decrease in seedling count, and the annotation's cause and effect are correctly identified as a direct causal claim, with the direction of change correctly identified as a decrease in seedling count, and the null result is correctly marked as a null result, so the annotation is correct.```json"
+   }
+  }
+ ]
+}
