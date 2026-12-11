@@ -1,0 +1,30 @@
+Species named in this paper. When an entity is one of these species, write its full name as listed:
+- Alliaria petiolata (also written A. petiolata)
+- Sanguinaria canadensis (also written S. canadensis)
+- Claytonia virginica
+
+Extract claims from the lines marked Sentence only; Before is context.
+
+[1] Section: Results
+Before: Although seedling emergence of Alliaria petiolata was relatively early, the leafing phenologies of year 2 A. petiolata and ramets of Sanguinaria canadensis overlapped (Fig. 1).
+Sentence: With time the numbers of leaves emerging from S. canadensis rose most rapidly from the ramets planted in initial densities of 7, 9, and 11 ramets/m^2 (Fig. 2).
+
+[2] Section: Results
+Before: With time the numbers of leaves emerging from S. canadensis rose most rapidly from the ramets planted in initial densities of 7, 9, and 11 ramets/m^2 (Fig. 2).
+Sentence: The results for the competition experiments generally showed that the initial densities of S. canadensis had different effects on A. petiolata in subsequent years (Table 1).
+
+[3] Section: Results
+Before: The results for the competition experiments generally showed that the initial densities of S. canadensis had different effects on A. petiolata in subsequent years (Table 1).
+Sentence: The significant time × density interactions indicated that the effects of initial densities changed over time as the populations of A. petiolata were affected by competition with S. canadensis after the first season.
+
+[4] Section: Results
+Before: The significant time × density interactions indicated that the effects of initial densities changed over time as the populations of A. petiolata were affected by competition with S. canadensis after the first season.
+Sentence: The only variables not affected were number of seedlings in early spring, number of seedlings in autumn, change in numbers of seedlings from autumn to spring, change in number of year 2 rosettes from early to late spring.
+
+[5] Section: Results
+Before: These were analyzed only in the unreported initial analyses and are excluded from Table 1.
+Sentence: Generally, initial S. canadensis densities of 7, 9, and 11 ramets/m^2 suppressed A. petiolata most (Tables 1-3; Figs. 3 & 4).
+
+[6] Section: Results
+Before: Generally, initial S. canadensis densities of 7, 9, and 11 ramets/m^2 suppressed A. petiolata most (Tables 1-3; Figs. 3 & 4).
+Sentence: When within-year ANOVAs were run for the 2000 data, there were no significant differences on most variables measured for A. petiolata among initial S. canadensis densities of 9, 11, 15, and 20 ramets/m^2, though 9 and 11 ramets/m^2 tended to be the most effective, e.g., see the response of the numbers of seedlings in late spring and leaf area in Tables 1–3.

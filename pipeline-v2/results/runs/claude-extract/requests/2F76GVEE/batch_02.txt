@@ -1,0 +1,25 @@
+Extract claims from the lines marked Sentence only; Before is context.
+
+[1] Section: 1. Introduction
+Before: (start of section)
+Sentence: Peatlands are wetland ecosystems where the productivity of the vegetation community exceeds the rate of decay resulting in the accumulation of organic matter, or peat, over thousands of years (doc:df6e93e5c5; doc:fdddc5dd6d).
+
+[2] Section: 1. Introduction
+Before: Peatlands are wetland ecosystems where the productivity of the vegetation community exceeds the rate of decay resulting in the accumulation of organic matter, or peat, over thousands of years (doc:df6e93e5c5; doc:fdddc5dd6d).
+Sentence: This accumulation of peat makes these ecosystems important long-term sinks of atmospheric carbon; however, peat harvesting may degrade the ecosystemsufficiently to turnitinto a source of atmospheric carbon (doc:9cab941fc2).
+
+[3] Section: 1. Introduction
+Before: Canada has an estimated 120 million ha of peatland of which 25,000 ha, or 0.02% have been drained for horticultural peat harvesting, with ∼14,000 ha currently in operation (doc:83f2974cea).
+Sentence: The draining of peatlands typically results in an increase in net CO2 emission and a decrease in CH4 efflux, except in drainage ditches where increased CH4 flux has been reported (doc:3ea4c6dc96; doc:7551ffdf4c).
+
+[4] Section: 1. Introduction
+Before: The majority of ongoing horticultural peat extraction in Canada is by vacuum harvesting, requiring an extensive network of drainage ditches.
+Sentence: Without immediate remediation, cutover peatlands will become persistent sources of CO2 and result in huge carbon losses to the atmosphere (doc:9cab941fc2).
+
+[5] Section: 1. Introduction
+Before: Without immediate remediation, cutover peatlands will become persistent sources of CO2 and result in huge carbon losses to the atmosphere (doc:9cab941fc2).
+Sentence: Depending on the hydrochemistry ofthe residual peat, abandoned cutover peat fields may experience spontaneous recolonization by, predominantly, vascular plants (doc:0a54ca99e7; doc:3ea4c6dc96); however, many sites remain poorly revegetated and largely devoid of mosses decades after peat extraction has ceased (doc:c2080f6c0c).
+
+[6] Section: 1. Introduction
+Before: Depending on the hydrochemistry ofthe residual peat, abandoned cutover peat fields may experience spontaneous recolonization by, predominantly, vascular plants (doc:0a54ca99e7; doc:3ea4c6dc96); however, many sites remain poorly revegetated and largely devoid of mosses decades after peat extraction has ceased (doc:c2080f6c0c).
+Sentence: Spontaneous recolonization of harvested peatlands has been found to increase CH4 flux (doc:3ea4c6dc96) by providing an escape through plant pathways, while it may also decrease CO2 flux (doc:0235e418a7) as a result of increased productivity.

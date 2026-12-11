@@ -1,0 +1,213 @@
+{
+ "results": [
+  {
+   "n": 1,
+   "claims": [
+    {
+     "cause": {
+      "entity": "transplanting",
+      "entity_type": "management_intervention",
+      "attribute": null,
+      "change": "occurred"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "exotic species",
+      "entity_type": "composite_variable",
+      "attribute": "threats",
+      "change": "decreased"
+     },
+     "negated": false,
+     "causal_language": "direct_causal",
+     "hedge": null,
+     "amount": null,
+     "levels": [],
+     "condition": "local-scale",
+     "compared_to": null,
+     "source": "this_study"
+    },
+    {
+     "cause": {
+      "entity": "transplanting",
+      "entity_type": "management_intervention",
+      "attribute": null,
+      "change": "occurred"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "native species",
+      "entity_type": "composite_variable",
+      "attribute": null,
+      "change": "increased"
+     },
+     "negated": false,
+     "causal_language": "direct_causal",
+     "hedge": null,
+     "amount": null,
+     "levels": [],
+     "condition": "local-scale",
+     "compared_to": null,
+     "source": "this_study"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "claims": [
+    {
+     "cause": {
+      "entity": "Sanguinaria canadensis",
+      "entity_type": "taxon",
+      "attribute": "planting",
+      "change": "occurred"
+     },
+     "predicate": "prevents",
+     "effect": {
+      "entity": "Alliaria petiolata",
+      "entity_type": "taxon",
+      "attribute": "spread",
+      "change": "decreased"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "if; may",
+     "amount": null,
+     "levels": [],
+     "condition": "longer-term, if many locales adopt the planting",
+     "compared_to": null,
+     "source": "this_study"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "claims": [
+    {
+     "cause": {
+      "entity": "shrubs and trees",
+      "entity_type": "composite_variable",
+      "attribute": null,
+      "change": "present"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "forest edge ecosystem",
+      "entity_type": "environmental_variable",
+      "attribute": "impermeable structure",
+      "change": "increased"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "If so; may",
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "claims": [
+    {
+     "cause": {
+      "entity": "Sanguinaria canadensis",
+      "entity_type": "taxon",
+      "attribute": null,
+      "change": "present"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "other native species",
+      "entity_type": "composite_variable",
+      "attribute": "regeneration",
+      "change": "increased"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "If; can be demonstrated; may",
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    },
+    {
+     "cause": {
+      "entity": "Sanguinaria canadensis",
+      "entity_type": "taxon",
+      "attribute": null,
+      "change": "present"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "nodes producing emigrants",
+      "entity_type": "composite_variable",
+      "attribute": null,
+      "change": "present"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "If; can be demonstrated; may",
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "claims": [
+    {
+     "cause": {
+      "entity": "efforts to conserve interior forest ecosystems",
+      "entity_type": "management_intervention",
+      "attribute": null,
+      "change": "occurred"
+     },
+     "predicate": "contributes_to",
+     "effect": {
+      "entity": "restoration of forest edges",
+      "entity_type": "environmental_process",
+      "attribute": "rate",
+      "change": "increased"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "if; eventually will be able to",
+     "amount": "larger-scale",
+     "levels": [],
+     "condition": null,
+     "compared_to": "rate of damage",
+     "source": "this_study"
+    },
+    {
+     "cause": {
+      "entity": "fragmentation",
+      "entity_type": "environmental_process",
+      "attribute": null,
+      "change": "decreased"
+     },
+     "predicate": "contributes_to",
+     "effect": {
+      "entity": "restoration of forest edges",
+      "entity_type": "environmental_process",
+      "attribute": "rate",
+      "change": "increased"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "if; eventually will be able to",
+     "amount": "larger-scale",
+     "levels": [],
+     "condition": null,
+     "compared_to": "rate of damage",
+     "source": "this_study"
+    }
+   ]
+  }
+ ]
+}

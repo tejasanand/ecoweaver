@@ -1,0 +1,1367 @@
+{
+ "slug": "YKQQZV93",
+ "prompt": "custom",
+ "model": "qwen3.8-27b",
+ "seconds": 28,
+ "sentences": {
+  "659c814880-2-1": {
+   "text": "One of the proximate results of forest fragmentation, and a cause of continued microenvironmental change and exacerbation of ecological problems, is increased invasions by weedy plant species.",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "results of",
+     "cause of",
+     "exacerbation",
+     "increased invasions"
+    ]
+   }
+  },
+  "659c814880-2-2": {
+   "text": "One such example is Alliaria petiolata (Brassicaceae), a serious pest threatening much of eastern North America.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-2-3": {
+   "text": "Alliaria petiolata impedes mitigation of fragmentation and restoration efforts because it tends to outcompete and possibly extirpate much of the native understory species on localized scales.",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "impedes",
+     "outcompete",
+     "extirpate"
+    ]
+   }
+  },
+  "659c814880-2-4": {
+   "text": "As part of a strategy to address the problems of fragmented habitats, an experiment was conducted to determine whether Sanguinaria canadensis (Papaveraceae) could outcompete A. petiolata.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-2-5": {
+   "text": "Using an additive design, I transplanted S. canadensis at densities of 0, 1, 2, 3, 5, 7, 9, 11, 15, and 20 ramets/m^2 in 1997 and allowed them to interact with initial A. petiolata densities of 128 seedlings and 31 rosettes/m^2.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-2-6": {
+   "text": "As of 2000, multivariate analyses of variance with repeated measures and simple analyses of variance indicated that initial S. canadensis densities of as little as 5 ramets/m^2 suppressed A. petiolata.",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "suppressed"
+    ]
+   }
+  },
+  "659c814880-2-7": {
+   "text": "Initial S. canadensis densities of 9 and 11 ramets/m^2 resulted in the lowest numbers of late-spring seedlings, numbers and sizes of year 1 and 2 rosettes, numbers and gross areas of stem leaves, numbers of flowering individuals, number of flowers, number of fruits (siliques), and height at flowering.",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "resulted in",
+     "lowest numbers"
+    ]
+   }
+  },
+  "659c814880-2-8": {
+   "text": "While it remains to be tested whether this will continue and if the reestablishment of S. canadensis will help reassemble forest ecosystems, the experiments indicated that transplanting S. canadensis was effective at mitigating the spread of A. petiolata.",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "help reassemble",
+     "effective at mitigating",
+     "spread"
+    ]
+   }
+  },
+  "659c814880-2-9": {
+   "text": "Key words: Alliaria petiolata, competition, edge effects, forest fragmentation, Sanguinaria canadensis.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-3-1": {
+   "text": "One impact of habitat fragmentation is increasing the relative length of the edges that surround an interior forest.",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "impact of",
+     "increasing"
+    ]
+   }
+  },
+  "659c814880-3-2": {
+   "text": "The microenvironment in edges changes more rapidly than the historical ecotones surrounding the forest interior, and this creates new selection pressures that are unfavorable to many native species (e.g., doc:00c9c880d3).",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "changes",
+     "creates",
+     "unfavorable"
+    ]
+   }
+  },
+  "659c814880-3-3": {
+   "text": "Exotic species may be adapted to edge microenvironments, and fragmentation facilitates invasion (e.g., doc:18f5480690; doc:3332cf6f4e; doc:06c66b94d0; doc:92519f0811).",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "facilitates",
+     "invasion"
+    ]
+   }
+  },
+  "659c814880-3-4": {
+   "text": "The exotics tend to dominate, suppressing or even extirpating most native competitors, and alter the ecosystem structure and functions, e.g., gradually eliminate larger trees and shrubs by preventing recruitment, suppress or change mycorrhizae and other microflora and microfauna, and alter pH, cation exchange capacity, and nutrient cycling (doc:6364fce17b; doc:13626ead5b; doc:deb808c794; doc:01af9bebc6; doc:a859c846d3; doc:8f666c835e; doc:a6edb82ab6; doc:747c0f6fc9; doc:2fa064bb16; doc:07a89f8d57; doc:59788f5bc8).",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "dominate",
+     "suppressing",
+     "extirpating",
+     "alter",
+     "eliminate",
+     "preventing recruitment",
+     "suppress or change",
+     "alter"
+    ]
+   }
+  },
+  "659c814880-3-5": {
+   "text": "Ultimately, exotics may help make edge effects and fragmentation a selforganizing process (e.g., doc:f9629819da; doc:6c754a60ce).",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "help make",
+     "selforganizing process"
+    ]
+   }
+  },
+  "659c814880-3-6": {
+   "text": "Of particular concern is that exotic species may extirpate spring ephemerals comprising the \"vernal dam.\"",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "may extirpate"
+    ]
+   }
+  },
+  "659c814880-3-7": {
+   "text": "This term refers to species that prevent excess loss of nutrients in spring, following decomposition (doc:2502153ff0; doc:7390421b80; doc:ff2a28bb5f; doc:f82ed2b5dc; doc:b219b7af68; doc:dc39e766f5; doc:ef1752c203).",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "prevent excess loss"
+    ]
+   }
+  },
+  "659c814880-3-8": {
+   "text": "The loss of the spring ephemerals from fragmentation and concomitant invasion by competitive exotic species can mean that the nutrients are exploited by invasives and/or the nutrient cycle changes in a manner detrimental to the forest ecosystem (see doc:9cb232681c; doc:2fa064bb16; doc:1526e101b7; doc:340896c32b, for general discussion).",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "can mean",
+     "exploited",
+     "changes",
+     "detrimental"
+    ]
+   }
+  },
+  "659c814880-3-9": {
+   "text": "^<sup>1 Department of Environment and Resource Studies, University of Waterloo, Waterloo, Ontario N2L 3G1, Canada.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-3-10": {
+   "text": "When an exotic species like A. petiolata invades and dominates, it tends to alter the microclimate to its own benefit.",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "tends to alter"
+    ]
+   }
+  },
+  "659c814880-3-11": {
+   "text": "Directly, A. petiolata changes the mycorrhizal community and perhaps the gross chemistry of soil via allelopathy (doc:80b340d70d; doc:bcca1c7a2d; doc:406827e12e).",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "changes",
+     "via allelopathy"
+    ]
+   }
+  },
+  "659c814880-3-12": {
+   "text": "Alliaria petiolata outcompetes herbs, shrubs, and trees, mainly at juvenile stages (doc:bcca1c7a2d), such that the forest edge becomes devoid of natives that used to regenerate a more complex and shaded structure.",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "outcompetes",
+     "such that",
+     "devoid of natives"
+    ]
+   }
+  },
+  "659c814880-3-13": {
+   "text": "The open edges that A. petiolata colonize and then exacerbate leave the forests more vulnerable to windthrow and to more permanent changes in temperature, humidity, and light that promote further invasion of exotics and retreat of natives adapted to forest environments.",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "exacerbate",
+     "leave",
+     "more vulnerable",
+     "promote further invasion",
+     "retreat"
+    ]
+   }
+  },
+  "659c814880-3-14": {
+   "text": "Because A. petiolata began to dominate fragmented forests in the Region of Waterloo (Ontario, Canada), I recorded anecdotal observations of its impact and whether any native species seemed to be less vulnerable or somehow seemed to recover.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-3-15": {
+   "text": "By 1996, I noticed that one native species in particular seemed to fit this profile\u2014 Bloodroot (Sanguinaria canadensis L., Papaveraceae).",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-3-16": {
+   "text": "Sanguinaria canadensis is a perennial that has relatively large, fast-emerging shoots that rise to about 0.5 m at flowering and palmate leaves up to 30 cm in width.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-3-17": {
+   "text": "It reproduces asexually via rhizomes and sexually via autogamy and facultative xenogamy, with \"solitary bee\" (Andrena L.) species as an agent for pollination (doc:a9c2f970c1).",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-3-18": {
+   "text": "Seeds are dispersed, and helped to germinate, by ants (doc:25877e78b6; doc:75f1fda17b; doc:bbcb9d6f0b; doc:f704e4aec3; doc:3575c2117e; doc:b31c3386e0; doc:1856c6751f; doc:384b9f3a51).",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "helped to germinate",
+     "by ants"
+    ]
+   }
+  },
+  "659c814880-3-19": {
+   "text": "There is some support for my anecdotal observation that S. canadensis seems to be one of the few species that can withstand invasion by A. petiolata.",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "withstand invasion"
+    ]
+   }
+  },
+  "659c814880-3-20": {
+   "text": "For S. canadensis, there is increased asexual reproduction and leaves get larger with exposure to increased light and nutrients typical of fragmented forests and their edges (doc:1856c6751f).",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "increased asexual reproduction",
+     "leaves get larger",
+     "with exposure to"
+    ]
+   }
+  },
+  "659c814880-3-21": {
+   "text": "Although seed production and dispersal is not as plastic and does not increase in fragmented areas, it still produces up to 500 viable seeds/ramet that are added to the seed bank (doc:1856c6751f).",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-3-22": {
+   "text": "Sanguinaria canadensis also has alkaloids that help defend against herbivores and possibly other plants (doc:2e7f8bdcde; doc:e259c939ad; doc:1a5ce6705d).",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "help defend against"
+    ]
+   }
+  },
+  "659c814880-3-23": {
+   "text": "S. canadensis could be used to successfully compete with exotic A. petiolata.",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "compete with"
+    ]
+   }
+  },
+  "659c814880-5-1": {
+   "text": "The site chosen was a degraded woodlot (total area = 31,916 m^2) located on a farm approximately 16 km northwest of Waterloo, Ontario, Canada.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-5-2": {
+   "text": "Experiments were conducted on the first 50 m the woodlot near the identifiable edge of the northern face.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-5-3": {
+   "text": "In this part of Ontario, prevailing north and west winds from Lake Huron (approximately 100 km away) tend to be the most damaging and leave these faces of woodlots most vulnerable.",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "tend to be the most damaging",
+     "leave ... most vulnerable"
+    ]
+   }
+  },
+  "659c814880-5-4": {
+   "text": "The choice of experimental locations within the site was based on the criteria that they had large populations of Alliaria petiolata but few or no individuals of Sanguinaria canadensis.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-5-5": {
+   "text": "This may have been because S. canadensis was competitively excluded, the microenvironment could not support this species, or it may have been a stochastic event.",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "because",
+     "competitively excluded",
+     "support",
+     "stochastic event"
+    ]
+   }
+  },
+  "659c814880-5-6": {
+   "text": "There were few other species present at any time of the year in the plots; hence, there was no need to remove them.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-5-7": {
+   "text": "The collective background density was a maximum of 4 plants/ m^2 of some or all of Common spring beauty (Claytonia virginica L.), Yellow trout lily (Erythronium americanum Ker.), Dame's rocket (Hesperis matronalis L.), Canada avens (Geum canadense L.), Herb-robert (Geranium robertianum L.), Canada bluegrass or wiregrass (Poa compressa L.), and Woodland speargrass (Poa nemoralis L.).",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-5-8": {
+   "text": "There were no more than 1 shoot/m^2 of extant seedlings of Sugar maple (Acer saccharum L.), Common beech (Fagus grandifolia Ehrh.), and White oak (Quercus alba L.).",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-5-9": {
+   "text": "These were left intact.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-5-10": {
+   "text": "There were no other shrubs, saplings, or mature trees rooted in any of the plots.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-6-1": {
+   "text": "An additive series design was used to test the effects of competition from S. canadensis on both seedlings and rosettes of A. petiolata.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-6-2": {
+   "text": "An additive series was chosen because the experiment's purpose was to test the response of only one species (A. petiolata) to a competitor (S. canadensis) within the context of restoration ecology.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-6-3": {
+   "text": "This form of additive design keeps intraspecific competition within A. petiolata constant and eases measurement of interspecific competition between A. petiolata and S. canadensis.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-6-4": {
+   "text": "However, it does not allow quantitative measurement of intraspecific competition within S. canadensis.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-6-5": {
+   "text": "Because it is more rigorous, a response surface design (doc:07482496e3; doc:8e1afb9bab) was considered but rejected because of the very reasons these authors warn about: insufficient personnel, time, and logistical support to plant so many density combinations.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-6-6": {
+   "text": "The experiments were based on a randomized complete block design of four replicates, with each experimental unit surveyed as a square measuring 1 \u00d7 1 m, with 2-m guard rows surrounding each unit.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-6-7": {
+   "text": "Arbitrarily chosen rhizomes of S. canadensis growing near the experimental plots (at a distance of 25\u201375 m) were tagged in spring and summer 1997.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-6-8": {
+   "text": "In autumn of that year, the rhizomes were harvested inside a clod of soil, removed briefly to measure length and biomass in a laboratory, and quickly transplanted within the same clod of the soil in which they originated.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-6-9": {
+   "text": "This allowed assessment of initial size, facilitated survival, and reduced transplant shock.",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "allowed",
+     "facilitated",
+     "reduced"
+    ]
+   }
+  },
+  "659c814880-6-10": {
+   "text": "The transplants were assessed in April 1998 to ensure that none failed to leaf; in fact, all leafed in spring and survived the transplant the previous autumn.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-6-11": {
+   "text": "Ten densities of rhizomes, representing ramets, of the putative competitor S. canadensis were transplanted: 0 (control), 1, 2, 3, 5, 7, 9, 11, 15, and 20 per m^2.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-6-12": {
+   "text": "The mean density of S. canadensis at the experimental site and at five others sampled within a 30-km radius was 3.7 ( \u00b1 1.8 ) per m^2 , with the highest mean density recorded as 8.2 (\u00b11.6) per m^2 (N = 25 randomly selected 1- m^2 quadrats at each of the six sites).",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-6-13": {
+   "text": "Because competitive effects often become nonlinear at extremely low densities (e.g., doc:07482496e3), more emphasis was placed on densities below this mean and standard error.",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "competitive effects",
+     "become nonlinear"
+    ]
+   }
+  },
+  "659c814880-6-14": {
+   "text": "The two highest densities chosen were beyond what is found locally, but these densities might be useful or even necessary in restoration approaches designed to manage A. petiolata.",
+   "causal": {
+    "verdict": "maybe",
+    "cues": [
+     "useful",
+     "necessary",
+     "manage"
+    ]
+   }
+  },
+  "659c814880-6-15": {
+   "text": "The pattern of planting was kept consistent across the replicates.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-6-16": {
+   "text": "The 1 ramet/m^2 density had the rhizome transplanted to the middle of the plot.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-6-17": {
+   "text": "Subsequent densities kept distances both between the transplanted rhizomes and between transplants and the edges of each replicate plot as equidistant as possible within the confines of the geometric shape, a square, that I used.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-6-18": {
+   "text": "The initial (1997) density of seedlings of A. petiolata (the focal species) was kept constant at 128 per m^2 because this was the mean value observed in nearby sites within Waterloo Region in another study (Murphy, unpublished data) and is not atypical of other infested areas in North America\u2014Meekins and McCarthy (doc:406827e12e).",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-6-19": {
+   "text": "For similar reasons, the number of rosettes of A. petiolata was kept constant at 31 per m^2.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-6-20": {
+   "text": "The initial rosette sizes of A. petiolata could not be standardized in a field study but were all within the standard deviation (2.4 cm) of the mean rosette size (13.2 cm) found locally in 1996\u20131997.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-6-21": {
+   "text": "The population densities of A. petiolata at the experimental sites were high enough that no additional individuals needed to be transplanted into the plots; hence, the initial densities were achieved by removing excess seedlings or rosettes before the experiment's initial surveys on 1 April 1997.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-6-22": {
+   "text": "It was not possible to standardize the spatial location of the remaining plants, though attempts were made to select forest sites with a relatively even coverage of A. petiolata; hence, any replicate would have similar spatial configurations of plants\u2014the spatial effects are currently being tested in a longer-term study.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-6-23": {
+   "text": "All the remaining individuals of A. petiolata were identified with an aluminum plant marker.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-7-1": {
+   "text": "The numbers of seedlings, number of rosettes, and size of rosettes counted in spring 1997\u20132000 began from the first emerging seedling and visible rosette\u2014locally, this is usually late March or early April when the snow melts enough for the new seedlings of A. petiolata to emerge and year 2 rosettes to become visible.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-7-2": {
+   "text": "This continued through the first-leaf emergence of S. canadensis\u2014typically, this was near the third week of April.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-7-3": {
+   "text": "I called this the \"early-spring\" observation. - The same observations were made at the end of the leafing period of S. canadensis in 1997\u20132000.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-7-4": {
+   "text": "I called this the \"late-spring\" observation.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-7-5": {
+   "text": "Locally, it typically lasted for 5 days during early to mid-May.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-7-6": {
+   "text": "I monitored populations throughout the growing season, so the decision as to when this leafing period ended actually was retroactive and more accurate that way.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-7-7": {
+   "text": "By mid-May, most trees have not yet leafed out in Waterloo Region, so most shading is related to understory species. - The same observations were made during the last week of September in 1997\u20132000; I refer to this as the \"autumn\" observation.",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "related to"
+    ]
+   }
+  },
+  "659c814880-7-8": {
+   "text": "The rosettes measured here were not the same individuals as measured in spring; these represented the surviving year 1 seedlings and those that survived over winter would be counted again in spring as year 2 rosettes. - The cumulative number of bolted and blooming individuals, as based on a weekly survey.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-7-9": {
+   "text": "All individuals that bolted also bloomed, so these numbers were the same. - On individuals, if they bolted and bloomed: number of leaves and gross leaf area on stem leaves (calculated as 0.5 base \u00d7 height) when first flowering was observed, cumulative number of racemes, flowers and siliques, and height when flowering concluded.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-7-10": {
+   "text": "Neither biomass of tissues nor viable seed set in either species was measured.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-7-11": {
+   "text": "This was because the destructive sampling and soil disturbance required would have affected the population dynamics of both the species and made it difficult to assess the impact of planting S. canadensis on A. petiolata.",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "would have affected",
+     "made it difficult to assess"
+    ]
+   }
+  },
+  "659c814880-7-12": {
+   "text": "Because this experiment will continue to run indefinitely, no purposeful disturbance or destruction was used.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-7-13": {
+   "text": "The rate of change in the numbers of seedlings and rosettes in A. petiolata was calculated for the periods between the first week of April and end of leafing in S. canadensis, end of leafing in S. canadensis and the last week of September, and the end of September and first week of April (these were mainly the overwintering year 1 cohort survivors, but a few new seedlings or rosettes emerged or developed during this time period).",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-7-14": {
+   "text": "The rate of change/production in the cumulative number of bolting and blooming individuals of A. petiolata was calculated for the entire April\u2013September observation period.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-8-1": {
+   "text": "On the advice of reviewers of an earlier draft of this article, with corroboration from von Ende (doc:24010a30df), I restricted the number of dependent variables analyzed and presented here.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-8-2": {
+   "text": "Although I measured 20 variables in A. petiolata, the power of analysis would be diminished if all the variables were included in the preferred analysis\u2014a multivariate repeated measures analysis of variance (MANOVAR) to compare the effects of different density treatments (doc:e856f92cbe; doc:22a947eca4; doc:24010a30df).",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-8-3": {
+   "text": "As a result, I ran constrained MANOVARs on smaller numbers of variables and separated variables on the basis of whether they reflected population densities versus the individual characteristics like flower number and also constrained the analysis by grouping them based on the time of year a variable was measured.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-8-4": {
+   "text": "For the final analyses presented in Results, I ran MANOVARs on already identified significant variables and for responses of population densities and then for individual characteristics.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-8-5": {
+   "text": "I did not separate them by time of year measured in this part of the analysis.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-8-6": {
+   "text": "These excluded variables still were analyzed in a second comparison (see last paragraph in this section).",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-8-7": {
+   "text": "Relevant to the MANOVAR model, densities were manipulated only once; the measures were repeated over time on a per-plot basis, and interactions were expected to occur on an individual basis.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-8-8": {
+   "text": "However, the numbers of seedlings, rosettes, and flowering individuals were expected to be nonindependent as well.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-8-9": {
+   "text": "For all the repeated measures, there was one within-subjects factor (time, measured in weeks since the experiment was initiated) and one between-subjects factor (density of S. canadensis when the experiment was initiated).",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-8-10": {
+   "text": "The within-subjects factor of weeks considered time \"0\" to be the first week of observation in April 1997 and counted all weeks thereafter, though there were no observations between 1 October and 1 April.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-8-11": {
+   "text": "Once the MANOVAR tests were completed, I ran a series of one-way analyses of variance (ANOVAs), with Tukey's test for honestly significant differences (HSD0.05) on the 2000 data to determine whether the variables measured on A. petiolata differed significantly, based on the initial density in 1997 of S. canadensis.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-8-12": {
+   "text": "These were completed for all variables because they are independent ANOVAs and will not be affected by inclusion of too many dependent variables.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-9-1": {
+   "text": "Although seedling emergence of Alliaria petiolata was relatively early, the leafing phenologies of year 2 A. petiolata and ramets of Sanguinaria canadensis overlapped (Fig. 1).",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-9-2": {
+   "text": "With time the numbers of leaves emerging from S. canadensis rose most rapidly from the ramets planted in initial densities of 7, 9, and 11 ramets/m^2 (Fig. 2).",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "rose most rapidly",
+     "from the ramets planted in initial densities"
+    ]
+   }
+  },
+  "659c814880-9-3": {
+   "text": "The results for the competition experiments generally showed that the initial densities of S. canadensis had different effects on A. petiolata in subsequent years (Table 1).",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "had different effects on"
+    ]
+   }
+  },
+  "659c814880-9-4": {
+   "text": "The significant time \u00d7 density interactions indicated that the effects of initial densities changed over time as the populations of A. petiolata were affected by competition with S. canadensis after the first season.",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "effects of initial densities changed",
+     "affected by competition"
+    ]
+   }
+  },
+  "659c814880-9-5": {
+   "text": "The only variables not affected were number of seedlings in early spring, number of seedlings in autumn, change in numbers of seedlings from autumn to spring, change in number of year 2 rosettes from early to late spring.",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "not affected"
+    ]
+   }
+  },
+  "659c814880-9-6": {
+   "text": "These were analyzed only in the unreported initial analyses and are excluded from Table 1.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-9-7": {
+   "text": "Generally, initial S. canadensis densities of 7, 9, and 11 ramets/m^2 suppressed A. petiolata most (Tables 1-3; Figs. 3 & 4).",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "suppressed"
+    ]
+   }
+  },
+  "659c814880-9-8": {
+   "text": "When within-year ANOVAs were run for the 2000 data, there were no significant differences on most variables measured for A. petiolata among initial S. canadensis densities of 9, 11, 15, and 20 ramets/m^2, though 9 and 11 ramets/m^2 tended to be the most effective, e.g., see the response of the numbers of seedlings in late spring and leaf area in Tables 1\u20133.",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "no significant differences",
+     "tended to be the most effective"
+    ]
+   }
+  },
+  "659c814880-9-9": {
+   "text": "At lower initial densities (3 ramets/m^2 or less), S. canadensis usually could not compete with A. petiolata.",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "could not compete"
+    ]
+   }
+  },
+  "659c814880-9-10": {
+   "text": "At the two highest initial densities (15 and 20 ramets/m^2), S. canadensis ultimately declined, probably through density-dependent intraspecific competition, and more seedlings and rosettes of A. petiolata survived to compete with S. canadensis.",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "declined",
+     "through",
+     "survived to compete"
+    ]
+   }
+  },
+  "659c814880-9-11": {
+   "text": "By 2000, this meant that the higher densities of S. canadensis provided no additional benefit in suppressing A. petiolata and fared slightly, but not significantly, worse than densities of 5, 7, 9, and 11 ramets/m^2.",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "provided no additional benefit",
+     "suppressing"
+    ]
+   }
+  },
+  "659c814880-9-12": {
+   "text": "The increase in the number of leaves of S. canadensis at initial intermediate densities of 9 and 11 ramets/m^2 (Fig. 2) to levels equal to or near the highest initial density of 20 ramets/m^2 indicates that these intermediate densities were most useful in competing with A. petiolata.",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "indicates",
+     "useful in competing"
+    ]
+   }
+  },
+  "659c814880-9-13": {
+   "text": "However, I do not suggest that this one measure is a substitute for a complete response surface test for intra- and interspecific competition affecting S. canadensis.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-9-14": {
+   "text": "Early-spring emergence of seedlings in A. petiolata remained relatively constant, probably indicating that an existing, extensive seed bank persisted throughout and was not affected after only 4 years.",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "indicating",
+     "persisted",
+     "not affected"
+    ]
+   }
+  },
+  "659c814880-9-15": {
+   "text": "This was not surprising because soil cores of seven woodlots of similar area and within 5 km of my study site have revealed that the mean number of seeds of A. petiolata was 2,567 ( \u00b1 478 ) per m^3.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-9-16": {
+   "text": "Additionally, S. canadensis probably leafs too late to suppress most seed germination and seedling emergence in A. petiolata.",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "suppress"
+    ]
+   }
+  },
+  "659c814880-9-17": {
+   "text": "By the time the first leaves of S. canadensis appeared, most of the seedlings of A. petiolata have emerged and leafed (Fig. 1).",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-9-18": {
+   "text": "However, leafing at (initial) densities of S. canadensis above 7 ramets/m^2 was early enough to kill significantly more seedlings of A. petiolata before they matured; both the numbers of late-spring seedlings and the change in numbers of seedlings between early and late spring declined significantly at these densities by 2000 (Tables 1 & 3; Fig. 3).",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "kill significantly more",
+     "declined significantly"
+    ]
+   }
+  },
+  "659c814880-9-19": {
+   "text": "By summer, however, the leaves of S. canadensis senesced and, with such a large seed bank, there were no differences between density treatments in the numbers of autumn seedlings that emerged during summer or change in numbers of seedlings of A. petiolata between late spring and autumn (Tables 1 & 3).",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "no differences"
+    ]
+   }
+  },
+  "659c814880-9-20": {
+   "text": "The numbers and sizes of rosettes of A. petiolata were affected more seriously in the sense that, by 2000, the initial densities of even 5 ramets/m^2 of S. canadensis significantly harmed early-spring, late-spring, and autumn rosettes (Tables 2 & 3; Figs. 3 & 4).",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "affected more seriously",
+     "significantly harmed"
+    ]
+   }
+  },
+  "659c814880-9-21": {
+   "text": "Below this density, rosette numbers and sizes increased over time (Tables 2 & 3; Figs. 3 & 4).",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-9-22": {
+   "text": "Because there were no significant changes in the numbers of rosettes between year 1 autumn and year 2 early spring or year 2 early spring and year 2 late spring, it means that the impact was probably related to the effect of S. canadensis on seedlings as opposed to any direct suppression of rosettes of A. petiolata.",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "impact was probably related to",
+     "effect of",
+     "direct suppression"
+    ]
+   }
+  },
+  "659c814880-9-23": {
+   "text": "Higher densities of S. canadensis likely killed or harmed enough seedlings of A. petiolata so that there were fewer survivors to produce year 1 rosettes, and those that survived produced smaller rosettes (Tables 1 & 2; Figs. 3 & 4).",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "likely killed or harmed",
+     "fewer survivors",
+     "produced smaller"
+    ]
+   }
+  },
+  "659c814880-9-24": {
+   "text": "The autumn data included later emerging A. petiolata that escaped competition from S. canadensis, but any later emergents were not great in numbers.",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "escaped competition"
+    ]
+   }
+  },
+  "659c814880-9-25": {
+   "text": "Although I have not reported these in detail, a maximum of 4.2% year 1 rosettes and seedlings came from individuals that emerged after mid-June in any year.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-9-26": {
+   "text": "Tests were based on data collected from 40 plots observed during the first week of April through the last week of September from 1997 to 2000.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-9-27": {
+   "text": "Results are reported only for the combined MANOVAR using variables reported as significant in constrained MANOVARs (see text).",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-9-28": {
+   "text": "For density of S. canadensis (the between-subjects effect), data are reported as the standard used for repeated-measured ANOVA (MS, F, p).",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-9-29": {
+   "text": "For time and time \u00d7 density (within-subjects effects), data are reported using F, p, and Pillai's Trace because the latter is the actual test for significant differences of the repeated factor of time (and time \u00d7 density) within subjects.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-9-30": {
+   "text": "MS=mean square error.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-9-31": {
+   "text": "Tests were based on data collected from 40 plots observed during the first week of April through the last week of September from 1997 to 2000.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-9-32": {
+   "text": "Results are reported only for the combined MANOVAR using variables reported as significant in constrained MANOVARs (see text).",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-9-33": {
+   "text": "For density of S. canadensis (the between-subjects effect), data are reported as the standard used for repeated-measured ANOVA (MS, F, p).",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-9-34": {
+   "text": "For time and time 3 density (within-subjects effects), data are reported using F, p, and Pillai's Trace because the latter is the actual test for significant differences of the repeated factor of time (and time 3 density) within subjects.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-9-35": {
+   "text": "MS\u00bcmean square error.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-9-36": {
+   "text": "The number of stem leaves, gross leaf area, number of flowers, number of siliques, and height at final flowering were all significantly suppressed by S. canadensis at intermediate and higher densities of 7, 9, 11, 15, and 20 ramets/m2 (Tables 1 & 3).",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "suppressed by"
+    ]
+   }
+  },
+  "659c814880-9-37": {
+   "text": "These are all good indicators that density-dependent competition from S. canadensis had a significant effect on A. petiolata.",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "had a significant effect on"
+    ]
+   }
+  },
+  "659c814880-9-38": {
+   "text": "It appears that intermediate and higher densities of S. canadensis deprived A. petiolata of sufficient resources to produce large leaves, flowers, and fruits, indicating that both vegetative and reproductive allocations were affected.",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "deprived",
+     "indicating that",
+     "were affected"
+    ]
+   }
+  },
+  "659c814880-9-39": {
+   "text": "The inability of A. petiolata to allocate more resources to grow taller under intermediate and higher densities of S. canadensis means that it either had insufficient resources or could not reallocate resources quickly enough when in competition.",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "means that",
+     "insufficient resources",
+     "could not reallocate"
+    ]
+   }
+  },
+  "659c814880-10-1": {
+   "text": "For ecological restoration, the results suggest that planting intermediate densities of Sanguinaria canadensis is a good strategy in managing invasions by Alliaria petiolata.",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "suggest that",
+     "managing invasions"
+    ]
+   }
+  },
+  "659c814880-10-2": {
+   "text": "Although the lack of an effect on early- and late-season numbers of seedlings might seem to indicate that the situation is hopeless, this is true only if the goal is to quickly reduce short-term populations of A. petiolata.",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "lack of an effect",
+     "indicate",
+     "reduce short-term populations"
+    ]
+   }
+  },
+  "659c814880-10-3": {
+   "text": "This was not the purpose here.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-10-4": {
+   "text": "Even though the spring populations of A. petiolata remained high, they did not worsen when densities of five or more ramets per square meter of S. canadensis were transplanted.",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "did not worsen",
+     "when densities ... were transplanted"
+    ]
+   }
+  },
+  "659c814880-10-5": {
+   "text": "Given the reduced fruit set, a long-term implication is that populations of A. petiolata will decrease locally as long as immigration of new seeds does not counter this.",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "reduced fruit set",
+     "implication",
+     "will decrease",
+     "as long as"
+    ]
+   }
+  },
+  "659c814880-10-6": {
+   "text": "In a small woodlot, this is likely to occur with restoration efforts.",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "likely to occur",
+     "with restoration efforts"
+    ]
+   }
+  },
+  "659c814880-10-7": {
+   "text": "In larger, contiguous woodland infested with A. petiolata, this would be more difficult (e.g., doc:c93880d70d; doc:f11af06b89).",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "would be more difficult",
+     "infested with"
+    ]
+   }
+  },
+  "659c814880-10-8": {
+   "text": "All else being equal, densities of 9 and 11 ramets/m2 of S. canadensis resulted in more successful competition with A. petiolata.",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "resulted in",
+     "more successful competition"
+    ]
+   }
+  },
+  "659c814880-10-9": {
+   "text": "But for what resources was there competition?",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-10-10": {
+   "text": "I did not design the experiment to test directly for the mechanism of competition, but the literature offers strong ideas.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-10-11": {
+   "text": "Although competition can be for any limited resource, most understory plants tend to compete for light because nutrients and water are normally plentiful (doc:f8ad853175; doc:0372f86ea7; doc:372c77b0b9; doc:0e4479686d; doc:9d0d0e95b6).",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "compete for light",
+     "because"
+    ]
+   }
+  },
+  "659c814880-10-12": {
+   "text": "Previous evidence for competitive superiority of A. petiolata indicates that its early emergence and competition for light are most important (doc:bcca1c7a2d; doc:406827e12e).",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "competitive superiority",
+     "indicates",
+     "are most important"
+    ]
+   }
+  },
+  "659c814880-10-13": {
+   "text": "Ultimately, a more complicated competition experiment will be useful in elucidating mechanisms, that is, test for the complexities of different resources, environmental heterogeneity, size- and density-dependent competition, genotype by environment interactions.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-10-14": {
+   "text": "However, the scope of my experiment already was labor intensive and complex; hence, this hypothetical experiment may be too unwieldy.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-10-15": {
+   "text": "My study has determined that some densities of S. canadensis were indeed successful at halting the dominance of A. petiolata in early to late spring, and S. canadensis established itself to begin ecological restoration.",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "halting the dominance",
+     "established itself to begin ecological restoration"
+    ]
+   }
+  },
+  "659c814880-10-16": {
+   "text": "This success may provide opportunity for other native species to reestablish from nearby propagules sources and increase the impact of ecological restoration, but thus remains to be tested explicitly.",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "provide opportunity",
+     "reestablish",
+     "increase the impact"
+    ]
+   }
+  },
+  "659c814880-10-17": {
+   "text": "In my study, there is no evidence yet of regeneration of other native species from the existing propagules.",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "no evidence yet of regeneration"
+    ]
+   }
+  },
+  "659c814880-10-18": {
+   "text": "By 2000, I had not detected any increase in other native species or other exotics in any treatments; the data were not reported because of the lack of any large numbers of individuals and the subsequent lack of any trends.",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "not detected any increase"
+    ]
+   }
+  },
+  "659c814880-10-19": {
+   "text": "The absence of any significant reestablishment of other natives may be explained by their inability to compete with the still high densities of A. petiolata, the generally higher densities of S. canadensis, a lack of seed bank or immigration sources, and an ecosystem that cannot support their natural regeneration, especially in terms of the mycorrhizal and decomposition communities (doc:dbd31d39f8; doc:bb929d4374; doc:8a5d0ffdcc; doc:c70e194cff; doc:9c72930ecd).",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "explained by",
+     "inability to compete",
+     "lack of seed bank",
+     "cannot support"
+    ]
+   }
+  },
+  "659c814880-10-20": {
+   "text": "Of course, it may be a simple case if being too early in ecological restoration to expect and detect any changes for species other than the transplanted S. canadensis.",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "too early... to expect and detect any changes"
+    ]
+   }
+  },
+  "659c814880-10-21": {
+   "text": "Pragmatically, transplanting densities of S. canadensis at 9 or 11 ramets/m2 generally would be cost and labor effective on a local scale of a couple of hundred meters at most.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-10-22": {
+   "text": "Ramets of S. canadensis may be rescued from nearby development, grown locally from a ramet or seed stock, or purchased locally for approximately US $2.00 per 8-cm pot.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-10-23": {
+   "text": "The transplanting in my study required about 8 hours for 40 m^2 of plots, but this was because I positioned the ramets in a consistent geometric pattern; it would take much less time with a team of volunteers who need only approximate spacing and densities to reduce intraspecific competition.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-10-24": {
+   "text": "This is a proximate and local-scale solution that addresses immediate threats of exotic species and a lack of native species for ecological restoration.",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "addresses immediate threats"
+    ]
+   }
+  },
+  "659c814880-10-25": {
+   "text": "Longer-term, if many locales adopt the planting of species like S. canadensis, it may help establish local barriers that mitigate the spread of A. petiolata.",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "help establish",
+     "mitigate the spread"
+    ]
+   }
+  },
+  "659c814880-10-26": {
+   "text": "Ultimately, there may be opportunity to test whether this mitigation occurs and whether there is creation of a possible nurse layer of an understory species.",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-10-27": {
+   "text": "If so, a forest edge ecosystem may redevelop one that is less hostile to native species, including the shrubs and trees that will give it a more impermeable structure.",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "may redevelop",
+     "less hostile",
+     "give it a more impermeable structure"
+    ]
+   }
+  },
+  "659c814880-10-28": {
+   "text": "If S. canadensis ultimately can be demonstrated to encourage regeneration of other native species and create nodes producing emigrants able to colonize other areas, then restoration, like invasion, may self-organize and become passive in that sense.",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "encourage regeneration",
+     "create nodes",
+     "self-organize",
+     "become passive"
+    ]
+   }
+  },
+  "659c814880-10-29": {
+   "text": "One question is whether this self-organization actually will occur (doc:d1a10e0507).",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-10-30": {
+   "text": "A second question is whether S. canadensis or any returning native species will begin to experience densitydependent herbivory or long-term problems related to fragmentation impacts on ant dispersal of its seeds (doc:935b93712f; doc:e79032a6ad; doc:fa6888e013).",
+   "causal": {
+    "verdict": "no",
+    "cues": []
+   }
+  },
+  "659c814880-10-31": {
+   "text": "Though it remains to be determined whether the necessary ecosystem functions will return and how much active restoration will be needed (doc:c02aef3342; doc:3332cf6f4e; doc:01af9bebc6; doc:16fcb3e23b; doc:d447dcfc98), if there are simultaneous larger-scale efforts to conserve interior forest ecosystems and reduce fragmentation, then the rate of active and passive restoration of forest edges eventually will be able to catch up and overtake the rate of damage.",
+   "causal": {
+    "verdict": "yes",
+    "cues": [
+     "if ... then",
+     "conserve",
+     "reduce fragmentation",
+     "rate ... will be able to catch up and overtake"
+    ]
+   }
+  }
+ }
+}

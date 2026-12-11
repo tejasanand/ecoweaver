@@ -1,0 +1,52 @@
+{"results": [
+{"n": 1, "claims": [
+ {"cause": {"entity": "S. canadensis", "entity_type": "taxon", "attribute": null, "change": "present"},
+  "predicate": "prevents",
+  "effect": {"entity": "A. petiolata", "entity_type": "taxon", "attribute": null, "change": "unchanged"},
+  "negated": true, "causal_language": "no_relationship", "hedge": "usually", "amount": "lower initial densities (3 ramets/m^2 or less)", "condition": null, "compared_to": null, "source": "this_study"}]},
+{"n": 2, "claims": [
+ {"cause": {"entity": "density-dependent intraspecific competition", "entity_type": "environmental_process", "attribute": null, "change": "occurred"},
+  "predicate": "causes",
+  "effect": {"entity": "S. canadensis", "entity_type": "taxon", "attribute": null, "change": "decreased"},
+  "negated": false, "causal_language": "uncertain_causal", "hedge": "probably", "amount": null, "condition": "at the two highest initial densities (15 and 20 ramets/m^2)", "compared_to": null, "source": "this_study"},
+ {"cause": {"entity": "S. canadensis", "entity_type": "taxon", "attribute": null, "change": "decreased"},
+  "predicate": "associated_with",
+  "effect": {"entity": "A. petiolata seedlings", "entity_type": "taxon", "attribute": "survival", "change": "increased"},
+  "negated": false, "causal_language": "associational", "hedge": null, "amount": "two highest initial densities (15 and 20 ramets/m^2)", "condition": null, "compared_to": null, "source": "this_study"},
+ {"cause": {"entity": "S. canadensis", "entity_type": "taxon", "attribute": null, "change": "decreased"},
+  "predicate": "associated_with",
+  "effect": {"entity": "A. petiolata rosettes", "entity_type": "taxon", "attribute": "survival", "change": "increased"},
+  "negated": false, "causal_language": "associational", "hedge": null, "amount": "two highest initial densities (15 and 20 ramets/m^2)", "condition": null, "compared_to": null, "source": "this_study"}]},
+{"n": 3, "claims": [
+ {"cause": {"entity": "S. canadensis", "entity_type": "taxon", "attribute": null, "change": "present"},
+  "predicate": "causes",
+  "effect": {"entity": "A. petiolata", "entity_type": "taxon", "attribute": null, "change": "unchanged"},
+  "negated": true, "causal_language": "no_relationship", "hedge": null, "amount": "higher densities", "condition": "by 2000", "compared_to": "densities of 5, 7, 9, and 11 ramets/m^2", "source": "this_study"}]},
+{"n": 4, "claims": [
+ {"cause": {"entity": "S. canadensis", "entity_type": "taxon", "attribute": null, "change": "present"},
+  "predicate": "associated_with",
+  "effect": {"entity": "S. canadensis", "entity_type": "taxon", "attribute": "number of leaves", "change": "increased"},
+  "negated": false, "causal_language": "associational", "hedge": null, "amount": "initial intermediate densities of 9 and 11 ramets/m^2", "condition": null, "compared_to": null, "source": "this_study"},
+ {"cause": {"entity": "S. canadensis", "entity_type": "taxon", "attribute": null, "change": "present"},
+  "predicate": "causes",
+  "effect": {"entity": "A. petiolata", "entity_type": "taxon", "attribute": null, "change": "decreased"},
+  "negated": false, "causal_language": "uncertain_causal", "hedge": "indicates", "amount": "intermediate densities of 9 and 11 ramets/m^2", "condition": null, "compared_to": null, "source": "this_study"}]},
+{"n": 5, "claims": [
+ {"cause": {"entity": "seed bank", "entity_type": "environmental_variable", "attribute": null, "change": "present"},
+  "predicate": "causes",
+  "effect": {"entity": "A. petiolata seedlings", "entity_type": "taxon", "attribute": "early-spring emergence", "change": "unchanged"},
+  "negated": false, "causal_language": "uncertain_causal", "hedge": "probably indicating", "amount": "extensive", "condition": null, "compared_to": null, "source": "this_study"},
+ {"cause": {"entity": "S. canadensis", "entity_type": "taxon", "attribute": null, "change": "present"},
+  "predicate": "causes",
+  "effect": {"entity": "seed bank", "entity_type": "environmental_variable", "attribute": null, "change": "unchanged"},
+  "negated": true, "causal_language": "no_relationship", "hedge": "probably", "amount": null, "condition": "after only 4 years", "compared_to": null, "source": "this_study"}]},
+{"n": 6, "claims": [
+ {"cause": {"entity": "S. canadensis", "entity_type": "taxon", "attribute": "leafing", "change": null},
+  "predicate": "prevents",
+  "effect": {"entity": "A. petiolata", "entity_type": "taxon", "attribute": "seed germination", "change": "unchanged"},
+  "negated": true, "causal_language": "no_relationship", "hedge": "probably", "amount": null, "condition": "because it leafs too late", "compared_to": null, "source": "this_study"},
+ {"cause": {"entity": "S. canadensis", "entity_type": "taxon", "attribute": "leafing", "change": null},
+  "predicate": "prevents",
+  "effect": {"entity": "A. petiolata", "entity_type": "taxon", "attribute": "seedling emergence", "change": "unchanged"},
+  "negated": true, "causal_language": "no_relationship", "hedge": "probably", "amount": null, "condition": "because it leafs too late", "compared_to": null, "source": "this_study"}]}
+]}

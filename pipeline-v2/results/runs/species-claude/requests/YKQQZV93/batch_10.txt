@@ -1,0 +1,30 @@
+Species named in this paper. When an entity is one of these species, write its full name as listed:
+- Alliaria petiolata (also written A. petiolata)
+- Sanguinaria canadensis (also written S. canadensis)
+- Claytonia virginica
+
+Extract claims from the lines marked Sentence only; Before is context.
+
+[1] Section: Discussion
+Before: Even though the spring populations of A. petiolata remained high, they did not worsen when densities of five or more ramets per square meter of S. canadensis were transplanted.
+Sentence: Given the reduced fruit set, a long-term implication is that populations of A. petiolata will decrease locally as long as immigration of new seeds does not counter this.
+
+[2] Section: Discussion
+Before: Given the reduced fruit set, a long-term implication is that populations of A. petiolata will decrease locally as long as immigration of new seeds does not counter this.
+Sentence: In a small woodlot, this is likely to occur with restoration efforts.
+
+[3] Section: Discussion
+Before: In a small woodlot, this is likely to occur with restoration efforts.
+Sentence: In larger, contiguous woodland infested with A. petiolata, this would be more difficult (e.g., doc:c93880d70d; doc:f11af06b89).
+
+[4] Section: Discussion
+Before: In larger, contiguous woodland infested with A. petiolata, this would be more difficult (e.g., doc:c93880d70d; doc:f11af06b89).
+Sentence: All else being equal, densities of 9 and 11 ramets/m2 of S. canadensis resulted in more successful competition with A. petiolata.
+
+[5] Section: Discussion
+Before: I did not design the experiment to test directly for the mechanism of competition, but the literature offers strong ideas.
+Sentence: Although competition can be for any limited resource, most understory plants tend to compete for light because nutrients and water are normally plentiful (doc:f8ad853175; doc:0372f86ea7; doc:372c77b0b9; doc:0e4479686d; doc:9d0d0e95b6).
+
+[6] Section: Discussion
+Before: Although competition can be for any limited resource, most understory plants tend to compete for light because nutrients and water are normally plentiful (doc:f8ad853175; doc:0372f86ea7; doc:372c77b0b9; doc:0e4479686d; doc:9d0d0e95b6).
+Sentence: Previous evidence for competitive superiority of A. petiolata indicates that its early emergence and competition for light are most important (doc:bcca1c7a2d; doc:406827e12e).

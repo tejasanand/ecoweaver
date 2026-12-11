@@ -1,0 +1,25 @@
+Extract claims from the lines marked Sentence only; Before is context.
+
+[1] Section: Results
+Before: Six M. erminea captures occurred in traps that also contained a mutilated mouse carcass.
+Sentence: There were varying relationships between the density of the rodent community by month and the rodent diet as revealed by the DNA analysis (Fig. 4).
+
+[2] Section: Results
+Before: There were varying relationships between the density of the rodent community by month and the rodent diet as revealed by the DNA analysis (Fig. 4).
+Sentence: Rodent density per month and numbers of oldfield species consumed per month were positively correlated ( R^2 = 0.166 , P = 0.041), while no relationship was detectable between rodent density and native plant consumption (R^2 = 0.0786, P = 0.43).
+
+[3] Section: Results
+Before: The latter result was explained by native plant consumption at both high and low rodent densities (July and November respectively).
+Sentence: No planted native prairie species were observed in the scat samples in most months of the winter and spring, suggesting that seeds released during autumn were completely consumed, harder to detect by rodents at those times, or that the rodents had switched their preferences to non-native species.
+
+[4] Section: Results
+Before: No planted native prairie species were observed in the scat samples in most months of the winter and spring, suggesting that seeds released during autumn were completely consumed, harder to detect by rodents at those times, or that the rodents had switched their preferences to non-native species.
+Sentence: This result indicates that rodents are not seed caching native prairie plants.
+
+[5] Section: Results
+Before: Three of the seven species had their seeds entirely consumed after 5 days (Fig. 4).
+Sentence: Seedling herbivory was only observed after all preferred seeds were taken, and only for two Asteraceae forb species out of the seven planted species ( F3,7 = 16.6 , P < 0.0001).
+
+[6] Section: Results
+Before: We detected no consumption of plant parts of adult native species in our captive feeding trials.
+Sentence: The exclosed plots had twice the abundance of planted native seedlings ( F1,5 = 5.92 , P = 0.0196) and significantly higher richness of planted species ( F1.5 = 13.8 , P < 0.001) than areas lacking protection from small mammals (Figs 2 and S1).

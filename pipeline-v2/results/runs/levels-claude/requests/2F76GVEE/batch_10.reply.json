@@ -1,0 +1,40 @@
+{"results": [
+{"n": 1, "claims": [
+ {"cause": {"entity": "donor site", "entity_type": "management_intervention", "attribute": null, "change": "occurred"},
+  "predicate": "causes",
+  "effect": {"entity": "propagules", "entity_type": "composite_variable", "attribute": "survival", "change": "increased"},
+  "negated": false, "causal_language": "uncertain_causal", "hedge": "it is important", "amount": "appropriate", "levels": [], "condition": "when planning peatland restoration", "compared_to": null, "source": "this_study"}]},
+{"n": 2, "claims": [
+ {"cause": {"entity": "peatland extraction", "entity_type": "management_intervention", "attribute": null, "change": "occurred"},
+  "predicate": "associated_with",
+  "effect": {"entity": "spontaneous revegetation", "entity_type": "environmental_process", "attribute": null, "change": "occurred"},
+  "negated": false, "causal_language": "associational", "hedge": "can", "amount": null, "levels": [], "condition": null, "compared_to": null, "source": "cited_work"},
+ {"cause": {"entity": "peatland extraction", "entity_type": "management_intervention", "attribute": null, "change": "occurred"},
+  "predicate": "associated_with",
+  "effect": {"entity": "moss", "entity_type": "composite_variable", "attribute": "cover", "change": "decreased"},
+  "negated": false, "causal_language": "associational", "hedge": "often", "amount": null, "levels": [], "condition": null, "compared_to": null, "source": "cited_work"}]},
+{"n": 3, "claims": [
+ {"cause": {"entity": "mosses", "entity_type": "composite_variable", "attribute": null, "change": "present"},
+  "predicate": "contributes_to",
+  "effect": {"entity": "peat", "entity_type": "environmental_process", "attribute": "accumulation", "change": null},
+  "negated": false, "causal_language": "direct_causal", "hedge": null, "amount": null, "levels": [], "condition": "in undisturbed peatlands", "compared_to": null, "source": "cited_work"}]},
+{"n": 4, "claims": [
+ {"cause": {"entity": "Sphagnum moss layer", "entity_type": "taxon", "attribute": null, "change": "present"},
+  "predicate": "enables",
+  "effect": {"entity": "hydrologic function", "entity_type": "environmental_process", "attribute": null, "change": "increased"},
+  "negated": false, "causal_language": "uncertain_causal", "hedge": "appears critical", "amount": "thick", "levels": [], "condition": "on restored cutover peatlands", "compared_to": null, "source": "cited_work"}]},
+{"n": 5, "claims": [
+ {"cause": {"entity": "vascular plants", "entity_type": "composite_variable", "attribute": null, "change": "present"},
+  "predicate": "contributes_to",
+  "effect": {"entity": "carbon sequestration", "entity_type": "environmental_process", "attribute": null, "change": null},
+  "negated": false, "causal_language": "direct_causal", "hedge": null, "amount": null, "levels": [], "condition": null, "compared_to": null, "source": "this_study"},
+ {"cause": {"entity": "graminoids", "entity_type": "composite_variable", "attribute": "cover", "change": null},
+  "predicate": "contributes_to",
+  "effect": {"entity": "carbon sequestration", "entity_type": "environmental_process", "attribute": null, "change": null},
+  "negated": false, "causal_language": "direct_causal", "hedge": null, "amount": null, "levels": [], "condition": null, "compared_to": null, "source": "this_study"}]},
+{"n": 6, "claims": [
+ {"cause": {"entity": "E. vaginatum", "entity_type": "taxon", "attribute": null, "change": "present"},
+  "predicate": "contributes_to",
+  "effect": {"entity": "CO2", "entity_type": "environmental_process", "attribute": "uptake", "change": "increased"},
+  "negated": false, "causal_language": "direct_causal", "hedge": "often", "amount": null, "levels": [], "condition": "initially following restoration", "compared_to": null, "source": "cited_work"}]}
+]}

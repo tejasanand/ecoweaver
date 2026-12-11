@@ -1,0 +1,41 @@
+Species named in this paper. When an entity is one of these species, write its full name as listed:
+- Zapus hudsonius (also written Z. hudsonius)
+- Conyza canadensis (also written C. canadensis)
+- Myodes gapperi (also written M. gapperi)
+- Sorex cinereus (also written S. cinereus)
+- Blarina brevicauda (also written B. brevicauda)
+- Mustela erminea (also written M. erminea)
+- Helianthus divaricatus (also written H. divaricatus)
+- Rudbeckia hirta (also written R. hirta)
+- Elymus canadensis (also written E. canadensis)
+- Bromus kalmii (also written B. kalmii)
+- Andropogon gerardii (also written A. gerardii)
+- Lespedeza capitata (also written L. capitata)
+- Mustela ermine (also written M. ermine)
+- Acer saccarhum (also written A. saccarhum)
+
+Extract claims from the lines marked Sentence only; Before is context.
+
+[1] Section: Summary
+Before: (start of section)
+Sentence: 1. Clarifying what species are being consumed at what times can improve our understanding of how anthropogenic change affects food web dynamics, with implications for community assembly including restoration.
+
+[2] Section: Summary
+Before: 1. Clarifying what species are being consumed at what times can improve our understanding of how anthropogenic change affects food web dynamics, with implications for community assembly including restoration.
+Sentence: This includes human-based changes to plant communities via species introductions, which can interact with consumer feeding preferences to indirectly alter assembly outcomes including reduced restoration success if planted species are preferentially targeted. - 2.
+
+[3] Section: Summary
+Before: The exceptions were August–September, when planted prairie species accounted for 87% of plants consumed and coincided with their peak seed production.
+Sentence: Cafeteria trials suggested diet seasonality to be explained by food limitation – native prairie seeds were consumed year-round when made available.
+
+[4] Section: Summary
+Before: Cafeteria trials suggested diet seasonality to be explained by food limitation – native prairie seeds were consumed year-round when made available.
+Sentence: Non-targeted oldfield species thus appeared to be of sufficient quality to support rodent populations (peaking at 23 individuals ha^1 in summer), but without rescuing rarer prairie species from targeted granivory and resulting in reduced prairie diversity outside of experimental exclosures. - 4.
+
+[5] Section: Summary
+Before: Synthesis and applications.
+Sentence: Our work illustrates how anthropogenic-based changes to producer communities may affect feeding pathways in grassland food webs, potentially facilitating establishment by non-target species via indirect consumer effects that can be difficult to detect.
+
+[6] Section: Summary
+Before: Our work illustrates how anthropogenic-based changes to producer communities may affect feeding pathways in grassland food webs, potentially facilitating establishment by non-target species via indirect consumer effects that can be difficult to detect.
+Sentence: These findings suggest that rodents may reduce the restoration success of tallgrass prairie in our region, with some planted species likely to suffer future recruitment difficulties due to granivory.

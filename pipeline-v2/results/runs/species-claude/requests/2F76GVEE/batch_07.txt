@@ -1,0 +1,37 @@
+Species named in this paper. When an entity is one of these species, write its full name as listed:
+- Salix pedicellaris (also written S. pedicellaris)
+- Polytrichum strictum (also written P. strictum)
+- Pohlia nutans (also written P. nutans)
+- Carex aquatilis (also written C. aquatilis)
+- Sphagnum angustifolium (also written S. angustifolium)
+- Lophozia ventricosa (also written L. ventricosa)
+- Carex canescens (also written C. canescens)
+- Eriophorum vaginatum (also written E. vaginatum)
+- Picea mariana
+- Oxycoccus microcarpus
+
+Extract claims from the lines marked Sentence only; Before is context.
+
+[1] Section: 4.3. Methane flux
+Before: Methane flux was significantly different between sites (Fig. 2; Kruskal–Wallis, df = 2, H = 10.71, p = 0.005).
+Sentence: Pairwise comparison indicated that the unrestored site CH4 flux was not significantly different from dry restored (Mann–Whitney, p = 0.11) or wet restored sites (Mann–Whitney, p = 0.04) although the latter is likely due only to the low number of replicate plots at the unrestored site.
+
+[2] Section: 4.3. Methane flux
+Before: Pairwise comparison indicated that the unrestored site CH4 flux was not significantly different from dry restored (Mann–Whitney, p = 0.11) or wet restored sites (Mann–Whitney, p = 0.04) although the latter is likely due only to the low number of replicate plots at the unrestored site.
+Sentence: Wet restored plots had significantly higher CH4 flux than dry restored plots (Mann–Whitney, p = 0.006).
+
+[3] Section: 4.3. Methane flux
+Before: Wet restored plots had significantly higher CH4 flux than dry restored plots (Mann–Whitney, p = 0.006).
+Sentence: Mean seasonal CH4 flux varied with water table with log (total season CH4 flux + 1) increasing as mean season water table position became shallower (Fig. 5; R^2 (adj)=0.25, p=0.057).
+
+[4] Section: 4.3. Methane flux
+Before: Mean seasonal CH4 flux varied with water table with log (total season CH4 flux + 1) increasing as mean season water table position became shallower (Fig. 5; R^2 (adj)=0.25, p=0.057).
+Sentence: Mean seasonal CH4 flux was not significantly related to total plant cover, total vascular plant cover, nor total graminoid cover.
+
+[5] Section: 4.4. Growing season carbon balance and global warming potential
+Before: (start of section)
+Sentence: Plot carbon balance between May and October 2012 was largely driven by CO2 exchange and thus patterns closely follow those of estimated growing season NEE.
+
+[6] Section: 4.4. Growing season carbon balance and global warming potential
+Before: Global warming potential (GWP) based on CO2 and CH4 exchange was 456–2481, –589 to 465 and –490 to 1292 g CO2 -e m^-2 at unrestored, dry restored and wet restored plots, respectively.
+Sentence: High GWP at unrestored and dry restored plots largely resulted from large CO2 effluxes, whereas CH4 efflux contributed more to GWP at wet restored plots.

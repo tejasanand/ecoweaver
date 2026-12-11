@@ -1,0 +1,25 @@
+Extract claims from the lines marked Sentence only; Before is context.
+
+[1] Section: 3.1. Carbon dioxide exchange
+Before: Flux was determined from the linear change in CO2 concentration over time correcting for chamber volume and ambient temperature as recorded with a thermocouple inserted into the chamber.
+Sentence: Short chamber closure times were used to limit heating inside the chamber headspace and data do not provide evidence of a deviation from a linear pattern of concentration change over time.
+
+[2] Section: 3.5. Data analysis
+Before: Growing season CO2 exchange was estimated by modeling GEP and ER for each sample plot.
+Sentence: Gross ecosystem photosynthesis was related to PAR using a rectangular hyperbola: where Q is the quantum efficiency and describes the initial slope of the hyperbola and GPmax is the theoretical maximum rate of GEP and represents the asymptote of the hyperbola.
+
+[3] Section: 3.5. Data analysis
+Before: Listed in order of declining coverage.
+Sentence: Ecosystem respiration was modeled using multiple linear regression with water table (WT) and soil temperature at 5 cm (T5) depth according to: where a, b and c are parameters fitted by least squares regression.
+
+[4] Section: 3.5. Data analysis
+Before: Thus, differences were evaluated using a Kruskal–Wallis test with pairwise comparisons using Mann–Whitney tests with Bonferroni correction resulting in ˛ of 0.017.
+Sentence: Previous research has suggested that water table position shallower than 20 cm below the surface leads to large increases in CH4 flux (e.g. doc:4187681cc5) and thus we used this water table position as the cutoff for wet and dry restored plots.
+
+[5] Section: 3.5. Data analysis
+Before: Seasonal CO2 exchange was estimated over a 130 day growing season (May 29–October 5) using environmental conditions measured at the meteorological station in 2011 combined with equations 1 and 2 and parameters determined for each sampling plot.
+Sentence: At the majority of plots there were no significant regressions between daily CH4 flux values and soil temperature or water table position.
+
+[6] Section: 4.1. Ecohydrological conditions
+Before: Moss cover remained low at many plots (Table 1) but reached 40% cover or greater in four of the 12 plots studied.
+Sentence: Water table position was significantly positively related to graminoid cover (linear regression, R2(adj) = 0.43, p = 0.012) but was not a significant predictor of total plant cover, total vascular cover, moss cover or shrub cover.

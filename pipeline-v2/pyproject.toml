@@ -1,0 +1,27 @@
+[project]
+name = "ecolink"
+version = "0.1.0"
+description = "Turn restoration-ecology papers into CAMO causal knowledge graphs."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "openai>=3.65.0",
+    "python-dotenv>=1.2.4",
+    "pyyaml>=6",
+]
+
+[project.scripts]
+ecolink = "ecolink.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ecolink"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

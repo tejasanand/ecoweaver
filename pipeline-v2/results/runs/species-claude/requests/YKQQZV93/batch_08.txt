@@ -1,0 +1,30 @@
+Species named in this paper. When an entity is one of these species, write its full name as listed:
+- Alliaria petiolata (also written A. petiolata)
+- Sanguinaria canadensis (also written S. canadensis)
+- Claytonia virginica
+
+Extract claims from the lines marked Sentence only; Before is context.
+
+[1] Section: Results
+Before: By the time the first leaves of S. canadensis appeared, most of the seedlings of A. petiolata have emerged and leafed (Fig. 1).
+Sentence: However, leafing at (initial) densities of S. canadensis above 7 ramets/m^2 was early enough to kill significantly more seedlings of A. petiolata before they matured; both the numbers of late-spring seedlings and the change in numbers of seedlings between early and late spring declined significantly at these densities by 2000 (Tables 1 & 3; Fig. 3).
+
+[2] Section: Results
+Before: However, leafing at (initial) densities of S. canadensis above 7 ramets/m^2 was early enough to kill significantly more seedlings of A. petiolata before they matured; both the numbers of late-spring seedlings and the change in numbers of seedlings between early and late spring declined significantly at these densities by 2000 (Tables 1 & 3; Fig. 3).
+Sentence: By summer, however, the leaves of S. canadensis senesced and, with such a large seed bank, there were no differences between density treatments in the numbers of autumn seedlings that emerged during summer or change in numbers of seedlings of A. petiolata between late spring and autumn (Tables 1 & 3).
+
+[3] Section: Results
+Before: By summer, however, the leaves of S. canadensis senesced and, with such a large seed bank, there were no differences between density treatments in the numbers of autumn seedlings that emerged during summer or change in numbers of seedlings of A. petiolata between late spring and autumn (Tables 1 & 3).
+Sentence: The numbers and sizes of rosettes of A. petiolata were affected more seriously in the sense that, by 2000, the initial densities of even 5 ramets/m^2 of S. canadensis significantly harmed early-spring, late-spring, and autumn rosettes (Tables 2 & 3; Figs. 3 & 4).
+
+[4] Section: Results
+Before: Below this density, rosette numbers and sizes increased over time (Tables 2 & 3; Figs. 3 & 4).
+Sentence: Because there were no significant changes in the numbers of rosettes between year 1 autumn and year 2 early spring or year 2 early spring and year 2 late spring, it means that the impact was probably related to the effect of S. canadensis on seedlings as opposed to any direct suppression of rosettes of A. petiolata.
+
+[5] Section: Results
+Before: Because there were no significant changes in the numbers of rosettes between year 1 autumn and year 2 early spring or year 2 early spring and year 2 late spring, it means that the impact was probably related to the effect of S. canadensis on seedlings as opposed to any direct suppression of rosettes of A. petiolata.
+Sentence: Higher densities of S. canadensis likely killed or harmed enough seedlings of A. petiolata so that there were fewer survivors to produce year 1 rosettes, and those that survived produced smaller rosettes (Tables 1 & 2; Figs. 3 & 4).
+
+[6] Section: Results
+Before: MS¼mean square error.
+Sentence: The number of stem leaves, gross leaf area, number of flowers, number of siliques, and height at final flowering were all significantly suppressed by S. canadensis at intermediate and higher densities of 7, 9, 11, 15, and 20 ramets/m2 (Tables 1 & 3).

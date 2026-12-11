@@ -1,0 +1,37 @@
+Species named in this paper. When an entity is one of these species, write its full name as listed:
+- Salix pedicellaris (also written S. pedicellaris)
+- Polytrichum strictum (also written P. strictum)
+- Pohlia nutans (also written P. nutans)
+- Carex aquatilis (also written C. aquatilis)
+- Sphagnum angustifolium (also written S. angustifolium)
+- Lophozia ventricosa (also written L. ventricosa)
+- Carex canescens (also written C. canescens)
+- Eriophorum vaginatum (also written E. vaginatum)
+- Picea mariana
+- Oxycoccus microcarpus
+
+Extract claims from the lines marked Sentence only; Before is context.
+
+[1] Section: 5. Discussion
+Before: (start of section)
+Sentence: Ongoing research on greenhouse gas exchange following peatland rewetting and restoration suggests that these activities greatly reduce carbon and greenhouse gas losses to the atmosphere (e.g. doc:88fc221c6b; doc:7a541d4ee5) and may return peatlands to carbon sinks over time (doc:bee0331822).
+
+[2] Section: 5. Discussion
+Before: Ongoing research on greenhouse gas exchange following peatland rewetting and restoration suggests that these activities greatly reduce carbon and greenhouse gas losses to the atmosphere (e.g. doc:88fc221c6b; doc:7a541d4ee5) and may return peatlands to carbon sinks over time (doc:bee0331822).
+Sentence: On the other hand, rewetting and colonization by aerenchymatous species (e.g. Carex spp, Eriophorum spp) can lead to large increases in CH4 flux (doc:db8c612a91; doc:5aeb3385d1; doc:7551ffdf4c).
+
+[3] Section: 5. Discussion
+Before: On the other hand, rewetting and colonization by aerenchymatous species (e.g. Carex spp, Eriophorum spp) can lead to large increases in CH4 flux (doc:db8c612a91; doc:5aeb3385d1; doc:7551ffdf4c).
+Sentence: The present study supports these trends with restoration resulting in a shift in mean growing season net CO2 and CH4 fluxes from 378 g CO2—C and -0.2 g CH4—C at the unrestored site to -30 g CO2—C and 3.7 g CH4—C at the restored site.
+
+[4] Section: 5. Discussion
+Before: Growing season NEE in a cutover peatland in Finland 1-3 yr following rewetting was 44 to -65 g CO2 –C m^-2 (doc:bee0331822).
+Sentence: As with the present study, Tuittila et al. (doc:bee0331822) also reported a link between vascular plant cover and wetness resulting in increased CO2 sequestration in wetter zones.
+
+[5] Section: 5. Discussion
+Before: In Canada, Waddington et al. (doc:9cab941fc2) report development of a growing season CO2 sink of -20 g C m^-2 in the third year post-restoration for a restored cutover bog in Quebec, while CH4 emissions in the same year were 3.1 g CH4-C m^-2 (doc:7551ffdf4c).
+Sentence: These values are similar to those reported in the present study suggesting that the continental climate does not greatly impact the effect of restoration on CO2 and CH4 fluxes, at least in the short term.
+
+[6] Section: 5. Discussion
+Before: These values are similar to those reported in the present study suggesting that the continental climate does not greatly impact the effect of restoration on CO2 and CH4 fluxes, at least in the short term.
+Sentence: Based on measurements at the same Quebec site 10 yr after restoration, Strack and Zuback (doc:7a541d4ee5) determined that the site was annually a source of 102 g CO2 –C m^-2 and 0.8 g CH4 –C m^-2, likely due to the dry conditions during the study period.

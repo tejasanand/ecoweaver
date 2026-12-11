@@ -1,0 +1,264 @@
+{
+ "results": [
+  {
+   "n": 1,
+   "claims": [
+    {
+     "cause": {
+      "entity": "peatland restoration",
+      "entity_type": "management_intervention",
+      "attribute": null,
+      "change": "occurred"
+     },
+     "predicate": "enables",
+     "effect": {
+      "entity": "GHG mitigation",
+      "entity_type": "environmental_process",
+      "attribute": null,
+      "change": "occurred"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "possible",
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "cited_work"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "claims": [
+    {
+     "cause": {
+      "entity": "restoration",
+      "entity_type": "management_intervention",
+      "attribute": null,
+      "change": "occurred"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "growing season CO2 sink",
+      "entity_type": "environmental_process",
+      "attribute": null,
+      "change": "present"
+     },
+     "negated": false,
+     "causal_language": "direct_causal",
+     "hedge": null,
+     "amount": null,
+     "levels": [],
+     "condition": "on a cutover peatland in the Western Boreal Plain Ecozone in Alberta, Canada, 3 yr following restoration",
+     "compared_to": "unrestored plots",
+     "source": "this_study"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "claims": [
+    {
+     "cause": {
+      "entity": "restoration",
+      "entity_type": "management_intervention",
+      "attribute": null,
+      "change": "occurred"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "CH4 source",
+      "entity_type": "environmental_process",
+      "attribute": null,
+      "change": "present"
+     },
+     "negated": false,
+     "causal_language": "direct_causal",
+     "hedge": null,
+     "amount": null,
+     "levels": [],
+     "condition": "over the growing season",
+     "compared_to": "small CH4 sink",
+     "source": "this_study"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "claims": [
+    {
+     "cause": {
+      "entity": "restoration",
+      "entity_type": "management_intervention",
+      "attribute": null,
+      "change": "occurred"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "plant",
+      "entity_type": "composite_variable",
+      "attribute": "cover",
+      "change": "increased"
+     },
+     "negated": false,
+     "causal_language": "direct_causal",
+     "hedge": null,
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": "before restoration",
+     "source": "this_study"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "claims": [
+    {
+     "cause": {
+      "entity": "water table",
+      "entity_type": "environmental_variable",
+      "attribute": "position",
+      "change": null
+     },
+     "predicate": "associated_with",
+     "effect": {
+      "entity": "CO2",
+      "entity_type": "environmental_process",
+      "attribute": "flux",
+      "change": null
+     },
+     "negated": false,
+     "causal_language": "associational",
+     "hedge": null,
+     "amount": null,
+     "levels": [],
+     "condition": "on the restored peatland",
+     "compared_to": null,
+     "source": "this_study"
+    },
+    {
+     "cause": {
+      "entity": "water table",
+      "entity_type": "environmental_variable",
+      "attribute": "position",
+      "change": null
+     },
+     "predicate": "associated_with",
+     "effect": {
+      "entity": "CH4",
+      "entity_type": "environmental_process",
+      "attribute": "flux",
+      "change": null
+     },
+     "negated": false,
+     "causal_language": "associational",
+     "hedge": null,
+     "amount": null,
+     "levels": [],
+     "condition": "on the restored peatland",
+     "compared_to": null,
+     "source": "this_study"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "claims": [
+    {
+     "cause": {
+      "entity": "water table",
+      "entity_type": "environmental_variable",
+      "attribute": null,
+      "change": "increased"
+     },
+     "predicate": "associated_with",
+     "effect": {
+      "entity": "graminoid",
+      "entity_type": "composite_variable",
+      "attribute": "cover",
+      "change": "increased"
+     },
+     "negated": false,
+     "causal_language": "associational",
+     "hedge": null,
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    },
+    {
+     "cause": {
+      "entity": "water table",
+      "entity_type": "environmental_variable",
+      "attribute": null,
+      "change": "increased"
+     },
+     "predicate": "associated_with",
+     "effect": {
+      "entity": "vascular plant",
+      "entity_type": "composite_variable",
+      "attribute": "cover",
+      "change": "increased"
+     },
+     "negated": false,
+     "causal_language": "associational",
+     "hedge": "often",
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    },
+    {
+     "cause": {
+      "entity": "water table",
+      "entity_type": "environmental_variable",
+      "attribute": null,
+      "change": "increased"
+     },
+     "predicate": "associated_with",
+     "effect": {
+      "entity": "total plant",
+      "entity_type": "composite_variable",
+      "attribute": "cover",
+      "change": "increased"
+     },
+     "negated": false,
+     "causal_language": "associational",
+     "hedge": "often",
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    },
+    {
+     "cause": {
+      "entity": "plant",
+      "entity_type": "composite_variable",
+      "attribute": "cover",
+      "change": "increased"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "CO2",
+      "entity_type": "environmental_process",
+      "attribute": "net uptake",
+      "change": "increased"
+     },
+     "negated": false,
+     "causal_language": "direct_causal",
+     "hedge": null,
+     "amount": null,
+     "levels": [],
+     "condition": "at wetter sites",
+     "compared_to": null,
+     "source": "this_study"
+    }
+   ]
+  }
+ ]
+}

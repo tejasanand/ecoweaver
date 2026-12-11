@@ -1,0 +1,2062 @@
+graph_id: ecolink:2F76GVEE
+schema_version: 0.10.0
+provenance:
+  ontology_framework: ELMO + CAMO
+  causal_mosaic_version: 0.10.0
+  created: '2026-12-10T01:41:50+00:00'
+  source_corpus: corpus/2F76GVEE.md
+  exporter_version: ecolink-0.1.0
+source_document:
+  document_id: 01e5a2f3da
+  doi: 10.1016/j.ecoleng.2013.12.013
+  title: Growing season carbon dioxide and methane exchange at a restored peatland
+    on the Western Boreal Plain
+  journal: Ecological Engineering
+  authors: &id001
+  - Strack, Maria
+  - Keith, Arnold Magnus
+  - Xu, Bin
+  year: 2014
+source_documents:
+- document_id: 01e5a2f3da
+  doi: 10.1016/j.ecoleng.2013.12.013
+  title: Growing season carbon dioxide and methane exchange at a restored peatland
+    on the Western Boreal Plain
+  journal: Ecological Engineering
+  authors: *id001
+  year: 2014
+nodes:
+- id: causal_mosaic:restoration_occurred_9172
+  name: restoration
+  entity_type: management_intervention
+  entity_term: restoration
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:peatland_co2_flux_decreased_11e9
+  name: peatland CO2 flux
+  entity_type: composite_variable
+  entity_term: peatland
+  measured_attribute: CO2 flux
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:peatland_ch4_flux_increased_58fc
+  name: peatland CH4 flux
+  entity_type: composite_variable
+  entity_term: peatland
+  measured_attribute: CH4 flux
+  state_or_change_qualifier: increased
+- id: causal_mosaic:vascular_vegetation_cover_74f6
+  name: vascular vegetation cover
+  entity_type: composite_variable
+  entity_term: vascular vegetation
+  measured_attribute: cover
+- id: causal_mosaic:peatland_co2_exchange_70bc
+  name: peatland CO2 exchange
+  entity_type: composite_variable
+  entity_term: peatland
+  measured_attribute: CO2 exchange
+- id: causal_mosaic:water_table_position_047c
+  name: water table position
+  entity_type: environmental_variable
+  entity_term: water table
+  measured_attribute: position
+- id: causal_mosaic:water_table_position_increased_c9a8
+  name: water table position
+  entity_type: environmental_variable
+  entity_term: water table
+  measured_attribute: position
+  state_or_change_qualifier: increased
+- id: causal_mosaic:dry_microsites_moisture_decreased_3e8b
+  name: dry microsites moisture
+  entity_type: environmental_variable
+  entity_term: dry microsites
+  measured_attribute: moisture
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:peatland_greenhouse_gas_emissions_increased_446e
+  name: peatland greenhouse gas emissions
+  entity_type: composite_variable
+  entity_term: peatland
+  measured_attribute: greenhouse gas emissions
+  state_or_change_qualifier: increased
+- id: causal_mosaic:wet_sites_moisture_increased_7afb
+  name: wet sites moisture
+  entity_type: environmental_variable
+  entity_term: wet sites
+  measured_attribute: moisture
+  state_or_change_qualifier: increased
+- id: causal_mosaic:peatland_carbon_accumulation_increased_a2a0
+  name: peatland carbon accumulation
+  entity_type: composite_variable
+  entity_term: peatland
+  measured_attribute: carbon accumulation
+  state_or_change_qualifier: increased
+- id: causal_mosaic:removal_of_vegetation_occurred_8c4b
+  name: removal of vegetation
+  entity_type: management_intervention
+  entity_term: removal of vegetation
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:co2_emission_increased_76a5
+  name: CO2 emission
+  entity_type: environmental_variable
+  entity_term: CO2
+  measured_attribute: emission
+  state_or_change_qualifier: increased
+- id: causal_mosaic:drawing_down_of_the_water_table_occurred_94ea
+  name: drawing down of the water table
+  entity_type: management_intervention
+  entity_term: drawing down of the water table
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:co2_source_decreased_c6c7
+  name: CO2 source
+  entity_type: environmental_variable
+  entity_term: CO2
+  measured_attribute: source
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:co2_sink_present_893c
+  name: CO2 sink
+  entity_type: environmental_variable
+  entity_term: CO2
+  measured_attribute: sink
+  state_or_change_qualifier: present
+- id: causal_mosaic:ch4_efflux_increased_2074
+  name: CH4 efflux
+  entity_type: environmental_variable
+  entity_term: CH4
+  measured_attribute: efflux
+  state_or_change_qualifier: increased
+- id: causal_mosaic:water_table_03f0
+  name: water table
+  entity_type: environmental_variable
+  entity_term: water table
+- id: causal_mosaic:ghg_exchange_rates_7fcc
+  name: GHG exchange rates
+  entity_type: composite_variable
+  entity_term: GHG
+  measured_attribute: exchange rates
+- id: causal_mosaic:plant_cover_a17b
+  name: plant cover
+  entity_type: composite_variable
+  entity_term: plant cover
+- id: causal_mosaic:par_f135
+  name: PAR
+  entity_type: environmental_variable
+  entity_term: PAR
+- id: causal_mosaic:gross_ecosystem_photosynthesis_rate_f2f3
+  name: gross ecosystem photosynthesis rate
+  entity_type: composite_variable
+  entity_term: gross ecosystem photosynthesis
+  measured_attribute: rate
+- id: causal_mosaic:ecosystem_respiration_rate_9830
+  name: ecosystem respiration rate
+  entity_type: composite_variable
+  entity_term: ecosystem respiration
+  measured_attribute: rate
+- id: causal_mosaic:soil_temperature_at_5_cm_depth_temperature_0f24
+  name: soil temperature at 5 cm depth temperature
+  entity_type: environmental_variable
+  entity_term: soil temperature at 5 cm depth
+  measured_attribute: temperature
+- id: causal_mosaic:soil_temperature_temperature_4886
+  name: soil temperature temperature
+  entity_type: environmental_variable
+  entity_term: soil temperature
+  measured_attribute: temperature
+- id: causal_mosaic:daily_ch4_flux_flux_unchanged_629b
+  name: daily CH4 flux flux
+  entity_type: environmental_variable
+  entity_term: daily CH4 flux
+  measured_attribute: flux
+  state_or_change_qualifier: unchanged
+- id: causal_mosaic:water_table_position_position_4e68
+  name: water table position position
+  entity_type: environmental_variable
+  entity_term: water table position
+  measured_attribute: position
+- id: causal_mosaic:graminoid_cover_increased_61c7
+  name: graminoid cover
+  entity_type: composite_variable
+  entity_term: graminoid
+  measured_attribute: cover
+  state_or_change_qualifier: increased
+- id: causal_mosaic:total_plant_cover_unchanged_26df
+  name: total plant cover
+  entity_type: composite_variable
+  entity_term: total plant
+  measured_attribute: cover
+  state_or_change_qualifier: unchanged
+- id: causal_mosaic:total_vascular_cover_unchanged_e408
+  name: total vascular cover
+  entity_type: composite_variable
+  entity_term: total vascular
+  measured_attribute: cover
+  state_or_change_qualifier: unchanged
+- id: causal_mosaic:moss_cover_unchanged_ec05
+  name: moss cover
+  entity_type: composite_variable
+  entity_term: moss
+  measured_attribute: cover
+  state_or_change_qualifier: unchanged
+- id: causal_mosaic:shrub_cover_unchanged_02ff
+  name: shrub cover
+  entity_type: composite_variable
+  entity_term: shrub
+  measured_attribute: cover
+  state_or_change_qualifier: unchanged
+- id: causal_mosaic:restored_plots_94e8
+  name: restored plots
+  entity_type: management_intervention
+  entity_term: restored plots
+- id: causal_mosaic:moss_cover_increased_2497
+  name: moss cover
+  entity_type: composite_variable
+  entity_term: moss
+  measured_attribute: cover
+  state_or_change_qualifier: increased
+- id: causal_mosaic:shrub_cover_increased_4d5a
+  name: shrub cover
+  entity_type: composite_variable
+  entity_term: shrub
+  measured_attribute: cover
+  state_or_change_qualifier: increased
+- id: causal_mosaic:vascular_plant_cover_increased_7b37
+  name: vascular plant cover
+  entity_type: composite_variable
+  entity_term: vascular plant
+  measured_attribute: cover
+  state_or_change_qualifier: increased
+- id: causal_mosaic:restored_site_5af9
+  name: restored site
+  entity_type: management_intervention
+  entity_term: restored site
+- id: causal_mosaic:gepmax_increased_8558
+  name: GEPmax
+  entity_type: environmental_variable
+  entity_term: GEPmax
+  state_or_change_qualifier: increased
+- id: causal_mosaic:neemax_increased_f84d
+  name: NEEmax
+  entity_type: environmental_variable
+  entity_term: NEEmax
+  state_or_change_qualifier: increased
+- id: causal_mosaic:neemax_unchanged_cb7b
+  name: NEEmax
+  entity_type: environmental_variable
+  entity_term: NEEmax
+  state_or_change_qualifier: unchanged
+- id: causal_mosaic:ecosystem_respiration_increased_f41a
+  name: ecosystem respiration
+  entity_type: environmental_variable
+  entity_term: ecosystem respiration
+  state_or_change_qualifier: increased
+- id: causal_mosaic:ecosystem_respiration_unchanged_32fc
+  name: ecosystem respiration
+  entity_type: environmental_variable
+  entity_term: ecosystem respiration
+  state_or_change_qualifier: unchanged
+- id: causal_mosaic:gepmax_8a5f
+  name: GEPmax
+  entity_type: environmental_variable
+  entity_term: GEPmax
+- id: causal_mosaic:neemax_bb1e
+  name: NEEmax
+  entity_type: environmental_variable
+  entity_term: NEEmax
+- id: causal_mosaic:gepmax_c872
+  name: GEPmax
+  entity_type: composite_variable
+  entity_term: GEPmax
+- id: causal_mosaic:ecosystem_respiration_6b2b
+  name: ecosystem respiration
+  entity_type: composite_variable
+  entity_term: ecosystem respiration
+- id: causal_mosaic:water_table_position_9560
+  name: water table position
+  entity_type: environmental_variable
+  entity_term: water table position
+- id: causal_mosaic:ecosystem_respiration_unchanged_e050
+  name: ecosystem respiration
+  entity_type: composite_variable
+  entity_term: ecosystem respiration
+  state_or_change_qualifier: unchanged
+- id: causal_mosaic:ecosystem_respiration_variation_b36d
+  name: ecosystem respiration variation
+  entity_type: composite_variable
+  entity_term: ecosystem respiration
+  measured_attribute: variation
+- id: causal_mosaic:vascular_plant_cover_cover_34cc
+  name: vascular plant cover cover
+  entity_type: composite_variable
+  entity_term: vascular plant cover
+  measured_attribute: cover
+- id: causal_mosaic:gepmax_log_f823
+  name: GEPmax log
+  entity_type: composite_variable
+  entity_term: GEPmax
+  measured_attribute: log
+- id: causal_mosaic:graminoid_cover_cover_40c6
+  name: graminoid cover cover
+  entity_type: composite_variable
+  entity_term: graminoid cover
+  measured_attribute: cover
+- id: causal_mosaic:site_033f
+  name: site
+  entity_type: environmental_variable
+  entity_term: site
+- id: causal_mosaic:methane_flux_270f
+  name: methane flux
+  entity_type: environmental_variable
+  entity_term: methane flux
+- id: causal_mosaic:unrestored_site_present_d01e
+  name: unrestored site
+  entity_type: management_intervention
+  entity_term: unrestored site
+  state_or_change_qualifier: present
+- id: causal_mosaic:ch4_flux_flux_unchanged_8e58
+  name: CH4 flux flux
+  entity_type: environmental_variable
+  entity_term: CH4 flux
+  measured_attribute: flux
+  state_or_change_qualifier: unchanged
+- id: causal_mosaic:dry_restored_site_present_8e54
+  name: dry restored site
+  entity_type: management_intervention
+  entity_term: dry restored site
+  state_or_change_qualifier: present
+- id: causal_mosaic:wet_restored_site_present_65d5
+  name: wet restored site
+  entity_type: management_intervention
+  entity_term: wet restored site
+  state_or_change_qualifier: present
+- id: causal_mosaic:wet_restored_plots_present_d12a
+  name: wet restored plots
+  entity_type: management_intervention
+  entity_term: wet restored plots
+  state_or_change_qualifier: present
+- id: causal_mosaic:ch4_flux_flux_increased_1f2c
+  name: CH4 flux flux
+  entity_type: environmental_variable
+  entity_term: CH4 flux
+  measured_attribute: flux
+  state_or_change_qualifier: increased
+- id: causal_mosaic:dry_restored_plots_present_7c38
+  name: dry restored plots
+  entity_type: management_intervention
+  entity_term: dry restored plots
+  state_or_change_qualifier: present
+- id: causal_mosaic:ch4_flux_flux_decreased_4ea5
+  name: CH4 flux flux
+  entity_type: environmental_variable
+  entity_term: CH4 flux
+  measured_attribute: flux
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:mean_season_water_table_position_position_increase_95e4
+  name: mean season water table position position
+  entity_type: environmental_variable
+  entity_term: mean season water table position
+  measured_attribute: position
+  state_or_change_qualifier: increased
+- id: causal_mosaic:total_season_ch4_flux_flux_increased_8451
+  name: total season CH4 flux flux
+  entity_type: environmental_variable
+  entity_term: total season CH4 flux
+  measured_attribute: flux
+  state_or_change_qualifier: increased
+- id: causal_mosaic:total_plant_cover_cover_present_4be0
+  name: total plant cover cover
+  entity_type: composite_variable
+  entity_term: total plant cover
+  measured_attribute: cover
+  state_or_change_qualifier: present
+- id: causal_mosaic:mean_seasonal_ch4_flux_flux_unchanged_eb12
+  name: mean seasonal CH4 flux flux
+  entity_type: environmental_variable
+  entity_term: mean seasonal CH4 flux
+  measured_attribute: flux
+  state_or_change_qualifier: unchanged
+- id: causal_mosaic:total_vascular_plant_cover_cover_present_51cc
+  name: total vascular plant cover cover
+  entity_type: composite_variable
+  entity_term: total vascular plant cover
+  measured_attribute: cover
+  state_or_change_qualifier: present
+- id: causal_mosaic:total_graminoid_cover_cover_present_4461
+  name: total graminoid cover cover
+  entity_type: composite_variable
+  entity_term: total graminoid cover
+  measured_attribute: cover
+  state_or_change_qualifier: present
+- id: causal_mosaic:co2_exchange_present_1034
+  name: CO2 exchange
+  entity_type: environmental_process
+  entity_term: CO2 exchange
+  state_or_change_qualifier: present
+- id: causal_mosaic:plot_carbon_balance_balance_present_2a80
+  name: plot carbon balance balance
+  entity_type: environmental_variable
+  entity_term: plot carbon balance
+  measured_attribute: balance
+  state_or_change_qualifier: present
+- id: causal_mosaic:co2_effluxes_efflux_increased_a12e
+  name: CO2 effluxes efflux
+  entity_type: environmental_process
+  entity_term: CO2 effluxes
+  measured_attribute: efflux
+  state_or_change_qualifier: increased
+- id: causal_mosaic:gwp_potential_increased_dad1
+  name: GWP potential
+  entity_type: environmental_variable
+  entity_term: GWP
+  measured_attribute: potential
+  state_or_change_qualifier: increased
+- id: causal_mosaic:ch4_efflux_efflux_present_b76f
+  name: CH4 efflux efflux
+  entity_type: environmental_process
+  entity_term: CH4 efflux
+  measured_attribute: efflux
+  state_or_change_qualifier: present
+- id: causal_mosaic:net_co2_flux_flux_decreased_2a20
+  name: net CO2 flux flux
+  entity_type: environmental_variable
+  entity_term: net CO2 flux
+  measured_attribute: flux
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:net_ch4_flux_flux_increased_c9df
+  name: net CH4 flux flux
+  entity_type: environmental_variable
+  entity_term: net CH4 flux
+  measured_attribute: flux
+  state_or_change_qualifier: increased
+- id: causal_mosaic:continental_climate_984e
+  name: continental climate
+  entity_type: environmental_variable
+  entity_term: continental climate
+- id: causal_mosaic:effect_of_restoration_on_co2_and_ch4_fluxes_magnit_51c4
+  name: effect of restoration on CO2 and CH4 fluxes magnitude
+  entity_type: composite_variable
+  entity_term: effect of restoration on CO2 and CH4 fluxes
+  measured_attribute: magnitude
+  state_or_change_qualifier: unchanged
+- id: causal_mosaic:rewetting_occurred_68cc
+  name: rewetting
+  entity_type: management_intervention
+  entity_term: rewetting
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:plants_colonization_occurred_10bf
+  name: plants colonization
+  entity_type: composite_variable
+  entity_term: plants
+  measured_attribute: colonization
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:peat_chemistry_ph_d4e1
+  name: peat chemistry pH
+  entity_type: environmental_variable
+  entity_term: peat chemistry
+  measured_attribute: pH
+- id: causal_mosaic:spontaneous_colonization_occurred_5725
+  name: spontaneous colonization
+  entity_type: environmental_process
+  entity_term: spontaneous colonization
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:ph_increased_0ff7
+  name: pH
+  entity_type: environmental_variable
+  entity_term: pH
+  state_or_change_qualifier: increased
+- id: causal_mosaic:minerotrophic_or_fen_like_conditions_present_69c1
+  name: minerotrophic or fen-like conditions
+  entity_type: environmental_process
+  entity_term: minerotrophic or fen-like conditions
+  state_or_change_qualifier: present
+- id: causal_mosaic:application_of_donor_material_occurred_6eb6
+  name: application of donor material
+  entity_type: management_intervention
+  entity_term: application of donor material
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:propagule_survival_increased_3cc6
+  name: propagule survival
+  entity_type: composite_variable
+  entity_term: propagule
+  measured_attribute: survival
+  state_or_change_qualifier: increased
+- id: causal_mosaic:graminoid_cover_cover_present_4ff3
+  name: graminoid cover cover
+  entity_type: composite_variable
+  entity_term: graminoid cover
+  measured_attribute: cover
+  state_or_change_qualifier: present
+- id: causal_mosaic:carbon_sequestration_increased_728f
+  name: carbon sequestration
+  entity_type: environmental_variable
+  entity_term: carbon
+  measured_attribute: sequestration
+  state_or_change_qualifier: increased
+- id: causal_mosaic:moss_establishment_occurred_bf7e
+  name: moss establishment
+  entity_type: management_intervention
+  entity_term: moss establishment
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:restored_peatlands_long_term_ecohydrological_funct_5155
+  name: restored peatlands long-term ecohydrological function
+  entity_type: composite_variable
+  entity_term: restored peatlands
+  measured_attribute: long-term ecohydrological function
+  state_or_change_qualifier: present
+- id: causal_mosaic:vascular_plants_present_6516
+  name: vascular plants
+  entity_type: composite_variable
+  entity_term: vascular plants
+  state_or_change_qualifier: present
+- id: causal_mosaic:post_restoration_carbon_sequestration_increased_5193
+  name: post-restoration carbon sequestration
+  entity_type: environmental_process
+  entity_term: post-restoration carbon sequestration
+  state_or_change_qualifier: increased
+- id: causal_mosaic:sphagnum_dominated_areas_water_table_depth_increas_b891
+  name: Sphagnum dominated areas water table depth
+  entity_type: composite_variable
+  entity_term: Sphagnum dominated areas
+  measured_attribute: water table depth
+  state_or_change_qualifier: increased
+- id: causal_mosaic:peat_accumulation_rates_rate_decreased_dfaa
+  name: peat accumulation rates rate
+  entity_type: environmental_process
+  entity_term: peat accumulation rates
+  measured_attribute: rate
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:fen_type_vegetation_present_8892
+  name: fen-type vegetation
+  entity_type: composite_variable
+  entity_term: fen-type vegetation
+  state_or_change_qualifier: present
+- id: causal_mosaic:peat_accumulation_rate_increased_bb3c
+  name: peat accumulation rate
+  entity_type: environmental_process
+  entity_term: peat accumulation
+  measured_attribute: rate
+  state_or_change_qualifier: increased
+- id: causal_mosaic:relationship_between_water_table_and_co2_exchange__3b90
+  name: relationship between water table and CO2 exchange
+  entity_type: composite_variable
+  entity_term: relationship between water table and CO2 exchange
+  state_or_change_qualifier: present
+- id: causal_mosaic:water_table_position_present_276e
+  name: water table position
+  entity_type: environmental_variable
+  entity_term: water table
+  measured_attribute: position
+  state_or_change_qualifier: present
+- id: causal_mosaic:ch4_flux_flux_present_ae5b
+  name: CH4 flux flux
+  entity_type: environmental_variable
+  entity_term: CH4 flux
+  measured_attribute: flux
+  state_or_change_qualifier: present
+- id: causal_mosaic:wet_restored_sites_moisture_present_f497
+  name: wet restored sites moisture
+  entity_type: composite_variable
+  entity_term: wet restored sites
+  measured_attribute: moisture
+  state_or_change_qualifier: present
+- id: causal_mosaic:seasonal_co2_sink_magnitude_increased_68c1
+  name: seasonal CO2 sink magnitude
+  entity_type: environmental_process
+  entity_term: seasonal CO2 sink
+  measured_attribute: magnitude
+  state_or_change_qualifier: increased
+- id: causal_mosaic:ch4_source_magnitude_increased_ff57
+  name: CH4 source magnitude
+  entity_type: environmental_process
+  entity_term: CH4 source
+  measured_attribute: magnitude
+  state_or_change_qualifier: increased
+- id: causal_mosaic:gwp_from_co2_and_ch4_value_decreased_a32b
+  name: GWP from CO2 and CH4 value
+  entity_type: composite_variable
+  entity_term: GWP from CO2 and CH4
+  measured_attribute: value
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:high_emissions_of_co2_emissions_present_387f
+  name: high emissions of CO2 emissions
+  entity_type: environmental_variable
+  entity_term: high emissions of CO2
+  measured_attribute: emissions
+  state_or_change_qualifier: present
+- id: causal_mosaic:very_dry_plots_ghg_source_status_present_e627
+  name: very dry plots GHG source status
+  entity_type: composite_variable
+  entity_term: very dry plots
+  measured_attribute: GHG source status
+  state_or_change_qualifier: present
+- id: causal_mosaic:high_ch4_efflux_efflux_present_a6a2
+  name: high CH4 efflux efflux
+  entity_type: environmental_variable
+  entity_term: high CH4 efflux
+  measured_attribute: efflux
+  state_or_change_qualifier: present
+- id: causal_mosaic:very_wet_plots_ghg_source_status_present_f94c
+  name: very wet plots GHG source status
+  entity_type: composite_variable
+  entity_term: very wet plots
+  measured_attribute: GHG source status
+  state_or_change_qualifier: present
+- id: causal_mosaic:n2o_fluxes_flux_present_95d3
+  name: N2O fluxes flux
+  entity_type: environmental_variable
+  entity_term: N2O fluxes
+  measured_attribute: flux
+  state_or_change_qualifier: present
+- id: causal_mosaic:measured_gwp_value_increased_2d1d
+  name: measured GWP value
+  entity_type: composite_variable
+  entity_term: measured GWP
+  measured_attribute: value
+  state_or_change_qualifier: increased
+- id: causal_mosaic:vegetation_establishment_following_restoration_occ_2a9d
+  name: vegetation establishment following restoration
+  entity_type: management_intervention
+  entity_term: vegetation establishment following restoration
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:n2o_flux_flux_decreased_c2e2
+  name: N2O flux flux
+  entity_type: environmental_variable
+  entity_term: N2O flux
+  measured_attribute: flux
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:c_n_ratio_present_bcfd
+  name: C/N ratio
+  entity_type: environmental_variable
+  entity_term: C/N ratio
+  state_or_change_qualifier: present
+- id: causal_mosaic:n2o_emissions_decreased_ec1a
+  name: N2O emissions
+  entity_type: environmental_variable
+  entity_term: N2O
+  measured_attribute: emissions
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:water_table_depth_present_d6e5
+  name: water table depth
+  entity_type: environmental_variable
+  entity_term: water table
+  measured_attribute: depth
+  state_or_change_qualifier: present
+- id: causal_mosaic:ghg_sink_magnitude_increased_e155
+  name: GHG sink magnitude
+  entity_type: composite_variable
+  entity_term: GHG sink
+  measured_attribute: magnitude
+  state_or_change_qualifier: increased
+- id: causal_mosaic:leveling_the_peatland_occurred_1ea1
+  name: leveling the peatland
+  entity_type: management_intervention
+  entity_term: leveling the peatland
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:greenhouse_gas_emission_reductions_increased_3eaa
+  name: greenhouse gas emission reductions
+  entity_type: composite_variable
+  entity_term: greenhouse gas emission reductions
+  state_or_change_qualifier: increased
+- id: causal_mosaic:very_dry_microsites_present_22e8
+  name: very dry microsites
+  entity_type: environmental_variable
+  entity_term: very dry microsites
+  state_or_change_qualifier: present
+- id: causal_mosaic:carbon_and_ghg_sink_development_increased_e4fc
+  name: carbon and GHG sink development
+  entity_type: composite_variable
+  entity_term: carbon and GHG sink
+  measured_attribute: development
+  state_or_change_qualifier: increased
+- id: causal_mosaic:wet_microsites_present_6eee
+  name: wet microsites
+  entity_type: environmental_variable
+  entity_term: wet microsites
+  state_or_change_qualifier: present
+- id: causal_mosaic:carbon_accumulation_increased_fcd7
+  name: carbon accumulation
+  entity_type: environmental_variable
+  entity_term: carbon
+  measured_attribute: accumulation
+  state_or_change_qualifier: increased
+- id: causal_mosaic:ch4_emissions_increased_bd94
+  name: CH4 emissions
+  entity_type: environmental_variable
+  entity_term: CH4
+  measured_attribute: emissions
+  state_or_change_qualifier: increased
+- id: causal_mosaic:co2_flux_net_uptake_increased_4b04
+  name: CO2 flux net uptake
+  entity_type: environmental_variable
+  entity_term: CO2 flux
+  measured_attribute: net uptake
+  state_or_change_qualifier: increased
+- id: causal_mosaic:ch4_flux_emission_increased_4ee4
+  name: CH4 flux emission
+  entity_type: environmental_variable
+  entity_term: CH4 flux
+  measured_attribute: emission
+  state_or_change_qualifier: increased
+- id: causal_mosaic:vascular_plants_cover_increased_c2ae
+  name: vascular plants cover
+  entity_type: composite_variable
+  entity_term: vascular plants
+  measured_attribute: cover
+  state_or_change_qualifier: increased
+- id: causal_mosaic:co2_flux_0166
+  name: CO2 flux
+  entity_type: environmental_variable
+  entity_term: CO2 flux
+- id: causal_mosaic:ch4_flux_b72b
+  name: CH4 flux
+  entity_type: environmental_variable
+  entity_term: CH4 flux
+- id: causal_mosaic:graminoids_cover_increased_3bce
+  name: graminoids cover
+  entity_type: composite_variable
+  entity_term: graminoids
+  measured_attribute: cover
+  state_or_change_qualifier: increased
+- id: causal_mosaic:total_plants_cover_increased_400e
+  name: total plants cover
+  entity_type: composite_variable
+  entity_term: total plants
+  measured_attribute: cover
+  state_or_change_qualifier: increased
+- id: causal_mosaic:net_co2_uptake_rate_increased_043e
+  name: net CO2 uptake rate
+  entity_type: environmental_variable
+  entity_term: net CO2 uptake
+  measured_attribute: rate
+  state_or_change_qualifier: increased
+- id: causal_mosaic:wetness_increased_1b02
+  name: wetness
+  entity_type: environmental_variable
+  entity_term: wetness
+  state_or_change_qualifier: increased
+- id: causal_mosaic:plots_ch4_emission_increased_9da5
+  name: plots CH4 emission
+  entity_type: composite_variable
+  entity_term: plots
+  measured_attribute: CH4 emission
+  state_or_change_qualifier: increased
+- id: causal_mosaic:ghg_emission_reduction_increased_a234
+  name: GHG emission reduction
+  entity_type: composite_variable
+  entity_term: GHG emission reduction
+  state_or_change_qualifier: increased
+- id: causal_mosaic:wet_sites_present_2e76
+  name: wet sites
+  entity_type: environmental_variable
+  entity_term: wet sites
+  state_or_change_qualifier: present
+edges:
+- id: causal_mosaic:edge_b46725e3
+  subject: causal_mosaic:restoration_occurred_9172
+  predicate: causes
+  object: causal_mosaic:peatland_co2_flux_decreased_11e9
+  causal_language: direct_causal
+  original_sentence: Restoration resulted in a shiftin mean growing season fluxes
+    from 378 g CO2 C and −0.2 g CH4 C at the unrestored site to −30 g CO2 C and 3.7
+    g CH4 C at the restored site, where positive values indicate flux of carbon from
+    the peatland to the atmosphere.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-4-4-c1'
+- id: causal_mosaic:edge_957d0903
+  subject: causal_mosaic:restoration_occurred_9172
+  predicate: causes
+  object: causal_mosaic:peatland_ch4_flux_increased_58fc
+  causal_language: direct_causal
+  original_sentence: Restoration resulted in a shiftin mean growing season fluxes
+    from 378 g CO2 C and −0.2 g CH4 C at the unrestored site to −30 g CO2 C and 3.7
+    g CH4 C at the restored site, where positive values indicate flux of carbon from
+    the peatland to the atmosphere.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-4-4-c2'
+- id: causal_mosaic:edge_ad58d7ec
+  subject: causal_mosaic:vascular_vegetation_cover_74f6
+  predicate: associated_with
+  object: causal_mosaic:peatland_co2_exchange_70bc
+  causal_language: associational
+  original_sentence: Carbon dioxide exchange was correlated to vascular vegetation
+    cover that varied depending on local water table position.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-4-5-c1'
+- id: causal_mosaic:edge_d4e63339
+  subject: causal_mosaic:water_table_position_047c
+  predicate: causes
+  object: causal_mosaic:vascular_vegetation_cover_74f6
+  causal_language: direct_causal
+  original_sentence: Carbon dioxide exchange was correlated to vascular vegetation
+    cover that varied depending on local water table position.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-4-5-c2'
+- id: causal_mosaic:edge_cfb77f32
+  subject: causal_mosaic:water_table_position_increased_c9a8
+  predicate: associated_with
+  object: causal_mosaic:peatland_ch4_flux_increased_58fc
+  causal_language: associational
+  original_sentence: Water table was also related to CH4 flux, with higher emissions
+    from wet sites.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); adjusted to fit the schema: predicate causes -> associated_with
+    (associational language); claim: 01e5a2f3da-4-6-c1'
+- id: causal_mosaic:edge_ec246554
+  subject: causal_mosaic:dry_microsites_moisture_decreased_3e8b
+  predicate: causes
+  object: causal_mosaic:peatland_greenhouse_gas_emissions_increased_446e
+  causal_language: uncertain_causal
+  original_sentence: Restoration activities should avoid creating very dry microsites
+    where greenhouse gas emissions will remain high, while very wet sites may accumulate
+    carbon as CO2 but will likely create areas of high CH4 flux.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: should avoid; claim: 01e5a2f3da-4-7-c1'
+- id: causal_mosaic:edge_33d6d2e2
+  subject: causal_mosaic:wet_sites_moisture_increased_7afb
+  predicate: causes
+  object: causal_mosaic:peatland_carbon_accumulation_increased_a2a0
+  causal_language: direct_causal
+  original_sentence: Restoration activities should avoid creating very dry microsites
+    where greenhouse gas emissions will remain high, while very wet sites may accumulate
+    carbon as CO2 but will likely create areas of high CH4 flux.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-4-7-c2'
+- id: causal_mosaic:edge_93c6f897
+  subject: causal_mosaic:wet_sites_moisture_increased_7afb
+  predicate: causes
+  object: causal_mosaic:peatland_ch4_flux_increased_58fc
+  causal_language: uncertain_causal
+  original_sentence: Restoration activities should avoid creating very dry microsites
+    where greenhouse gas emissions will remain high, while very wet sites may accumulate
+    carbon as CO2 but will likely create areas of high CH4 flux.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: likely; claim: 01e5a2f3da-4-7-c3'
+- id: causal_mosaic:edge_0a1bbe10
+  subject: causal_mosaic:removal_of_vegetation_occurred_8c4b
+  predicate: contributes_to
+  object: causal_mosaic:co2_emission_increased_76a5
+  causal_language: direct_causal
+  original_sentence: This increase inCO2 emissionresults fromthe removal of vegetation
+    and the drawing down of the water table.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-5-11-c1'
+- id: causal_mosaic:edge_c5111475
+  subject: causal_mosaic:drawing_down_of_the_water_table_occurred_94ea
+  predicate: contributes_to
+  object: causal_mosaic:co2_emission_increased_76a5
+  causal_language: direct_causal
+  original_sentence: This increase inCO2 emissionresults fromthe removal of vegetation
+    and the drawing down of the water table.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-5-11-c2'
+- id: causal_mosaic:edge_daa270a9
+  subject: causal_mosaic:restoration_occurred_9172
+  predicate: causes
+  object: causal_mosaic:co2_source_decreased_c6c7
+  causal_language: uncertain_causal
+  original_sentence: 'Based on previous research on restored peatlands in Québec (doc:3ea4c6dc96;
+    doc:7a541d4ee5; doc:9cab941fc2) we hypothesized that: (1) restoration would decrease
+    the CO2 source from peat fields and possibly result in a CO2 sink, (2) restoration
+    would increase CH4 efflux and (3) water table and plant cover would be significant
+    controls on rates of GHG exchange.'
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: hypothesized; claim: 01e5a2f3da-5-22-c1'
+- id: causal_mosaic:edge_d9636eee
+  subject: causal_mosaic:restoration_occurred_9172
+  predicate: causes
+  object: causal_mosaic:co2_sink_present_893c
+  causal_language: uncertain_causal
+  original_sentence: 'Based on previous research on restored peatlands in Québec (doc:3ea4c6dc96;
+    doc:7a541d4ee5; doc:9cab941fc2) we hypothesized that: (1) restoration would decrease
+    the CO2 source from peat fields and possibly result in a CO2 sink, (2) restoration
+    would increase CH4 efflux and (3) water table and plant cover would be significant
+    controls on rates of GHG exchange.'
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: possibly; claim: 01e5a2f3da-5-22-c2'
+- id: causal_mosaic:edge_daa9103f
+  subject: causal_mosaic:restoration_occurred_9172
+  predicate: causes
+  object: causal_mosaic:ch4_efflux_increased_2074
+  causal_language: uncertain_causal
+  original_sentence: 'Based on previous research on restored peatlands in Québec (doc:3ea4c6dc96;
+    doc:7a541d4ee5; doc:9cab941fc2) we hypothesized that: (1) restoration would decrease
+    the CO2 source from peat fields and possibly result in a CO2 sink, (2) restoration
+    would increase CH4 efflux and (3) water table and plant cover would be significant
+    controls on rates of GHG exchange.'
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: hypothesized; claim: 01e5a2f3da-5-22-c3'
+- id: causal_mosaic:edge_6e1f6bf8
+  subject: causal_mosaic:water_table_03f0
+  predicate: contributes_to
+  object: causal_mosaic:ghg_exchange_rates_7fcc
+  causal_language: uncertain_causal
+  original_sentence: 'Based on previous research on restored peatlands in Québec (doc:3ea4c6dc96;
+    doc:7a541d4ee5; doc:9cab941fc2) we hypothesized that: (1) restoration would decrease
+    the CO2 source from peat fields and possibly result in a CO2 sink, (2) restoration
+    would increase CH4 efflux and (3) water table and plant cover would be significant
+    controls on rates of GHG exchange.'
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: hypothesized; claim: 01e5a2f3da-5-22-c4'
+- id: causal_mosaic:edge_16b71c1c
+  subject: causal_mosaic:plant_cover_a17b
+  predicate: contributes_to
+  object: causal_mosaic:ghg_exchange_rates_7fcc
+  causal_language: uncertain_causal
+  original_sentence: 'Based on previous research on restored peatlands in Québec (doc:3ea4c6dc96;
+    doc:7a541d4ee5; doc:9cab941fc2) we hypothesized that: (1) restoration would decrease
+    the CO2 source from peat fields and possibly result in a CO2 sink, (2) restoration
+    would increase CH4 efflux and (3) water table and plant cover would be significant
+    controls on rates of GHG exchange.'
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: hypothesized; claim: 01e5a2f3da-5-22-c5'
+- id: causal_mosaic:edge_9c11fb57
+  subject: causal_mosaic:par_f135
+  predicate: associated_with
+  object: causal_mosaic:gross_ecosystem_photosynthesis_rate_f2f3
+  causal_language: associational
+  original_sentence: 'Gross ecosystem photosynthesis was related to PAR using a rectangular
+    hyperbola: where Q is the quantum efficiency and describes the initial slope of
+    the hyperbola and GPmax is the theoretical maximum rate of GEP and represents
+    the asymptote of the hyperbola.'
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-12-2-c1'
+- id: causal_mosaic:edge_b4978c69
+  subject: causal_mosaic:water_table_position_047c
+  predicate: associated_with
+  object: causal_mosaic:ecosystem_respiration_rate_9830
+  causal_language: associational
+  original_sentence: 'Ecosystem respiration was modeled using multiple linear regression
+    with water table (WT) and soil temperature at 5 cm (T5) depth according to: where
+    a, b and c are parameters fitted by least squares regression.'
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-12-6-c1'
+- id: causal_mosaic:edge_1232c39e
+  subject: causal_mosaic:soil_temperature_at_5_cm_depth_temperature_0f24
+  predicate: associated_with
+  object: causal_mosaic:ecosystem_respiration_rate_9830
+  causal_language: associational
+  original_sentence: 'Ecosystem respiration was modeled using multiple linear regression
+    with water table (WT) and soil temperature at 5 cm (T5) depth according to: where
+    a, b and c are parameters fitted by least squares regression.'
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-12-6-c2'
+- id: causal_mosaic:edge_f8f40864
+  subject: causal_mosaic:soil_temperature_temperature_4886
+  predicate: associated_with
+  object: causal_mosaic:daily_ch4_flux_flux_unchanged_629b
+  negated: true
+  causal_language: no_relationship
+  original_sentence: At the majority of plots there were no significant regressions
+    between daily CH4 flux values and soil temperature or water table position.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-12-18-c1'
+- id: causal_mosaic:edge_6aef3e0c
+  subject: causal_mosaic:water_table_position_position_4e68
+  predicate: associated_with
+  object: causal_mosaic:daily_ch4_flux_flux_unchanged_629b
+  negated: true
+  causal_language: no_relationship
+  original_sentence: At the majority of plots there were no significant regressions
+    between daily CH4 flux values and soil temperature or water table position.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-12-18-c2'
+- id: causal_mosaic:edge_00ba10f2
+  subject: causal_mosaic:water_table_position_position_4e68
+  predicate: associated_with
+  object: causal_mosaic:graminoid_cover_increased_61c7
+  causal_language: associational
+  original_sentence: Water table position was significantly positively related to
+    graminoid cover (linear regression, R2(adj) = 0.43, p = 0.012) but was not a significant
+    predictor of total plant cover, total vascular cover, moss cover or shrub cover.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-14-9-c1'
+- id: causal_mosaic:edge_43f64eba
+  subject: causal_mosaic:water_table_position_position_4e68
+  predicate: associated_with
+  object: causal_mosaic:total_plant_cover_unchanged_26df
+  negated: true
+  causal_language: no_relationship
+  original_sentence: Water table position was significantly positively related to
+    graminoid cover (linear regression, R2(adj) = 0.43, p = 0.012) but was not a significant
+    predictor of total plant cover, total vascular cover, moss cover or shrub cover.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-14-9-c2'
+- id: causal_mosaic:edge_e6f7d013
+  subject: causal_mosaic:water_table_position_position_4e68
+  predicate: associated_with
+  object: causal_mosaic:total_vascular_cover_unchanged_e408
+  negated: true
+  causal_language: no_relationship
+  original_sentence: Water table position was significantly positively related to
+    graminoid cover (linear regression, R2(adj) = 0.43, p = 0.012) but was not a significant
+    predictor of total plant cover, total vascular cover, moss cover or shrub cover.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-14-9-c3'
+- id: causal_mosaic:edge_b7fb4db3
+  subject: causal_mosaic:water_table_position_position_4e68
+  predicate: associated_with
+  object: causal_mosaic:moss_cover_unchanged_ec05
+  negated: true
+  causal_language: no_relationship
+  original_sentence: Water table position was significantly positively related to
+    graminoid cover (linear regression, R2(adj) = 0.43, p = 0.012) but was not a significant
+    predictor of total plant cover, total vascular cover, moss cover or shrub cover.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-14-9-c4'
+- id: causal_mosaic:edge_c95873a5
+  subject: causal_mosaic:water_table_position_position_4e68
+  predicate: associated_with
+  object: causal_mosaic:shrub_cover_unchanged_02ff
+  negated: true
+  causal_language: no_relationship
+  original_sentence: Water table position was significantly positively related to
+    graminoid cover (linear regression, R2(adj) = 0.43, p = 0.012) but was not a significant
+    predictor of total plant cover, total vascular cover, moss cover or shrub cover.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-14-9-c5'
+- id: causal_mosaic:edge_39adae75
+  subject: causal_mosaic:restored_plots_94e8
+  predicate: associated_with
+  object: causal_mosaic:moss_cover_increased_2497
+  causal_language: associational
+  original_sentence: Comparing wet and dry restored plots, moss and shrub cover was
+    generally higher in dry restored plots, while total vascular plant cover and graminoid
+    cover was higher in wet restored plots.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: generally; claim: 01e5a2f3da-14-10-c1'
+- id: causal_mosaic:edge_478c6abf
+  subject: causal_mosaic:restored_plots_94e8
+  predicate: associated_with
+  object: causal_mosaic:shrub_cover_increased_4d5a
+  causal_language: associational
+  original_sentence: Comparing wet and dry restored plots, moss and shrub cover was
+    generally higher in dry restored plots, while total vascular plant cover and graminoid
+    cover was higher in wet restored plots.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: generally; claim: 01e5a2f3da-14-10-c2'
+- id: causal_mosaic:edge_162fdfec
+  subject: causal_mosaic:restored_plots_94e8
+  predicate: associated_with
+  object: causal_mosaic:vascular_plant_cover_increased_7b37
+  causal_language: associational
+  original_sentence: Comparing wet and dry restored plots, moss and shrub cover was
+    generally higher in dry restored plots, while total vascular plant cover and graminoid
+    cover was higher in wet restored plots.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-14-10-c3'
+- id: causal_mosaic:edge_917060c0
+  subject: causal_mosaic:restored_plots_94e8
+  predicate: associated_with
+  object: causal_mosaic:graminoid_cover_increased_61c7
+  causal_language: associational
+  original_sentence: Comparing wet and dry restored plots, moss and shrub cover was
+    generally higher in dry restored plots, while total vascular plant cover and graminoid
+    cover was higher in wet restored plots.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-14-10-c4'
+- id: causal_mosaic:edge_c157c9a7
+  subject: causal_mosaic:restored_plots_94e8
+  predicate: associated_with
+  object: causal_mosaic:graminoid_cover_increased_61c7
+  causal_language: associational
+  original_sentence: However, only graminoid cover was statistically significantly
+    different between wet and dry restored plots (t-test, T = −3.36, p = 0.007).
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-14-11-c1'
+- id: causal_mosaic:edge_aefa0155
+  subject: causal_mosaic:restored_site_5af9
+  predicate: associated_with
+  object: causal_mosaic:gepmax_increased_8558
+  causal_language: associational
+  original_sentence: In both cases, the unrestored site was significantly different
+    from the restored site, while wet and dry restored plots were different for GEPmax,
+    but not statistically significantly different for NEEmax (p=0.06).
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-15-2-c1'
+- id: causal_mosaic:edge_1bbf832d
+  subject: causal_mosaic:restored_site_5af9
+  predicate: associated_with
+  object: causal_mosaic:neemax_increased_f84d
+  causal_language: associational
+  original_sentence: In both cases, the unrestored site was significantly different
+    from the restored site, while wet and dry restored plots were different for GEPmax,
+    but not statistically significantly different for NEEmax (p=0.06).
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-15-2-c2'
+- id: causal_mosaic:edge_38312ead
+  subject: causal_mosaic:restored_plots_94e8
+  predicate: associated_with
+  object: causal_mosaic:gepmax_increased_8558
+  causal_language: associational
+  original_sentence: In both cases, the unrestored site was significantly different
+    from the restored site, while wet and dry restored plots were different for GEPmax,
+    but not statistically significantly different for NEEmax (p=0.06).
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-15-2-c3'
+- id: causal_mosaic:edge_a7876a20
+  subject: causal_mosaic:restored_plots_94e8
+  predicate: associated_with
+  object: causal_mosaic:neemax_unchanged_cb7b
+  negated: true
+  causal_language: no_relationship
+  original_sentence: In both cases, the unrestored site was significantly different
+    from the restored site, while wet and dry restored plots were different for GEPmax,
+    but not statistically significantly different for NEEmax (p=0.06).
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-15-2-c4'
+- id: causal_mosaic:edge_72062d1a
+  subject: causal_mosaic:restored_plots_94e8
+  predicate: associated_with
+  object: causal_mosaic:ecosystem_respiration_increased_f41a
+  causal_language: associational
+  original_sentence: Ecosystem respiration was also significantly different between
+    sites (df=2, F=5.56, p=0.02) with wet restored plots being significantly higher
+    than unrestored plots.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-15-3-c1'
+- id: causal_mosaic:edge_d2185c81
+  subject: causal_mosaic:restored_plots_94e8
+  predicate: associated_with
+  object: causal_mosaic:ecosystem_respiration_unchanged_32fc
+  negated: true
+  causal_language: no_relationship
+  original_sentence: Dry restored plots were not statistically significantly different
+    from either wet restored or unrestored plots (Fig. 2).
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-15-4-c1'
+- id: causal_mosaic:edge_5ded39c5
+  subject: causal_mosaic:water_table_position_047c
+  predicate: associated_with
+  object: causal_mosaic:gepmax_8a5f
+  causal_language: associational
+  original_sentence: Combining all sites and using mean growing season values of CO2
+    exchange and water table position, GEPmax (Fig. 3b) and NEEmax were both significantly
+    related to water table (linear regression, p < 0.05).
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-15-5-c1'
+- id: causal_mosaic:edge_b95ef5b8
+  subject: causal_mosaic:water_table_position_047c
+  predicate: associated_with
+  object: causal_mosaic:neemax_bb1e
+  causal_language: associational
+  original_sentence: Combining all sites and using mean growing season values of CO2
+    exchange and water table position, GEPmax (Fig. 3b) and NEEmax were both significantly
+    related to water table (linear regression, p < 0.05).
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-15-5-c2'
+- id: causal_mosaic:edge_d7c79069
+  subject: causal_mosaic:gepmax_c872
+  predicate: associated_with
+  object: causal_mosaic:ecosystem_respiration_6b2b
+  causal_language: associational
+  original_sentence: Ecosystem respiration was significantly related to GEPmax (Fig.
+    3c, linear regression, R^2(adj) = 0.67 , p < 0.001).
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-15-6-c1'
+- id: causal_mosaic:edge_d5387fdc
+  subject: causal_mosaic:water_table_position_9560
+  predicate: associated_with
+  object: causal_mosaic:ecosystem_respiration_unchanged_e050
+  negated: true
+  causal_language: no_relationship
+  original_sentence: Although not significantly related to water table position alone
+    (Fig. 3a), inclusion of this parameter with GEPmax in multiple regression explained
+    an additional 11% of the variation in ER between sample plots (linear regression,
+    R^2(adj) = 0.78 , p < 0.001).
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-15-7-c1'
+- id: causal_mosaic:edge_47132f93
+  subject: causal_mosaic:water_table_position_9560
+  predicate: contributes_to
+  object: causal_mosaic:ecosystem_respiration_variation_b36d
+  causal_language: associational
+  original_sentence: Although not significantly related to water table position alone
+    (Fig. 3a), inclusion of this parameter with GEPmax in multiple regression explained
+    an additional 11% of the variation in ER between sample plots (linear regression,
+    R^2(adj) = 0.78 , p < 0.001).
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-15-7-c2'
+- id: causal_mosaic:edge_6d815adc
+  subject: causal_mosaic:vascular_plant_cover_cover_34cc
+  predicate: associated_with
+  object: causal_mosaic:ecosystem_respiration_6b2b
+  causal_language: associational
+  original_sentence: The correlation between ER and GEPmax was further supported by
+    a significant linear regression between ER and vascular plant cover (Fig. 4, R^2(adj)
+    = 0.28 , p = 0.024).
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-15-8-c1'
+- id: causal_mosaic:edge_6d958f0f
+  subject: causal_mosaic:vascular_plant_cover_cover_34cc
+  predicate: associated_with
+  object: causal_mosaic:gepmax_log_f823
+  causal_language: associational
+  original_sentence: Vascular plant cover was also a significant predictor of log(GEPmax)
+    (Fig. 4, linear regression, R^2(adj) = 0.49 , p = 0.007).
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-15-9-c1'
+- id: causal_mosaic:edge_2ee58237
+  subject: causal_mosaic:graminoid_cover_cover_40c6
+  predicate: associated_with
+  object: causal_mosaic:gepmax_log_f823
+  causal_language: associational
+  original_sentence: Graminoid cover was also significantly related to log(GEPmax)
+    ( R^2(adj) = 0.47 , p = 0.008).
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-15-10-c1'
+- id: causal_mosaic:edge_30c07e84
+  subject: causal_mosaic:site_033f
+  predicate: associated_with
+  object: causal_mosaic:methane_flux_270f
+  causal_language: associational
+  original_sentence: Methane flux was significantly different between sites (Fig.
+    2; Kruskal–Wallis, df = 2, H = 10.71, p = 0.005).
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-16-3-c1'
+- id: causal_mosaic:edge_413d71ac
+  subject: causal_mosaic:unrestored_site_present_d01e
+  predicate: associated_with
+  object: causal_mosaic:ch4_flux_flux_unchanged_8e58
+  negated: true
+  causal_language: no_relationship
+  original_sentence: Pairwise comparison indicated that the unrestored site CH4 flux
+    was not significantly different from dry restored (Mann–Whitney, p = 0.11) or
+    wet restored sites (Mann–Whitney, p = 0.04) although the latter is likely due
+    only to the low number of replicate plots at the unrestored site.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-16-4-c1'
+- id: causal_mosaic:edge_1215c76d
+  subject: causal_mosaic:dry_restored_site_present_8e54
+  predicate: associated_with
+  object: causal_mosaic:ch4_flux_flux_unchanged_8e58
+  negated: true
+  causal_language: no_relationship
+  original_sentence: Pairwise comparison indicated that the unrestored site CH4 flux
+    was not significantly different from dry restored (Mann–Whitney, p = 0.11) or
+    wet restored sites (Mann–Whitney, p = 0.04) although the latter is likely due
+    only to the low number of replicate plots at the unrestored site.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-16-4-c2'
+- id: causal_mosaic:edge_045dffb4
+  subject: causal_mosaic:wet_restored_site_present_65d5
+  predicate: associated_with
+  object: causal_mosaic:ch4_flux_flux_unchanged_8e58
+  negated: true
+  causal_language: no_relationship
+  original_sentence: Pairwise comparison indicated that the unrestored site CH4 flux
+    was not significantly different from dry restored (Mann–Whitney, p = 0.11) or
+    wet restored sites (Mann–Whitney, p = 0.04) although the latter is likely due
+    only to the low number of replicate plots at the unrestored site.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-16-4-c4'
+- id: causal_mosaic:edge_89b4f1f4
+  subject: causal_mosaic:wet_restored_plots_present_d12a
+  predicate: causes
+  object: causal_mosaic:ch4_flux_flux_increased_1f2c
+  causal_language: direct_causal
+  original_sentence: Wet restored plots had significantly higher CH4 flux than dry
+    restored plots (Mann–Whitney, p = 0.006).
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-16-5-c1'
+- id: causal_mosaic:edge_521c34de
+  subject: causal_mosaic:dry_restored_plots_present_7c38
+  predicate: causes
+  object: causal_mosaic:ch4_flux_flux_decreased_4ea5
+  causal_language: direct_causal
+  original_sentence: Wet restored plots had significantly higher CH4 flux than dry
+    restored plots (Mann–Whitney, p = 0.006).
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-16-5-c2'
+- id: causal_mosaic:edge_a4ce950c
+  subject: causal_mosaic:mean_season_water_table_position_position_increase_95e4
+  predicate: causes
+  object: causal_mosaic:total_season_ch4_flux_flux_increased_8451
+  causal_language: direct_causal
+  original_sentence: Mean seasonal CH4 flux varied with water table with log (total
+    season CH4 flux + 1) increasing as mean season water table position became shallower
+    (Fig. 5; R^2 (adj)=0.25, p=0.057).
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-16-6-c1'
+- id: causal_mosaic:edge_79b34240
+  subject: causal_mosaic:total_plant_cover_cover_present_4be0
+  predicate: associated_with
+  object: causal_mosaic:mean_seasonal_ch4_flux_flux_unchanged_eb12
+  negated: true
+  causal_language: no_relationship
+  original_sentence: Mean seasonal CH4 flux was not significantly related to total
+    plant cover, total vascular plant cover, nor total graminoid cover.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-16-7-c1'
+- id: causal_mosaic:edge_5c84415b
+  subject: causal_mosaic:total_vascular_plant_cover_cover_present_51cc
+  predicate: associated_with
+  object: causal_mosaic:mean_seasonal_ch4_flux_flux_unchanged_eb12
+  negated: true
+  causal_language: no_relationship
+  original_sentence: Mean seasonal CH4 flux was not significantly related to total
+    plant cover, total vascular plant cover, nor total graminoid cover.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-16-7-c2'
+- id: causal_mosaic:edge_5d29ef97
+  subject: causal_mosaic:total_graminoid_cover_cover_present_4461
+  predicate: associated_with
+  object: causal_mosaic:mean_seasonal_ch4_flux_flux_unchanged_eb12
+  negated: true
+  causal_language: no_relationship
+  original_sentence: Mean seasonal CH4 flux was not significantly related to total
+    plant cover, total vascular plant cover, nor total graminoid cover.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-16-7-c3'
+- id: causal_mosaic:edge_4811371f
+  subject: causal_mosaic:co2_exchange_present_1034
+  predicate: causes
+  object: causal_mosaic:plot_carbon_balance_balance_present_2a80
+  causal_language: direct_causal
+  original_sentence: Plot carbon balance between May and October 2012 was largely
+    driven by CO2 exchange and thus patterns closely follow those of estimated growing
+    season NEE.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: largely; claim: 01e5a2f3da-17-1-c1'
+- id: causal_mosaic:edge_740366d6
+  subject: causal_mosaic:co2_effluxes_efflux_increased_a12e
+  predicate: causes
+  object: causal_mosaic:gwp_potential_increased_dad1
+  causal_language: direct_causal
+  original_sentence: High GWP at unrestored and dry restored plots largely resulted
+    from large CO2 effluxes, whereas CH4 efflux contributed more to GWP at wet restored
+    plots.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: largely; claim: 01e5a2f3da-17-6-c1'
+- id: causal_mosaic:edge_14d2c2d0
+  subject: causal_mosaic:ch4_efflux_efflux_present_b76f
+  predicate: contributes_to
+  object: causal_mosaic:gwp_potential_increased_dad1
+  causal_language: direct_causal
+  original_sentence: High GWP at unrestored and dry restored plots largely resulted
+    from large CO2 effluxes, whereas CH4 efflux contributed more to GWP at wet restored
+    plots.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-17-6-c2'
+- id: causal_mosaic:edge_fc0f05c9
+  subject: causal_mosaic:restoration_occurred_9172
+  predicate: causes
+  object: causal_mosaic:net_co2_flux_flux_decreased_2a20
+  causal_language: direct_causal
+  original_sentence: The present study supports these trends with restoration resulting
+    in a shift in mean growing season net CO2 and CH4 fluxes from 378 g CO2—C and
+    -0.2 g CH4—C at the unrestored site to -30 g CO2—C and 3.7 g CH4—C at the restored
+    site.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-18-3-c1'
+- id: causal_mosaic:edge_48a8ce77
+  subject: causal_mosaic:restoration_occurred_9172
+  predicate: causes
+  object: causal_mosaic:net_ch4_flux_flux_increased_c9df
+  causal_language: direct_causal
+  original_sentence: The present study supports these trends with restoration resulting
+    in a shift in mean growing season net CO2 and CH4 fluxes from 378 g CO2—C and
+    -0.2 g CH4—C at the unrestored site to -30 g CO2—C and 3.7 g CH4—C at the restored
+    site.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-18-3-c2'
+- id: causal_mosaic:edge_a4dfd22c
+  subject: causal_mosaic:continental_climate_984e
+  predicate: causes
+  object: causal_mosaic:effect_of_restoration_on_co2_and_ch4_fluxes_magnit_51c4
+  negated: true
+  causal_language: no_relationship
+  original_sentence: These values are similar to those reported in the present study
+    suggesting that the continental climate does not greatly impact the effect of
+    restoration on CO2 and CH4 fluxes, at least in the short term.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: suggesting; claim: 01e5a2f3da-18-18-c1'
+- id: causal_mosaic:edge_3db52cad
+  subject: causal_mosaic:rewetting_occurred_68cc
+  predicate: enables
+  object: causal_mosaic:plants_colonization_occurred_10bf
+  causal_language: uncertain_causal
+  original_sentence: Aside from P. strictum, a small amount of S. angustifolium and
+    Oxycoccus microcarpus, the majority of the plants on site likely spontaneously
+    colonized the restored area following rewetting.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: likely; claim: 01e5a2f3da-18-25-c1'
+- id: causal_mosaic:edge_cbaf5a28
+  subject: causal_mosaic:peat_chemistry_ph_d4e1
+  predicate: causes
+  object: causal_mosaic:spontaneous_colonization_occurred_5725
+  causal_language: uncertain_causal
+  original_sentence: This probably occurred due to the peat chemistry on the site
+    that has pH in surface water and shallow subsurface water of 6.71 and 5.39.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: probably; claim: 01e5a2f3da-18-26-c1'
+- id: causal_mosaic:edge_b6480925
+  subject: causal_mosaic:ph_increased_0ff7
+  predicate: associated_with
+  object: causal_mosaic:minerotrophic_or_fen_like_conditions_present_69c1
+  causal_language: associational
+  original_sentence: This pH is higher than would be found in ombrotrophic conditions
+    (bog pH 3.9-4.0, doc:6d67deea9d) and may indicate more minerotrophic or fen-like
+    conditions on site.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: may indicate; adjusted to fit the schema: causal_language
+    uncertain_causal -> associational (associated_with); claim: 01e5a2f3da-18-27-c1'
+- id: causal_mosaic:edge_1e09ce92
+  subject: causal_mosaic:application_of_donor_material_occurred_6eb6
+  predicate: enables
+  object: causal_mosaic:propagule_survival_increased_3cc6
+  causal_language: uncertain_causal
+  original_sentence: Thus, when planning peatland restoration it is important for
+    managers to measure chemistry of the residual peat and choose an appropriate donor
+    site to increase the likelihood of propagule survival, and reduce cost and effort
+    on sites where application of donor material may not be required.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: increase the likelihood; claim: 01e5a2f3da-18-30-c1'
+- id: causal_mosaic:edge_b35ec5d2
+  subject: causal_mosaic:graminoid_cover_cover_present_4ff3
+  predicate: contributes_to
+  object: causal_mosaic:carbon_sequestration_increased_728f
+  causal_language: direct_causal
+  original_sentence: On the other hand, the present study highlights the importance
+    of vascular plants, particularly graminoid cover in this case, for carbon sequestration.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-18-38-c1'
+- id: causal_mosaic:edge_038fc4c8
+  subject: causal_mosaic:moss_establishment_occurred_bf7e
+  predicate: enables
+  object: causal_mosaic:restored_peatlands_long_term_ecohydrological_funct_5155
+  causal_language: uncertain_causal
+  original_sentence: Thus, while a return to long-term ecohydrological function of
+    restored peatlands, particularly bogs, likely requires successful moss establishment,
+    vascular plants clearly play an important role in post-restoration carbon sequestration.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: likely; claim: 01e5a2f3da-18-41-c1'
+- id: causal_mosaic:edge_eb7366ff
+  subject: causal_mosaic:vascular_plants_present_6516
+  predicate: contributes_to
+  object: causal_mosaic:post_restoration_carbon_sequestration_increased_5193
+  causal_language: direct_causal
+  original_sentence: Thus, while a return to long-term ecohydrological function of
+    restored peatlands, particularly bogs, likely requires successful moss establishment,
+    vascular plants clearly play an important role in post-restoration carbon sequestration.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-18-41-c2'
+- id: causal_mosaic:edge_bea4bc18
+  subject: causal_mosaic:sphagnum_dominated_areas_water_table_depth_increas_b891
+  predicate: contributes_to
+  object: causal_mosaic:peat_accumulation_rates_rate_decreased_dfaa
+  causal_language: uncertain_causal
+  original_sentence: While these differences were likely hydrologically driven as
+    Sphagnum dominated areas tend to have deeper water tables than rich fens in this
+    region, results do indicate that fen-type vegetation can result in relatively
+    rapid accumulation of peat with large herbaceous contribution.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: likely; claim: 01e5a2f3da-18-44-c1'
+- id: causal_mosaic:edge_25d489e5
+  subject: causal_mosaic:fen_type_vegetation_present_8892
+  predicate: causes
+  object: causal_mosaic:peat_accumulation_rate_increased_bb3c
+  causal_language: direct_causal
+  original_sentence: While these differences were likely hydrologically driven as
+    Sphagnum dominated areas tend to have deeper water tables than rich fens in this
+    region, results do indicate that fen-type vegetation can result in relatively
+    rapid accumulation of peat with large herbaceous contribution.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-18-44-c2'
+- id: causal_mosaic:edge_8ffc3a7d
+  subject: causal_mosaic:graminoid_cover_cover_present_4ff3
+  predicate: contributes_to
+  object: causal_mosaic:relationship_between_water_table_and_co2_exchange__3b90
+  causal_language: uncertain_causal
+  original_sentence: Graminoid cover accounted for a large proportion of total plant
+    cover and was correlated to water table position, and this was likely an important
+    driver for the relationship between water table and CO2 exchange (Fig. 3).
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: likely; claim: 01e5a2f3da-18-46-c1'
+- id: causal_mosaic:edge_a20d04d3
+  subject: causal_mosaic:water_table_position_present_276e
+  predicate: causes
+  object: causal_mosaic:ch4_flux_flux_present_ae5b
+  causal_language: direct_causal
+  original_sentence: Water table also largely controls CH4 flux (this study, doc:4187681cc5)
+    and thus, while wet restored sites were larger seasonal sinks for CO2, they were
+    also much larger sources of CH4.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-18-48-c1'
+- id: causal_mosaic:edge_de9f5d3e
+  subject: causal_mosaic:wet_restored_sites_moisture_present_f497
+  predicate: associated_with
+  object: causal_mosaic:seasonal_co2_sink_magnitude_increased_68c1
+  causal_language: associational
+  original_sentence: Water table also largely controls CH4 flux (this study, doc:4187681cc5)
+    and thus, while wet restored sites were larger seasonal sinks for CO2, they were
+    also much larger sources of CH4.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); adjusted to fit the schema: predicate causes -> associated_with
+    (associational language); claim: 01e5a2f3da-18-48-c2'
+- id: causal_mosaic:edge_6f3d4b44
+  subject: causal_mosaic:wet_restored_sites_moisture_present_f497
+  predicate: associated_with
+  object: causal_mosaic:ch4_source_magnitude_increased_ff57
+  causal_language: associational
+  original_sentence: Water table also largely controls CH4 flux (this study, doc:4187681cc5)
+    and thus, while wet restored sites were larger seasonal sinks for CO2, they were
+    also much larger sources of CH4.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); adjusted to fit the schema: predicate causes -> associated_with
+    (associational language); claim: 01e5a2f3da-18-48-c3'
+- id: causal_mosaic:edge_5e91f05b
+  subject: causal_mosaic:restoration_occurred_9172
+  predicate: causes
+  object: causal_mosaic:gwp_from_co2_and_ch4_value_decreased_a32b
+  causal_language: direct_causal
+  original_sentence: As peatland restoration may be implemented with a goal to reduce
+    GHG emissions from disturbed sites, it is important to consider the impact of
+    management decisions on resulting greenhouse gas budgets.While on average restoration
+    reduced GWP from CO2 and CH4 at both dry and wet restored plots, both very dry
+    and very wet plots remained GHG sources due to continued high emissions of CO2
+    (dry sites) or high CH4 efflux (wet sites).
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-18-49-c1'
+- id: causal_mosaic:edge_eafa21ce
+  subject: causal_mosaic:high_emissions_of_co2_emissions_present_387f
+  predicate: contributes_to
+  object: causal_mosaic:very_dry_plots_ghg_source_status_present_e627
+  causal_language: direct_causal
+  original_sentence: As peatland restoration may be implemented with a goal to reduce
+    GHG emissions from disturbed sites, it is important to consider the impact of
+    management decisions on resulting greenhouse gas budgets.While on average restoration
+    reduced GWP from CO2 and CH4 at both dry and wet restored plots, both very dry
+    and very wet plots remained GHG sources due to continued high emissions of CO2
+    (dry sites) or high CH4 efflux (wet sites).
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-18-49-c2'
+- id: causal_mosaic:edge_1c75605d
+  subject: causal_mosaic:high_ch4_efflux_efflux_present_a6a2
+  predicate: contributes_to
+  object: causal_mosaic:very_wet_plots_ghg_source_status_present_f94c
+  causal_language: direct_causal
+  original_sentence: As peatland restoration may be implemented with a goal to reduce
+    GHG emissions from disturbed sites, it is important to consider the impact of
+    management decisions on resulting greenhouse gas budgets.While on average restoration
+    reduced GWP from CO2 and CH4 at both dry and wet restored plots, both very dry
+    and very wet plots remained GHG sources due to continued high emissions of CO2
+    (dry sites) or high CH4 efflux (wet sites).
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-18-49-c3'
+- id: causal_mosaic:edge_4131cdcb
+  subject: causal_mosaic:n2o_fluxes_flux_present_95d3
+  predicate: contributes_to
+  object: causal_mosaic:measured_gwp_value_increased_2d1d
+  causal_language: direct_causal
+  original_sentence: Given that the GWP of N2O is 298 times that of CO2 on a 100 yr
+    time scale (doc:4abf3e2d3e), these fluxes would contribute 18–27 g CO2-e m−^2
+    yr−^1 to measured GWP, having little effect onmost estimated values presented
+    inthis study.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-18-53-c1'
+- id: causal_mosaic:edge_2301e594
+  subject: causal_mosaic:vegetation_establishment_following_restoration_occ_2a9d
+  predicate: contributes_to
+  object: causal_mosaic:n2o_flux_flux_decreased_c2e2
+  causal_language: uncertain_causal
+  original_sentence: Investigation of nitrogen cycling in a restored cutover bog in
+    Finland suggests that vascular plants compete with microbes for nitrate possibly
+    reducing N2O flux (doc:43f74783fe) suggesting vegetation establishment following
+    restoration would lower flux.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: suggesting; claim: 01e5a2f3da-18-55-c2'
+- id: causal_mosaic:edge_38a839ee
+  subject: causal_mosaic:c_n_ratio_present_bcfd
+  predicate: contributes_to
+  object: causal_mosaic:n2o_emissions_decreased_ec1a
+  causal_language: uncertain_causal
+  original_sentence: Given that Bayley et al. (doc:1f20dd972d) report C/N ratios of
+    29–79 in the upper 20 cm ofAlberta peatlands including both minerotrophic and
+    ombrotrophic sites, it is likely that N2O emissions from the study site are low.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: likely; claim: 01e5a2f3da-18-57-c1'
+- id: causal_mosaic:edge_9feec066
+  subject: causal_mosaic:water_table_depth_present_d6e5
+  predicate: contributes_to
+  object: causal_mosaic:ghg_sink_magnitude_increased_e155
+  causal_language: uncertain_causal
+  original_sentence: Plotting GWP based on CO2 and CH4 flux against mean seasonal
+    water table results in a unimodal relationship (Fig. 6) that suggests that GHG
+    sink at this site is optimized when water table is 17 cm below the surface.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: suggests; claim: 01e5a2f3da-18-59-c1'
+- id: causal_mosaic:edge_a4521750
+  subject: causal_mosaic:water_table_depth_present_d6e5
+  predicate: contributes_to
+  object: causal_mosaic:ghg_sink_magnitude_increased_e155
+  causal_language: uncertain_causal
+  original_sentence: When only restored plots are included, the relationship is no
+    longer statistically significant, but suggests an optimum water table of 28 cm
+    below the surface.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: suggests; claim: 01e5a2f3da-18-60-c1'
+- id: causal_mosaic:edge_38952589
+  subject: causal_mosaic:leveling_the_peatland_occurred_1ea1
+  predicate: enables
+  object: causal_mosaic:greenhouse_gas_emission_reductions_increased_3eaa
+  causal_language: uncertain_causal
+  original_sentence: Thus, in order to achieve greenhouse gas emission reductions
+    (and possibly create sinks) managers should take care to level the peatland prior
+    to restoration in order to avoid creation of very dry microsites where the potential
+    to develop a sink for either carbon and GHG is likely to be limited.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: should; claim: 01e5a2f3da-18-62-c1'
+- id: causal_mosaic:edge_86a6ad41
+  subject: causal_mosaic:very_dry_microsites_present_22e8
+  predicate: prevents
+  object: causal_mosaic:carbon_and_ghg_sink_development_increased_e4fc
+  causal_language: uncertain_causal
+  original_sentence: Thus, in order to achieve greenhouse gas emission reductions
+    (and possibly create sinks) managers should take care to level the peatland prior
+    to restoration in order to avoid creation of very dry microsites where the potential
+    to develop a sink for either carbon and GHG is likely to be limited.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: likely; claim: 01e5a2f3da-18-62-c2'
+- id: causal_mosaic:edge_6feb67c1
+  subject: causal_mosaic:wet_microsites_present_6eee
+  predicate: contributes_to
+  object: causal_mosaic:carbon_accumulation_increased_fcd7
+  causal_language: uncertain_causal
+  original_sentence: At wet microsites carbon accumulation is likely to be encouraged,
+    but CH4 emissions can also be high.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: likely; claim: 01e5a2f3da-18-63-c1'
+- id: causal_mosaic:edge_171d4dee
+  subject: causal_mosaic:wet_microsites_present_6eee
+  predicate: contributes_to
+  object: causal_mosaic:ch4_emissions_increased_bd94
+  causal_language: uncertain_causal
+  original_sentence: At wet microsites carbon accumulation is likely to be encouraged,
+    but CH4 emissions can also be high.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: can; claim: 01e5a2f3da-18-63-c2'
+- id: causal_mosaic:edge_0bc636a2
+  subject: causal_mosaic:restoration_occurred_9172
+  predicate: causes
+  object: causal_mosaic:co2_flux_net_uptake_increased_4b04
+  causal_language: direct_causal
+  original_sentence: Application of methods outlined in the North American Restoration
+    Guide (doc:b23f5b81f9) to a cutover peatland in the Western Boreal Plain Ecozone
+    in Alberta, Canada resulted in a switch from a large growing season CO2 source
+    on unrestored plots to a growing season CO2 sink 3 yr following restoration.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-19-1-c1'
+- id: causal_mosaic:edge_7b4ea89b
+  subject: causal_mosaic:restoration_occurred_9172
+  predicate: causes
+  object: causal_mosaic:ch4_flux_emission_increased_4ee4
+  causal_language: direct_causal
+  original_sentence: Restoration also resulted in a shift from a small CH4 sink to
+    a CH4 source of 3.7 g CH4 C m−^2 over the growing season.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-19-2-c1'
+- id: causal_mosaic:edge_d191fe86
+  subject: causal_mosaic:restoration_occurred_9172
+  predicate: causes
+  object: causal_mosaic:moss_cover_increased_2497
+  causal_language: direct_causal
+  original_sentence: Plant cover increased post restoration with mean moss and vascular
+    cover of restored plots of 27% and 57%, respectively.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-19-3-c1'
+- id: causal_mosaic:edge_941d6b77
+  subject: causal_mosaic:restoration_occurred_9172
+  predicate: causes
+  object: causal_mosaic:vascular_plants_cover_increased_c2ae
+  causal_language: direct_causal
+  original_sentence: Plant cover increased post restoration with mean moss and vascular
+    cover of restored plots of 27% and 57%, respectively.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-19-3-c2'
+- id: causal_mosaic:edge_f16b3a2c
+  subject: causal_mosaic:water_table_position_9560
+  predicate: associated_with
+  object: causal_mosaic:co2_flux_0166
+  causal_language: associational
+  original_sentence: Water table position on the restored peatland was well correlated
+    to both CO2 and CH4 flux.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-19-5-c1'
+- id: causal_mosaic:edge_a6a06b03
+  subject: causal_mosaic:water_table_position_9560
+  predicate: associated_with
+  object: causal_mosaic:ch4_flux_b72b
+  causal_language: associational
+  original_sentence: Water table position on the restored peatland was well correlated
+    to both CO2 and CH4 flux.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-19-5-c2'
+- id: causal_mosaic:edge_bea7e7d1
+  subject: causal_mosaic:water_table_position_increased_c9a8
+  predicate: causes
+  object: causal_mosaic:graminoids_cover_increased_3bce
+  causal_language: direct_causal
+  original_sentence: Graminoid cover was positively correlated to water table resulting
+    in wetter sites having higher graminoid cover while often also having higher vascular
+    plant and total plant cover in general, and thus higher rates of net CO2 uptake.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-19-6-c1'
+- id: causal_mosaic:edge_702a14ff
+  subject: causal_mosaic:water_table_position_increased_c9a8
+  predicate: causes
+  object: causal_mosaic:vascular_plants_cover_increased_c2ae
+  causal_language: direct_causal
+  original_sentence: Graminoid cover was positively correlated to water table resulting
+    in wetter sites having higher graminoid cover while often also having higher vascular
+    plant and total plant cover in general, and thus higher rates of net CO2 uptake.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: often; claim: 01e5a2f3da-19-6-c2'
+- id: causal_mosaic:edge_895f5e72
+  subject: causal_mosaic:water_table_position_increased_c9a8
+  predicate: causes
+  object: causal_mosaic:total_plants_cover_increased_400e
+  causal_language: direct_causal
+  original_sentence: Graminoid cover was positively correlated to water table resulting
+    in wetter sites having higher graminoid cover while often also having higher vascular
+    plant and total plant cover in general, and thus higher rates of net CO2 uptake.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: often; claim: 01e5a2f3da-19-6-c3'
+- id: causal_mosaic:edge_19569154
+  subject: causal_mosaic:water_table_position_increased_c9a8
+  predicate: causes
+  object: causal_mosaic:net_co2_uptake_rate_increased_043e
+  causal_language: direct_causal
+  original_sentence: Graminoid cover was positively correlated to water table resulting
+    in wetter sites having higher graminoid cover while often also having higher vascular
+    plant and total plant cover in general, and thus higher rates of net CO2 uptake.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-19-6-c4'
+- id: causal_mosaic:edge_d9bdfcd4
+  subject: causal_mosaic:wetness_increased_1b02
+  predicate: associated_with
+  object: causal_mosaic:plots_ch4_emission_increased_9da5
+  causal_language: associational
+  original_sentence: On the other hand, some of the wettest plots were also very large
+    sources of CH4.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 01e5a2f3da-19-7-c1'
+- id: causal_mosaic:edge_f6a383eb
+  subject: causal_mosaic:very_dry_microsites_present_22e8
+  predicate: prevents
+  object: causal_mosaic:ghg_emission_reduction_increased_a234
+  causal_language: uncertain_causal
+  original_sentence: Thus, care should be taken to avoid very dry microsites following
+    restoration in order to maximize GHG emission reduction.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: should be taken; claim: 01e5a2f3da-19-8-c1'
+- id: causal_mosaic:edge_911e839c
+  subject: causal_mosaic:wet_sites_present_2e76
+  predicate: contributes_to
+  object: causal_mosaic:carbon_accumulation_increased_fcd7
+  causal_language: uncertain_causal
+  original_sentence: Although wet sites will likely accumulate more carbon, there
+    is potential for large CH4 efflux.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: likely; claim: 01e5a2f3da-19-9-c1'
+- id: causal_mosaic:edge_6337ce11
+  subject: causal_mosaic:wet_sites_present_2e76
+  predicate: contributes_to
+  object: causal_mosaic:ch4_efflux_increased_2074
+  causal_language: uncertain_causal
+  original_sentence: Although wet sites will likely accumulate more carbon, there
+    is potential for large CH4 efflux.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: potential for; claim: 01e5a2f3da-19-9-c2'

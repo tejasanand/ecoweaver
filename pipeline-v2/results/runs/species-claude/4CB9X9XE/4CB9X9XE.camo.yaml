@@ -1,0 +1,1259 @@
+graph_id: ecolink:4CB9X9XE
+schema_version: 0.10.0
+provenance:
+  ontology_framework: ELMO + CAMO
+  causal_mosaic_version: 0.10.0
+  created: '2026-12-10T23:12:11+00:00'
+  source_corpus: corpus/4CB9X9XE.md
+  exporter_version: ecolink-0.1.0
+source_document:
+  document_id: 09b023770d
+  doi: 10.1111/1365-2664.12886
+  title: Selective plant foraging and the top‐down suppression of native diversity
+    in a restored prairie
+  journal: Journal of Applied Ecology
+  authors: &id001
+  - Schneider, Stefan
+  - Steeves, Royce
+  - Newmaster, Steve
+  - MacDougall, Andrew S.
+  year: 2017
+source_documents:
+- document_id: 09b023770d
+  doi: 10.1111/1365-2664.12886
+  title: Selective plant foraging and the top‐down suppression of native diversity
+    in a restored prairie
+  journal: Journal of Applied Ecology
+  authors: *id001
+  year: 2017
+nodes:
+- id: causal_mosaic:food_limitation_f401
+  name: food limitation
+  entity_type: environmental_variable
+  entity_term: food limitation
+- id: causal_mosaic:diet_seasonality_5c6f
+  name: diet seasonality
+  entity_type: environmental_process
+  entity_term: diet
+  measured_attribute: seasonality
+- id: causal_mosaic:non_targeted_oldfield_species_present_d2d9
+  name: non-targeted oldfield species
+  entity_type: composite_variable
+  entity_term: non-targeted oldfield species
+  state_or_change_qualifier: present
+- id: causal_mosaic:rodent_populations_present_d5c6
+  name: rodent populations
+  entity_type: composite_variable
+  entity_term: rodent populations
+  state_or_change_qualifier: present
+- id: causal_mosaic:targeted_granivory_unchanged_c13f
+  name: targeted granivory
+  entity_type: environmental_process
+  entity_term: targeted granivory
+  state_or_change_qualifier: unchanged
+- id: causal_mosaic:targeted_granivory_occurred_a785
+  name: targeted granivory
+  entity_type: environmental_process
+  entity_term: targeted granivory
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:prairie_diversity_decreased_d4bd
+  name: prairie diversity
+  entity_type: composite_variable
+  entity_term: prairie
+  measured_attribute: diversity
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:anthropogenic_based_changes_to_producer_communitie_ed4f
+  name: anthropogenic-based changes to producer communities
+  entity_type: management_intervention
+  entity_term: anthropogenic-based changes to producer communities
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:feeding_pathways_ad6d
+  name: feeding pathways
+  entity_type: environmental_process
+  entity_term: feeding pathways
+- id: causal_mosaic:indirect_consumer_effects_occurred_eb12
+  name: indirect consumer effects
+  entity_type: environmental_process
+  entity_term: indirect consumer effects
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:non_target_species_establishment_increased_96d6
+  name: non-target species establishment
+  entity_type: composite_variable
+  entity_term: non-target species
+  measured_attribute: establishment
+  state_or_change_qualifier: increased
+- id: causal_mosaic:rodents_present_b010
+  name: rodents
+  entity_type: composite_variable
+  entity_term: rodents
+  state_or_change_qualifier: present
+- id: causal_mosaic:tallgrass_prairie_restoration_success_decreased_4c50
+  name: tallgrass prairie restoration success
+  entity_type: composite_variable
+  entity_term: tallgrass prairie
+  measured_attribute: restoration success
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:granivory_occurred_5890
+  name: granivory
+  entity_type: environmental_process
+  entity_term: granivory
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:planted_species_recruitment_decreased_a1d4
+  name: planted species recruitment
+  entity_type: composite_variable
+  entity_term: planted species
+  measured_attribute: recruitment
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:traps_location_9349
+  name: traps location
+  entity_type: environmental_variable
+  entity_term: traps
+  measured_attribute: location
+- id: causal_mosaic:trapping_numbers_unchanged_0e03
+  name: trapping numbers
+  entity_type: composite_variable
+  entity_term: trapping
+  measured_attribute: numbers
+  state_or_change_qualifier: unchanged
+- id: causal_mosaic:captured_rodents_present_287a
+  name: captured rodents
+  entity_type: composite_variable
+  entity_term: captured rodents
+  state_or_change_qualifier: present
+- id: causal_mosaic:mustela_erminea_present_c39b
+  name: Mustela erminea
+  entity_type: taxon
+  entity_term: NCBITaxon:36723
+  state_or_change_qualifier: present
+- id: causal_mosaic:non_targeted_plants_absent_0c06
+  name: non-targeted plants
+  entity_type: composite_variable
+  entity_term: non-targeted plants
+  state_or_change_qualifier: absent
+- id: causal_mosaic:rodents_f4b4
+  name: rodents
+  entity_type: composite_variable
+  entity_term: rodents
+- id: causal_mosaic:native_prairie_seed_abundance_increased_8730
+  name: native prairie seed abundance
+  entity_type: composite_variable
+  entity_term: native prairie seed
+  measured_attribute: abundance
+  state_or_change_qualifier: increased
+- id: causal_mosaic:season_dfcf
+  name: season
+  entity_type: environmental_variable
+  entity_term: season
+- id: causal_mosaic:rodents_diet_af84
+  name: rodents diet
+  entity_type: composite_variable
+  entity_term: rodents
+  measured_attribute: diet
+- id: causal_mosaic:deer_mouse_population_size_decreased_a85b
+  name: deer mouse population size
+  entity_type: taxon
+  entity_term: deer mouse
+  measured_attribute: population size
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:rodent_community_density_d555
+  name: rodent community density
+  entity_type: composite_variable
+  entity_term: rodent community
+  measured_attribute: density
+- id: causal_mosaic:rodents_density_increased_7ea4
+  name: rodents density
+  entity_type: composite_variable
+  entity_term: rodents
+  measured_attribute: density
+  state_or_change_qualifier: increased
+- id: causal_mosaic:oldfield_species_consumption_increased_ed7e
+  name: oldfield species consumption
+  entity_type: composite_variable
+  entity_term: oldfield species
+  measured_attribute: consumption
+  state_or_change_qualifier: increased
+- id: causal_mosaic:rodents_density_1a32
+  name: rodents density
+  entity_type: composite_variable
+  entity_term: rodents
+  measured_attribute: density
+- id: causal_mosaic:native_plants_consumption_unchanged_837e
+  name: native plants consumption
+  entity_type: composite_variable
+  entity_term: native plants
+  measured_attribute: consumption
+  state_or_change_qualifier: unchanged
+- id: causal_mosaic:seeds_removed_c905
+  name: seeds
+  entity_type: composite_variable
+  entity_term: seeds
+  state_or_change_qualifier: removed
+- id: causal_mosaic:native_prairie_plants_seed_caching_unchanged_fad2
+  name: native prairie plants seed caching
+  entity_type: composite_variable
+  entity_term: native prairie plants
+  measured_attribute: seed caching
+  state_or_change_qualifier: unchanged
+- id: causal_mosaic:preferred_seeds_removed_8126
+  name: preferred seeds
+  entity_type: composite_variable
+  entity_term: preferred seeds
+  state_or_change_qualifier: removed
+- id: causal_mosaic:seedlings_herbivory_occurred_edc3
+  name: seedlings herbivory
+  entity_type: composite_variable
+  entity_term: seedlings
+  measured_attribute: herbivory
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:exclosure_occurred_66c1
+  name: exclosure
+  entity_type: management_intervention
+  entity_term: exclosure
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:planted_native_seedlings_abundance_increased_7a68
+  name: planted native seedlings abundance
+  entity_type: composite_variable
+  entity_term: planted native seedlings
+  measured_attribute: abundance
+  state_or_change_qualifier: increased
+- id: causal_mosaic:planted_species_richness_increased_1169
+  name: planted species richness
+  entity_type: composite_variable
+  entity_term: planted species
+  measured_attribute: richness
+  state_or_change_qualifier: increased
+- id: causal_mosaic:exclosures_present_56fa
+  name: exclosures
+  entity_type: management_intervention
+  entity_term: exclosures
+  state_or_change_qualifier: present
+- id: causal_mosaic:oldfield_plants_recruitment_unchanged_7589
+  name: oldfield plants recruitment
+  entity_type: composite_variable
+  entity_term: oldfield plants
+  measured_attribute: recruitment
+  state_or_change_qualifier: unchanged
+- id: causal_mosaic:cages_absent_91b7
+  name: cages
+  entity_type: management_intervention
+  entity_term: cages
+  state_or_change_qualifier: absent
+- id: causal_mosaic:planted_prairie_species_richness_decreased_0944
+  name: planted prairie species richness
+  entity_type: composite_variable
+  entity_term: planted prairie species
+  measured_attribute: richness
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:mowing_occurred_1b32
+  name: mowing
+  entity_type: management_intervention
+  entity_term: mowing
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:small_mammals_ability_to_detect_native_seed_increa_5198
+  name: small mammals ability to detect native seed
+  entity_type: composite_variable
+  entity_term: small mammals
+  measured_attribute: ability to detect native seed
+  state_or_change_qualifier: increased
+- id: causal_mosaic:seed_output_increased_b79a
+  name: seed output
+  entity_type: environmental_process
+  entity_term: seed output
+  state_or_change_qualifier: increased
+- id: causal_mosaic:native_consumers_preferences_for_planted_native_pr_94b8
+  name: native consumers preferences for planted native prairie species
+  entity_type: composite_variable
+  entity_term: native consumers
+  measured_attribute: preferences for planted native prairie species
+  state_or_change_qualifier: present
+- id: causal_mosaic:seed_availability_2652
+  name: seed availability
+  entity_type: environmental_variable
+  entity_term: seed
+  measured_attribute: availability
+- id: causal_mosaic:seeds_consumption_6b88
+  name: seeds consumption
+  entity_type: composite_variable
+  entity_term: seeds
+  measured_attribute: consumption
+- id: causal_mosaic:food_limitation_present_1f19
+  name: food limitation
+  entity_type: environmental_variable
+  entity_term: food
+  measured_attribute: limitation
+  state_or_change_qualifier: present
+- id: causal_mosaic:seeds_consumption_decreased_4b13
+  name: seeds consumption
+  entity_type: composite_variable
+  entity_term: seeds
+  measured_attribute: consumption
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:introduced_species_present_5ca0
+  name: introduced species
+  entity_type: composite_variable
+  entity_term: introduced species
+  state_or_change_qualifier: present
+- id: causal_mosaic:rodents_population_levels_present_fd19
+  name: rodents population levels
+  entity_type: composite_variable
+  entity_term: rodents
+  measured_attribute: population levels
+  state_or_change_qualifier: present
+- id: causal_mosaic:granivore_pressure_increased_5611
+  name: granivore pressure
+  entity_type: environmental_process
+  entity_term: granivore pressure
+  state_or_change_qualifier: increased
+- id: causal_mosaic:native_prairie_plants_recruitment_decreased_9909
+  name: native prairie plants recruitment
+  entity_type: composite_variable
+  entity_term: native prairie plants
+  measured_attribute: recruitment
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:targeted_granviory_occurred_f430
+  name: targeted granviory
+  entity_type: environmental_process
+  entity_term: targeted granviory
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:planted_high_diversity_prairie_restoration_success_16ff
+  name: planted high-diversity prairie restoration success
+  entity_type: composite_variable
+  entity_term: planted high-diversity prairie
+  measured_attribute: restoration success
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:some_species_recruitment_decreased_3130
+  name: some species recruitment
+  entity_type: composite_variable
+  entity_term: some species
+  measured_attribute: recruitment
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:native_seed_consumption_increased_9255
+  name: native seed consumption
+  entity_type: composite_variable
+  entity_term: native seed
+  measured_attribute: consumption
+  state_or_change_qualifier: increased
+- id: causal_mosaic:introduced_species_facilitation_increased_776d
+  name: introduced species facilitation
+  entity_type: composite_variable
+  entity_term: introduced species
+  measured_attribute: facilitation
+  state_or_change_qualifier: increased
+- id: causal_mosaic:native_plants_preference_present_2b48
+  name: native plants preference
+  entity_type: composite_variable
+  entity_term: native plants
+  measured_attribute: preference
+  state_or_change_qualifier: present
+- id: causal_mosaic:oldfield_species_fitness_advantages_increased_c06c
+  name: oldfield species fitness advantages
+  entity_type: composite_variable
+  entity_term: oldfield species
+  measured_attribute: fitness advantages
+  state_or_change_qualifier: increased
+- id: causal_mosaic:producer_species_provenance_a197
+  name: producer species provenance
+  entity_type: composite_variable
+  entity_term: producer species
+  measured_attribute: provenance
+- id: causal_mosaic:consumer_diet_efe0
+  name: consumer diet
+  entity_type: composite_variable
+  entity_term: consumer
+  measured_attribute: diet
+- id: causal_mosaic:deer_mice_generalist_and_sometimes_opportunistic_f_7b4f
+  name: deer mice generalist and sometimes opportunistic feeder
+  entity_type: taxon
+  entity_term: deer mice
+  measured_attribute: generalist and sometimes opportunistic feeder
+  state_or_change_qualifier: present
+- id: causal_mosaic:oldfield_plants_present_4965
+  name: oldfield plants
+  entity_type: composite_variable
+  entity_term: oldfield plants
+  state_or_change_qualifier: present
+- id: causal_mosaic:oldfield_plants_dominance_present_e97a
+  name: oldfield plants dominance
+  entity_type: composite_variable
+  entity_term: oldfield plants
+  measured_attribute: dominance
+  state_or_change_qualifier: present
+- id: causal_mosaic:rodents_pressure_to_utilize_these_flora_increased_2a78
+  name: rodents pressure to utilize these flora
+  entity_type: composite_variable
+  entity_term: rodents
+  measured_attribute: pressure to utilize these flora
+  state_or_change_qualifier: increased
+- id: causal_mosaic:rodents_reliance_on_oldfield_plants_present_7aad
+  name: rodents reliance on oldfield plants
+  entity_type: composite_variable
+  entity_term: rodents
+  measured_attribute: reliance on oldfield plants
+  state_or_change_qualifier: present
+- id: causal_mosaic:oldfield_plants_regulation_b4a1
+  name: oldfield plants regulation
+  entity_type: composite_variable
+  entity_term: oldfield plants
+  measured_attribute: regulation
+- id: causal_mosaic:rodent_consumers_present_9bcc
+  name: rodent consumers
+  entity_type: composite_variable
+  entity_term: rodent consumers
+  state_or_change_qualifier: present
+- id: causal_mosaic:oldfield_plant_species_expansion_rate_decreased_14a7
+  name: oldfield plant species expansion rate
+  entity_type: composite_variable
+  entity_term: oldfield plant species
+  measured_attribute: expansion rate
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:rodents_population_density_increased_c203
+  name: rodents population density
+  entity_type: composite_variable
+  entity_term: rodents
+  measured_attribute: population density
+  state_or_change_qualifier: increased
+- id: causal_mosaic:rodent_diet_range_of_plant_species_increased_ffee
+  name: rodent diet range of plant species
+  entity_type: composite_variable
+  entity_term: rodent diet
+  measured_attribute: range of plant species
+  state_or_change_qualifier: increased
+- id: causal_mosaic:seed_depletion_increased_1680
+  name: seed depletion
+  entity_type: environmental_variable
+  entity_term: seed
+  measured_attribute: depletion
+  state_or_change_qualifier: increased
+- id: causal_mosaic:food_limitation_present_98ca
+  name: food limitation
+  entity_type: environmental_variable
+  entity_term: food limitation
+  state_or_change_qualifier: present
+- id: causal_mosaic:rodents_density_related_responses_occurred_5676
+  name: rodents density-related responses
+  entity_type: composite_variable
+  entity_term: rodents
+  measured_attribute: density-related responses
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:weasels_predatory_influence_present_06a0
+  name: weasels predatory influence
+  entity_type: taxon
+  entity_term: weasels
+  measured_attribute: predatory influence
+  state_or_change_qualifier: present
+- id: causal_mosaic:rodents_decreased_a5e9
+  name: rodents
+  entity_type: composite_variable
+  entity_term: rodents
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:rodent_population_size_decreased_b5d5
+  name: rodent population size
+  entity_type: composite_variable
+  entity_term: rodent population
+  measured_attribute: size
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:seed_removal_magnitude_unchanged_e19b
+  name: seed removal magnitude
+  entity_type: environmental_process
+  entity_term: seed removal
+  measured_attribute: magnitude
+  state_or_change_qualifier: unchanged
+- id: causal_mosaic:insects_herbivores_and_predators_abundance_decreas_d771
+  name: insects, herbivores and predators abundance
+  entity_type: composite_variable
+  entity_term: insects, herbivores and predators
+  measured_attribute: abundance
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:selective_rodent_granivory_occurred_a80d
+  name: selective rodent granivory
+  entity_type: environmental_process
+  entity_term: selective rodent granivory
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:consumer_producer_interactions_2c59
+  name: consumer–producer interactions
+  entity_type: environmental_process
+  entity_term: consumer–producer interactions
+- id: causal_mosaic:restoration_outcomes_8b5d
+  name: restoration outcomes
+  entity_type: environmental_variable
+  entity_term: restoration outcomes
+- id: causal_mosaic:non_targeted_oldfield_species_consumption_occurred_090d
+  name: non-targeted oldfield species consumption
+  entity_type: composite_variable
+  entity_term: non-targeted oldfield species
+  measured_attribute: consumption
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:rodent_populations_unchanged_6c91
+  name: rodent populations
+  entity_type: composite_variable
+  entity_term: rodent populations
+  state_or_change_qualifier: unchanged
+- id: causal_mosaic:rarer_prairie_species_persistence_decreased_2dc5
+  name: rarer prairie species persistence
+  entity_type: composite_variable
+  entity_term: rarer prairie species
+  measured_attribute: persistence
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:restoring_habitat_features_occurred_5eb8
+  name: restoring habitat features
+  entity_type: management_intervention
+  entity_term: restoring habitat features
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:rodent_predators_increased_2569
+  name: rodent predators
+  entity_type: composite_variable
+  entity_term: rodent predators
+  state_or_change_qualifier: increased
+edges:
+- id: causal_mosaic:edge_a4d74349
+  subject: causal_mosaic:food_limitation_f401
+  predicate: causes
+  object: causal_mosaic:diet_seasonality_5c6f
+  causal_language: uncertain_causal
+  original_sentence: Cafeteria trials suggested diet seasonality to be explained by
+    food limitation – native prairie seeds were consumed year-round when made available.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: suggested; claim: 09b023770d-2-8-c1'
+- id: causal_mosaic:edge_a103c29a
+  subject: causal_mosaic:non_targeted_oldfield_species_present_d2d9
+  predicate: enables
+  object: causal_mosaic:rodent_populations_present_d5c6
+  causal_language: uncertain_causal
+  original_sentence: Non-targeted oldfield species thus appeared to be of sufficient
+    quality to support rodent populations (peaking at 23 individuals ha^1 in summer),
+    but without rescuing rarer prairie species from targeted granivory and resulting
+    in reduced prairie diversity outside of experimental exclosures. - 4.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: appeared; condition: in summer; claim: 09b023770d-2-9-c1'
+- id: causal_mosaic:edge_1c4537cc
+  subject: causal_mosaic:non_targeted_oldfield_species_present_d2d9
+  predicate: prevents
+  object: causal_mosaic:targeted_granivory_unchanged_c13f
+  negated: true
+  causal_language: no_relationship
+  original_sentence: Non-targeted oldfield species thus appeared to be of sufficient
+    quality to support rodent populations (peaking at 23 individuals ha^1 in summer),
+    but without rescuing rarer prairie species from targeted granivory and resulting
+    in reduced prairie diversity outside of experimental exclosures. - 4.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); condition: for rarer prairie species; claim: 09b023770d-2-9-c2'
+- id: causal_mosaic:edge_9758e042
+  subject: causal_mosaic:targeted_granivory_occurred_a785
+  predicate: causes
+  object: causal_mosaic:prairie_diversity_decreased_d4bd
+  causal_language: uncertain_causal
+  original_sentence: Non-targeted oldfield species thus appeared to be of sufficient
+    quality to support rodent populations (peaking at 23 individuals ha^1 in summer),
+    but without rescuing rarer prairie species from targeted granivory and resulting
+    in reduced prairie diversity outside of experimental exclosures. - 4.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: appeared; condition: outside of experimental exclosures;
+    claim: 09b023770d-2-9-c3'
+- id: causal_mosaic:edge_1b13b16c
+  subject: causal_mosaic:anthropogenic_based_changes_to_producer_communitie_ed4f
+  predicate: causes
+  object: causal_mosaic:feeding_pathways_ad6d
+  causal_language: uncertain_causal
+  original_sentence: Our work illustrates how anthropogenic-based changes to producer
+    communities may affect feeding pathways in grassland food webs, potentially facilitating
+    establishment by non-target species via indirect consumer effects that can be
+    difficult to detect.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: may; condition: in grassland food webs; claim: 09b023770d-2-11-c1'
+- id: causal_mosaic:edge_2659f718
+  subject: causal_mosaic:indirect_consumer_effects_occurred_eb12
+  predicate: enables
+  object: causal_mosaic:non_target_species_establishment_increased_96d6
+  causal_language: uncertain_causal
+  original_sentence: Our work illustrates how anthropogenic-based changes to producer
+    communities may affect feeding pathways in grassland food webs, potentially facilitating
+    establishment by non-target species via indirect consumer effects that can be
+    difficult to detect.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: potentially; claim: 09b023770d-2-11-c2'
+- id: causal_mosaic:edge_a9aff9d4
+  subject: causal_mosaic:rodents_present_b010
+  predicate: causes
+  object: causal_mosaic:tallgrass_prairie_restoration_success_decreased_4c50
+  causal_language: uncertain_causal
+  original_sentence: These findings suggest that rodents may reduce the restoration
+    success of tallgrass prairie in our region, with some planted species likely to
+    suffer future recruitment difficulties due to granivory.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: suggest; may; condition: in our region; claim: 09b023770d-2-12-c1'
+- id: causal_mosaic:edge_e2b97bc5
+  subject: causal_mosaic:granivory_occurred_5890
+  predicate: causes
+  object: causal_mosaic:planted_species_recruitment_decreased_a1d4
+  causal_language: uncertain_causal
+  original_sentence: These findings suggest that rodents may reduce the restoration
+    success of tallgrass prairie in our region, with some planted species likely to
+    suffer future recruitment difficulties due to granivory.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: likely; condition: for some planted species, in the future;
+    claim: 09b023770d-2-12-c2'
+- id: causal_mosaic:edge_ba4857bf
+  subject: causal_mosaic:traps_location_9349
+  predicate: associated_with
+  object: causal_mosaic:trapping_numbers_unchanged_0e03
+  negated: true
+  causal_language: no_relationship
+  original_sentence: Trapping numbers did not significantly vary by location of the
+    50 traps, and we routinely recaptured animals in one or the other of the two habitat
+    types, suggesting they were moving back and forth between the two areas (S. Schneider,
+    unpublished data).
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 09b023770d-5-3-c1'
+- id: causal_mosaic:edge_4d89b53d
+  subject: causal_mosaic:captured_rodents_present_287a
+  predicate: causes
+  object: causal_mosaic:mustela_erminea_present_c39b
+  causal_language: uncertain_causal
+  original_sentence: Myodes gapperi, Sorex cinereus, Blarina brevicauda, and Mustela
+    erminea were also trapped; the latter presumably entering the traps to predate
+    on captured rodents (two, two, one, and nine captures over the 12 months, respectively
+    – Table 1).
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: presumably; condition: in the traps; claim: 09b023770d-5-7-c1'
+- id: causal_mosaic:edge_76a0fe84
+  subject: causal_mosaic:non_targeted_plants_absent_0c06
+  predicate: causes
+  object: causal_mosaic:rodents_f4b4
+  causal_language: uncertain_causal
+  original_sentence: 'This suggested several possibilities: (i) the rodents prefer
+    non-targeted plants but these are unavailable in these 2 months, (ii) the rodents
+    target that most abundant species, and that native prairie seed is the most abundant
+    at this time, or (iii) the rodents prefer native seed, and it is only available
+    in August-September.'
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: suggested several possibilities; condition: in August-September;
+    claim: 09b023770d-6-2-c1'
+- id: causal_mosaic:edge_b2109ae5
+  subject: causal_mosaic:native_prairie_seed_abundance_increased_8730
+  predicate: causes
+  object: causal_mosaic:rodents_f4b4
+  causal_language: uncertain_causal
+  original_sentence: 'This suggested several possibilities: (i) the rodents prefer
+    non-targeted plants but these are unavailable in these 2 months, (ii) the rodents
+    target that most abundant species, and that native prairie seed is the most abundant
+    at this time, or (iii) the rodents prefer native seed, and it is only available
+    in August-September.'
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: suggested several possibilities; condition: in August-September;
+    claim: 09b023770d-6-2-c2'
+- id: causal_mosaic:edge_511db6ca
+  subject: causal_mosaic:season_dfcf
+  predicate: associated_with
+  object: causal_mosaic:rodents_diet_af84
+  causal_language: associational
+  original_sentence: We detected pronounced seasonal diet trends with the monthly
+    DNA sampling, with non-targeted oldfield species constituting most of the diet
+    annually except in late summer when rodents preferentially consumed subsets of
+    native prairie plants presumably as seed ( F4,11 = 17.2 , P < 0.0001).
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 09b023770d-11-1-c1'
+- id: causal_mosaic:edge_61415484
+  subject: causal_mosaic:mustela_erminea_present_c39b
+  predicate: associated_with
+  object: causal_mosaic:deer_mouse_population_size_decreased_a85b
+  causal_language: associational
+  original_sentence: Nine M. erminea were captured in the latter months of the year
+    (December 2011 and doc:9ac7947d91), and were correlated with a sixfold reduction
+    of deer mouse population size during August and September 2012 (Table 1).
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); amount: nine; condition: during August and September 2012; claim:
+    09b023770d-11-8-c1'
+- id: causal_mosaic:edge_6aea7752
+  subject: causal_mosaic:rodent_community_density_d555
+  predicate: associated_with
+  object: causal_mosaic:rodents_diet_af84
+  causal_language: associational
+  original_sentence: There were varying relationships between the density of the rodent
+    community by month and the rodent diet as revealed by the DNA analysis (Fig. 4).
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); condition: by month; claim: 09b023770d-11-10-c1'
+- id: causal_mosaic:edge_f388ee51
+  subject: causal_mosaic:rodents_density_increased_7ea4
+  predicate: associated_with
+  object: causal_mosaic:oldfield_species_consumption_increased_ed7e
+  causal_language: associational
+  original_sentence: Rodent density per month and numbers of oldfield species consumed
+    per month were positively correlated ( R^2 = 0.166 , P = 0.041), while no relationship
+    was detectable between rodent density and native plant consumption (R^2 = 0.0786,
+    P = 0.43).
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); condition: per month; claim: 09b023770d-11-11-c1'
+- id: causal_mosaic:edge_7f8f8a0c
+  subject: causal_mosaic:rodents_density_1a32
+  predicate: associated_with
+  object: causal_mosaic:native_plants_consumption_unchanged_837e
+  negated: true
+  causal_language: no_relationship
+  original_sentence: Rodent density per month and numbers of oldfield species consumed
+    per month were positively correlated ( R^2 = 0.166 , P = 0.041), while no relationship
+    was detectable between rodent density and native plant consumption (R^2 = 0.0786,
+    P = 0.43).
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 09b023770d-11-11-c2'
+- id: causal_mosaic:edge_f4bd89a2
+  subject: causal_mosaic:rodents_present_b010
+  predicate: causes
+  object: causal_mosaic:seeds_removed_c905
+  causal_language: uncertain_causal
+  original_sentence: No planted native prairie species were observed in the scat samples
+    in most months of the winter and spring, suggesting that seeds released during
+    autumn were completely consumed, harder to detect by rodents at those times, or
+    that the rodents had switched their preferences to non-native species.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: suggesting; condition: seeds released during autumn; claim:
+    09b023770d-11-13-c1'
+- id: causal_mosaic:edge_95fda9aa
+  subject: causal_mosaic:rodents_present_b010
+  predicate: causes
+  object: causal_mosaic:native_prairie_plants_seed_caching_unchanged_fad2
+  negated: true
+  causal_language: no_relationship
+  original_sentence: This result indicates that rodents are not seed caching native
+    prairie plants.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: indicates; claim: 09b023770d-11-14-c1'
+- id: causal_mosaic:edge_f2d00cfe
+  subject: causal_mosaic:preferred_seeds_removed_8126
+  predicate: enables
+  object: causal_mosaic:seedlings_herbivory_occurred_edc3
+  causal_language: direct_causal
+  original_sentence: Seedling herbivory was only observed after all preferred seeds
+    were taken, and only for two Asteraceae forb species out of the seven planted
+    species ( F3,7 = 16.6 , P < 0.0001).
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); condition: for two Asteraceae forb species; claim: 09b023770d-11-17-c1'
+- id: causal_mosaic:edge_d86e4016
+  subject: causal_mosaic:exclosure_occurred_66c1
+  predicate: causes
+  object: causal_mosaic:planted_native_seedlings_abundance_increased_7a68
+  causal_language: direct_causal
+  original_sentence: The exclosed plots had twice the abundance of planted native
+    seedlings ( F1,5 = 5.92 , P = 0.0196) and significantly higher richness of planted
+    species ( F1.5 = 13.8 , P < 0.001) than areas lacking protection from small mammals
+    (Figs 2 and S1).
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); compared to: areas lacking protection from small mammals; claim:
+    09b023770d-11-19-c1'
+- id: causal_mosaic:edge_faa4d405
+  subject: causal_mosaic:exclosure_occurred_66c1
+  predicate: causes
+  object: causal_mosaic:planted_species_richness_increased_1169
+  causal_language: direct_causal
+  original_sentence: The exclosed plots had twice the abundance of planted native
+    seedlings ( F1,5 = 5.92 , P = 0.0196) and significantly higher richness of planted
+    species ( F1.5 = 13.8 , P < 0.001) than areas lacking protection from small mammals
+    (Figs 2 and S1).
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); compared to: areas lacking protection from small mammals; claim:
+    09b023770d-11-19-c2'
+- id: causal_mosaic:edge_c00d2563
+  subject: causal_mosaic:exclosures_present_56fa
+  predicate: causes
+  object: causal_mosaic:oldfield_plants_recruitment_unchanged_7589
+  negated: true
+  causal_language: no_relationship
+  original_sentence: There were no recruitment differences for oldfield plants inside
+    vs. outside the exclosures.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); compared to: outside the exclosures; claim: 09b023770d-11-21-c1'
+- id: causal_mosaic:edge_2b836831
+  subject: causal_mosaic:cages_absent_91b7
+  predicate: causes
+  object: causal_mosaic:planted_prairie_species_richness_decreased_0944
+  causal_language: direct_causal
+  original_sentence: The richness of planted prairie species outside the cages was
+    especially low in seeded plots that were experimentally defoliated with mowing
+    (Fig. S1), suggesting that small mammals were more able to detect native seed
+    in these areas – species richness was reduced on average 46 9 compared to the
+    same treatment in the cages (F1,47 = 723, P = 00104 Tukey's HSD).
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); amount: 46 9; condition: in seeded plots experimentally defoliated
+    with mowing; compared to: the same treatment in the cages; claim: 09b023770d-11-22-c1'
+- id: causal_mosaic:edge_c7680af2
+  subject: causal_mosaic:mowing_occurred_1b32
+  predicate: causes
+  object: causal_mosaic:small_mammals_ability_to_detect_native_seed_increa_5198
+  causal_language: uncertain_causal
+  original_sentence: The richness of planted prairie species outside the cages was
+    especially low in seeded plots that were experimentally defoliated with mowing
+    (Fig. S1), suggesting that small mammals were more able to detect native seed
+    in these areas – species richness was reduced on average 46 9 compared to the
+    same treatment in the cages (F1,47 = 723, P = 00104 Tukey's HSD).
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: suggesting; condition: in seeded plots outside the cages;
+    claim: 09b023770d-11-22-c2'
+- id: causal_mosaic:edge_0da26bd4
+  subject: causal_mosaic:seed_output_increased_b79a
+  predicate: associated_with
+  object: causal_mosaic:native_consumers_preferences_for_planted_native_pr_94b8
+  causal_language: associational
+  original_sentence: We mostly observed the first outcome, with native consumers showing
+    preferences for subsets of planted native prairie species despite their rarity
+    regionally, and almost exclusively at times of peak seed output.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: mostly; amount: peak; claim: 09b023770d-12-5-c1'
+- id: causal_mosaic:edge_c76581a9
+  subject: causal_mosaic:seed_availability_2652
+  predicate: causes
+  object: causal_mosaic:seeds_consumption_6b88
+  causal_language: uncertain_causal
+  original_sentence: The consumption of seeds of these plants were observed year-round
+    in the monthly cafeteria trials, with same subset of species taken consistently
+    and in the same order, suggesting that consumption levels in this system could
+    be determined more by seed availability than by changes in consumer preference
+    by season (i.e. seed consumption appears to end in late fall because of food limitation,
+    rather than switching to different species).
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: suggesting; could be; compared to: changes in consumer
+    preference by season; claim: 09b023770d-12-6-c1'
+- id: causal_mosaic:edge_8ca455d6
+  subject: causal_mosaic:food_limitation_present_1f19
+  predicate: causes
+  object: causal_mosaic:seeds_consumption_decreased_4b13
+  causal_language: uncertain_causal
+  original_sentence: The consumption of seeds of these plants were observed year-round
+    in the monthly cafeteria trials, with same subset of species taken consistently
+    and in the same order, suggesting that consumption levels in this system could
+    be determined more by seed availability than by changes in consumer preference
+    by season (i.e. seed consumption appears to end in late fall because of food limitation,
+    rather than switching to different species).
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: appears; condition: in late fall; compared to: switching
+    to different species; claim: 09b023770d-12-6-c2'
+- id: causal_mosaic:edge_0c57a5ec
+  subject: causal_mosaic:introduced_species_present_5ca0
+  predicate: enables
+  object: causal_mosaic:rodent_populations_present_d5c6
+  causal_language: uncertain_causal
+  original_sentence: However, with our observed deer mouse population densities at
+    normal to high levels for southern Canada (doc:a492098da8), the implication is
+    that these introduced species provide sufficient resources to maintain rodent
+    populations in this system.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: the implication is; condition: in this system; claim: 09b023770d-12-9-c1'
+- id: causal_mosaic:edge_d41c80ad
+  subject: causal_mosaic:rodents_population_levels_present_fd19
+  predicate: causes
+  object: causal_mosaic:granivore_pressure_increased_5611
+  causal_language: uncertain_causal
+  original_sentence: 'If true, the net effect is likely twofold: normal to high population
+    levels of rodents being maintained, which in turn exerts intense granivore pressure
+    thereby inhibiting recruitment by some native prairie plants.'
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: If true, the net effect is likely; amount: normal to high;
+    claim: 09b023770d-12-10-c1'
+- id: causal_mosaic:edge_2bb618b3
+  subject: causal_mosaic:granivore_pressure_increased_5611
+  predicate: causes
+  object: causal_mosaic:native_prairie_plants_recruitment_decreased_9909
+  causal_language: uncertain_causal
+  original_sentence: 'If true, the net effect is likely twofold: normal to high population
+    levels of rodents being maintained, which in turn exerts intense granivore pressure
+    thereby inhibiting recruitment by some native prairie plants.'
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: If true, the net effect is likely; amount: intense; condition:
+    for some native prairie plants; claim: 09b023770d-12-10-c2'
+- id: causal_mosaic:edge_7b24e5e1
+  subject: causal_mosaic:targeted_granviory_occurred_f430
+  predicate: causes
+  object: causal_mosaic:planted_high_diversity_prairie_restoration_success_16ff
+  causal_language: uncertain_causal
+  original_sentence: This targeted granviory may present a substantial challenge for
+    the restoration success of planted high-diversity prairie, if subsets of species
+    are preferentially consumed by native rodents once the prairie reaches canopy
+    closure and rodent populations become established.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: may; condition: if subsets of species are preferentially
+    consumed by native rodents once the prairie reaches canopy closure and rodent
+    populations become established; claim: 09b023770d-12-12-c1'
+- id: causal_mosaic:edge_74c7e7c4
+  subject: causal_mosaic:rodents_present_b010
+  predicate: causes
+  object: causal_mosaic:some_species_recruitment_decreased_3130
+  causal_language: uncertain_causal
+  original_sentence: This creates a subtle but difficult restoration challenge – prairie
+    plantings on unvegetated fields may initially succeed because rodents are absent
+    (see doc:2ac030c6f2), but future recruitment may be significantly constrained
+    for some species.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: may; condition: in the future; claim: 09b023770d-12-13-c2'
+- id: causal_mosaic:edge_86c7786a
+  subject: causal_mosaic:native_seed_consumption_increased_9255
+  predicate: enables
+  object: causal_mosaic:introduced_species_facilitation_increased_776d
+  causal_language: uncertain_causal
+  original_sentence: We observed high consumption levels of native seed by native
+    consumers, suggesting the possible facilitation of introduced species initially
+    – if natives plants were preferred, all things being equal, this would have provided
+    fitness advantages for establishing invasive populations of incoming oldfield
+    species introduced accidently or intentionally by humans (MacDougall, doc:c22b690d74;
+    Kalisz, doc:e11c50c451).
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: suggesting the possible; amount: high; condition: by native
+    consumers; initially; claim: 09b023770d-12-15-c1'
+- id: causal_mosaic:edge_ca213c52
+  subject: causal_mosaic:native_plants_preference_present_2b48
+  predicate: causes
+  object: causal_mosaic:oldfield_species_fitness_advantages_increased_c06c
+  causal_language: uncertain_causal
+  original_sentence: We observed high consumption levels of native seed by native
+    consumers, suggesting the possible facilitation of introduced species initially
+    – if natives plants were preferred, all things being equal, this would have provided
+    fitness advantages for establishing invasive populations of incoming oldfield
+    species introduced accidently or intentionally by humans (MacDougall, doc:c22b690d74;
+    Kalisz, doc:e11c50c451).
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: if; would have; condition: for establishing invasive populations
+    introduced accidently or intentionally by humans; claim: 09b023770d-12-15-c2'
+- id: causal_mosaic:edge_116656f8
+  subject: causal_mosaic:producer_species_provenance_a197
+  predicate: associated_with
+  object: causal_mosaic:consumer_diet_efe0
+  causal_language: associational
+  original_sentence: The connections between consumer diet and the provenance of producer
+    species, therefore, were relatively weak compared to some previous predictions
+    that coevolved specializations might be strongly conserved (e.g. the sole dependence
+    of native rodents on native plants) in food webs (doc:578516adf2).
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); condition: in food webs; claim: 09b023770d-12-17-c1'
+- id: causal_mosaic:edge_e3f31a57
+  subject: causal_mosaic:deer_mice_generalist_and_sometimes_opportunistic_f_7b4f
+  predicate: contributes_to
+  object: causal_mosaic:consumer_diet_efe0
+  causal_language: uncertain_causal
+  original_sentence: This result may derive partly by deer mice – the dominant rodent
+    species in our system – being a generalist and sometimes opportunistic feeder
+    (doc:a492098da8).
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: may derive partly; claim: 09b023770d-12-18-c1'
+- id: causal_mosaic:edge_a30e813a
+  subject: causal_mosaic:oldfield_plants_present_4965
+  predicate: contributes_to
+  object: causal_mosaic:rodents_diet_af84
+  causal_language: uncertain_causal
+  original_sentence: It may also relate to oldfield plants, introduced but also including
+    native species such as Canada goldenrod, now serving as the main standing carbohydrate
+    reserve on the landscape, given the dominance of these plants across the region
+    for at least the last century – it seems likely that there would have been strong
+    pressure on rodents to utilize these flora.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: may also relate; claim: 09b023770d-12-19-c1'
+- id: causal_mosaic:edge_88465c15
+  subject: causal_mosaic:oldfield_plants_dominance_present_e97a
+  predicate: causes
+  object: causal_mosaic:rodents_pressure_to_utilize_these_flora_increased_2a78
+  causal_language: uncertain_causal
+  original_sentence: It may also relate to oldfield plants, introduced but also including
+    native species such as Canada goldenrod, now serving as the main standing carbohydrate
+    reserve on the landscape, given the dominance of these plants across the region
+    for at least the last century – it seems likely that there would have been strong
+    pressure on rodents to utilize these flora.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: it seems likely; condition: across the region for at least
+    the last century; claim: 09b023770d-12-19-c2'
+- id: causal_mosaic:edge_ab45655f
+  subject: causal_mosaic:rodents_reliance_on_oldfield_plants_present_7aad
+  predicate: contributes_to
+  object: causal_mosaic:oldfield_plants_regulation_b4a1
+  causal_language: uncertain_causal
+  original_sentence: This reliance on mostly non-native oldfield plants plays an unclear
+    role in the current regulation of these plant populations, in our restored prairie
+    and more generally within our study region.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: plays an unclear role; condition: in our restored prairie
+    and more generally within our study region; claim: 09b023770d-12-20-c1'
+- id: causal_mosaic:edge_deb55203
+  subject: causal_mosaic:rodent_consumers_present_9bcc
+  predicate: causes
+  object: causal_mosaic:oldfield_plant_species_expansion_rate_decreased_14a7
+  causal_language: uncertain_causal
+  original_sentence: One implication is the expansion rate of these plant species,
+    including some aggressive invasives, could even be curtailed by rodent consumers,
+    compared to what it would be in their absence (e.g. Levine, doc:237abda6bd).
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: could even; compared to: in their absence; claim: 09b023770d-12-21-c1'
+- id: causal_mosaic:edge_441acac6
+  subject: causal_mosaic:rodents_population_density_increased_c203
+  predicate: associated_with
+  object: causal_mosaic:rodent_diet_range_of_plant_species_increased_ffee
+  causal_language: associational
+  original_sentence: For example, at peak rodent population density in July we observed
+    the widest range of plant species in the rodent diet, including non-native and
+    potentially invasive trees, grasses, and forbs, as well as the most rapid depletion
+    of seed from the widest range of plants in the cafeteria trials – both suggest
+    the possibility of density-related responses to food limitation, which can be
+    fierce in deer mouse populations (doc:a492098da8).
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); condition: in July; claim: 09b023770d-12-23-c1'
+- id: causal_mosaic:edge_f5d36ca7
+  subject: causal_mosaic:rodents_population_density_increased_c203
+  predicate: associated_with
+  object: causal_mosaic:seed_depletion_increased_1680
+  causal_language: associational
+  original_sentence: For example, at peak rodent population density in July we observed
+    the widest range of plant species in the rodent diet, including non-native and
+    potentially invasive trees, grasses, and forbs, as well as the most rapid depletion
+    of seed from the widest range of plants in the cafeteria trials – both suggest
+    the possibility of density-related responses to food limitation, which can be
+    fierce in deer mouse populations (doc:a492098da8).
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); condition: in July in the cafeteria trials; claim: 09b023770d-12-23-c2'
+- id: causal_mosaic:edge_5a92e80e
+  subject: causal_mosaic:food_limitation_present_98ca
+  predicate: causes
+  object: causal_mosaic:rodents_density_related_responses_occurred_5676
+  causal_language: uncertain_causal
+  original_sentence: For example, at peak rodent population density in July we observed
+    the widest range of plant species in the rodent diet, including non-native and
+    potentially invasive trees, grasses, and forbs, as well as the most rapid depletion
+    of seed from the widest range of plants in the cafeteria trials – both suggest
+    the possibility of density-related responses to food limitation, which can be
+    fierce in deer mouse populations (doc:a492098da8).
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: suggest the possibility; claim: 09b023770d-12-23-c3'
+- id: causal_mosaic:edge_4d8a7660
+  subject: causal_mosaic:weasels_predatory_influence_present_06a0
+  predicate: contributes_to
+  object: causal_mosaic:rodents_decreased_a5e9
+  causal_language: uncertain_causal
+  original_sentence: There could also be a predatory influence of weasels, which were
+    trapped in highest numbers in late summer.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: could; claim: 09b023770d-12-25-c1'
+- id: causal_mosaic:edge_21dbe4fc
+  subject: causal_mosaic:rodent_population_size_decreased_b5d5
+  predicate: associated_with
+  object: causal_mosaic:seed_removal_magnitude_unchanged_e19b
+  negated: true
+  causal_language: no_relationship
+  original_sentence: Weasels can have rapid and sizeable impacts on grassland rodent
+    populations (doc:7b339c71db), although the reduced rodent population size was
+    not associated with changes in the magnitude of seed removal from the cafeteria
+    trials.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); condition: in the cafeteria trials; claim: 09b023770d-12-26-c2'
+- id: causal_mosaic:edge_848eac55
+  subject: causal_mosaic:insects_herbivores_and_predators_abundance_decreas_d771
+  predicate: contributes_to
+  object: causal_mosaic:selective_rodent_granivory_occurred_a80d
+  causal_language: uncertain_causal
+  original_sentence: As our work suggests, not all of these groups may re-appear in
+    similar abundance or at similar times, with the potential for strong and unanticipated
+    effects such as selective rodent granivory.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: may; potential; condition: in grassland restoration; claim:
+    09b023770d-12-28-c1'
+- id: causal_mosaic:edge_316ed5bd
+  subject: causal_mosaic:consumer_producer_interactions_2c59
+  predicate: causes
+  object: causal_mosaic:restoration_outcomes_8b5d
+  causal_language: uncertain_causal
+  original_sentence: Our most striking finding, deriving largely from the DNA data,
+    was the strong seasonal switching of plant consumption between planted vs. oldfield
+    plants, and its implications for how consumer–producer interactions shape restoration
+    outcomes in our system.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: implications for how; condition: in our system; claim:
+    09b023770d-12-29-c1'
+- id: causal_mosaic:edge_738d0aa8
+  subject: causal_mosaic:non_targeted_oldfield_species_consumption_occurred_090d
+  predicate: enables
+  object: causal_mosaic:rodent_populations_unchanged_6c91
+  causal_language: uncertain_causal
+  original_sentence: The consumption of non-targeted oldfield species appears sufficient
+    to maintain rodent populations at high levels (doc:a492098da8).
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: appears; amount: sufficient; condition: at high levels;
+    claim: 09b023770d-12-30-c1'
+- id: causal_mosaic:edge_7d933777
+  subject: causal_mosaic:non_targeted_oldfield_species_consumption_occurred_090d
+  predicate: prevents
+  object: causal_mosaic:targeted_granivory_unchanged_c13f
+  negated: true
+  causal_language: no_relationship
+  original_sentence: However, this seems to be insufficient to shelter rarer prairie
+    species from targeted granivory, which in turn may hamper their persistence.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: seems; condition: for rarer prairie species; claim: 09b023770d-12-31-c1'
+- id: causal_mosaic:edge_049e0728
+  subject: causal_mosaic:targeted_granivory_occurred_a785
+  predicate: causes
+  object: causal_mosaic:rarer_prairie_species_persistence_decreased_2dc5
+  causal_language: uncertain_causal
+  original_sentence: However, this seems to be insufficient to shelter rarer prairie
+    species from targeted granivory, which in turn may hamper their persistence.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: may; claim: 09b023770d-12-31-c2'
+- id: causal_mosaic:edge_daa5fa57
+  subject: causal_mosaic:restoring_habitat_features_occurred_5eb8
+  predicate: causes
+  object: causal_mosaic:rodent_predators_increased_2569
+  causal_language: uncertain_causal
+  original_sentence: It may also be important to consider restoring habitat features
+    that favor rodent predators such as raptors and small mammalian carnivores such
+    as badgers (Taxidea taxus), although these species tend to be even rarer and more
+    at-risk in grasslands than the plants they may indirectly protect (e.g. doc:c2df60fed2;
+    doc:d196dfa390).
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: may also be important to consider; claim: 09b023770d-12-36-c1'

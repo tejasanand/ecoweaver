@@ -1,0 +1,25 @@
+Extract claims from the lines marked Sentence only; Before is context.
+
+[1] Section: Introduction
+Before: Seeds are dispersed, and helped to germinate, by ants (doc:25877e78b6; doc:75f1fda17b; doc:bbcb9d6f0b; doc:f704e4aec3; doc:3575c2117e; doc:b31c3386e0; doc:1856c6751f; doc:384b9f3a51).
+Sentence: There is some support for my anecdotal observation that S. canadensis seems to be one of the few species that can withstand invasion by A. petiolata.
+
+[2] Section: Introduction
+Before: There is some support for my anecdotal observation that S. canadensis seems to be one of the few species that can withstand invasion by A. petiolata.
+Sentence: For S. canadensis, there is increased asexual reproduction and leaves get larger with exposure to increased light and nutrients typical of fragmented forests and their edges (doc:1856c6751f).
+
+[3] Section: Introduction
+Before: For S. canadensis, there is increased asexual reproduction and leaves get larger with exposure to increased light and nutrients typical of fragmented forests and their edges (doc:1856c6751f).
+Sentence: Although seed production and dispersal is not as plastic and does not increase in fragmented areas, it still produces up to 500 viable seeds/ramet that are added to the seed bank (doc:1856c6751f).
+
+[4] Section: Introduction
+Before: Although seed production and dispersal is not as plastic and does not increase in fragmented areas, it still produces up to 500 viable seeds/ramet that are added to the seed bank (doc:1856c6751f).
+Sentence: Sanguinaria canadensis also has alkaloids that help defend against herbivores and possibly other plants (doc:2e7f8bdcde; doc:e259c939ad; doc:1a5ce6705d).
+
+[5] Section: Introduction
+Before: Sanguinaria canadensis also has alkaloids that help defend against herbivores and possibly other plants (doc:2e7f8bdcde; doc:e259c939ad; doc:1a5ce6705d).
+Sentence: S. canadensis could be used to successfully compete with exotic A. petiolata.
+
+[6] Section: Study Site
+Before: Experiments were conducted on the first 50 m the woodlot near the identifiable edge of the northern face.
+Sentence: In this part of Ontario, prevailing north and west winds from Lake Huron (approximately 100 km away) tend to be the most damaging and leave these faces of woodlots most vulnerable.

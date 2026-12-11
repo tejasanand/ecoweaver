@@ -1,0 +1,287 @@
+{
+ "results": [
+  {
+   "n": 1,
+   "claims": [
+    {
+     "cause": {
+      "entity": "A. petiolata",
+      "entity_type": "taxon",
+      "attribute": "invasion",
+      "change": "present"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "S. canadensis",
+      "entity_type": "taxon",
+      "attribute": null,
+      "change": "unchanged"
+     },
+     "negated": true,
+     "causal_language": "no_relationship",
+     "hedge": "seems to be",
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "claims": [
+    {
+     "cause": {
+      "entity": "light",
+      "entity_type": "environmental_variable",
+      "attribute": null,
+      "change": "increased"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "S. canadensis",
+      "entity_type": "taxon",
+      "attribute": "asexual reproduction",
+      "change": "increased"
+     },
+     "negated": false,
+     "causal_language": "direct_causal",
+     "hedge": null,
+     "amount": null,
+     "levels": [],
+     "condition": "in fragmented forests and their edges",
+     "compared_to": null,
+     "source": "cited_work"
+    },
+    {
+     "cause": {
+      "entity": "nutrients",
+      "entity_type": "environmental_variable",
+      "attribute": null,
+      "change": "increased"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "S. canadensis",
+      "entity_type": "taxon",
+      "attribute": "asexual reproduction",
+      "change": "increased"
+     },
+     "negated": false,
+     "causal_language": "direct_causal",
+     "hedge": null,
+     "amount": null,
+     "levels": [],
+     "condition": "in fragmented forests and their edges",
+     "compared_to": null,
+     "source": "cited_work"
+    },
+    {
+     "cause": {
+      "entity": "light",
+      "entity_type": "environmental_variable",
+      "attribute": null,
+      "change": "increased"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "leaves",
+      "entity_type": "environmental_variable",
+      "attribute": null,
+      "change": "increased"
+     },
+     "negated": false,
+     "causal_language": "direct_causal",
+     "hedge": null,
+     "amount": null,
+     "levels": [],
+     "condition": "in fragmented forests and their edges, for S. canadensis",
+     "compared_to": null,
+     "source": "cited_work"
+    },
+    {
+     "cause": {
+      "entity": "nutrients",
+      "entity_type": "environmental_variable",
+      "attribute": null,
+      "change": "increased"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "leaves",
+      "entity_type": "environmental_variable",
+      "attribute": null,
+      "change": "increased"
+     },
+     "negated": false,
+     "causal_language": "direct_causal",
+     "hedge": null,
+     "amount": null,
+     "levels": [],
+     "condition": "in fragmented forests and their edges, for S. canadensis",
+     "compared_to": null,
+     "source": "cited_work"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "claims": [
+    {
+     "cause": {
+      "entity": "fragmented areas",
+      "entity_type": "environmental_variable",
+      "attribute": null,
+      "change": "present"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "S. canadensis",
+      "entity_type": "taxon",
+      "attribute": "seed production",
+      "change": "unchanged"
+     },
+     "negated": true,
+     "causal_language": "no_relationship",
+     "hedge": null,
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "cited_work"
+    },
+    {
+     "cause": {
+      "entity": "fragmented areas",
+      "entity_type": "environmental_variable",
+      "attribute": null,
+      "change": "present"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "S. canadensis",
+      "entity_type": "taxon",
+      "attribute": "dispersal",
+      "change": "unchanged"
+     },
+     "negated": true,
+     "causal_language": "no_relationship",
+     "hedge": null,
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "cited_work"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "claims": [
+    {
+     "cause": {
+      "entity": "alkaloids",
+      "entity_type": "environmental_variable",
+      "attribute": null,
+      "change": "present"
+     },
+     "predicate": "prevents",
+     "effect": {
+      "entity": "herbivores",
+      "entity_type": "composite_variable",
+      "attribute": null,
+      "change": "decreased"
+     },
+     "negated": false,
+     "causal_language": "direct_causal",
+     "hedge": null,
+     "amount": null,
+     "levels": [],
+     "condition": "in Sanguinaria canadensis",
+     "compared_to": null,
+     "source": "cited_work"
+    },
+    {
+     "cause": {
+      "entity": "alkaloids",
+      "entity_type": "environmental_variable",
+      "attribute": null,
+      "change": "present"
+     },
+     "predicate": "prevents",
+     "effect": {
+      "entity": "other plants",
+      "entity_type": "composite_variable",
+      "attribute": null,
+      "change": "decreased"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "possibly",
+     "amount": null,
+     "levels": [],
+     "condition": "in Sanguinaria canadensis",
+     "compared_to": null,
+     "source": "cited_work"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "claims": [
+    {
+     "cause": {
+      "entity": "S. canadensis",
+      "entity_type": "taxon",
+      "attribute": null,
+      "change": "introduced"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "A. petiolata",
+      "entity_type": "taxon",
+      "attribute": null,
+      "change": "decreased"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "could",
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "claims": [
+    {
+     "cause": {
+      "entity": "winds",
+      "entity_type": "environmental_process",
+      "attribute": null,
+      "change": "present"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "woodlot faces",
+      "entity_type": "environmental_variable",
+      "attribute": "vulnerability",
+      "change": "increased"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "tend to",
+     "amount": null,
+     "levels": [],
+     "condition": "north and west faces of woodlots in this part of Ontario",
+     "compared_to": null,
+     "source": "background"
+    }
+   ]
+  }
+ ]
+}

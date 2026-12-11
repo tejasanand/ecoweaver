@@ -1,0 +1,236 @@
+{
+ "type": "object",
+ "properties": {
+  "results": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "n": {
+      "type": "integer"
+     },
+     "claims": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "cause": {
+         "type": "object",
+         "properties": {
+          "entity": {
+           "type": "string"
+          },
+          "entity_type": {
+           "type": "string",
+           "enum": [
+            "taxon",
+            "management_intervention",
+            "environmental_variable",
+            "environmental_process",
+            "composite_variable"
+           ]
+          },
+          "attribute": {
+           "anyOf": [
+            {
+             "type": "string"
+            },
+            {
+             "type": "null"
+            }
+           ]
+          },
+          "change": {
+           "anyOf": [
+            {
+             "type": "string",
+             "enum": [
+              "increased",
+              "decreased",
+              "unchanged",
+              "present",
+              "absent",
+              "introduced",
+              "removed",
+              "occurred"
+             ]
+            },
+            {
+             "type": "null"
+            }
+           ]
+          }
+         },
+         "required": [
+          "entity",
+          "entity_type",
+          "attribute",
+          "change"
+         ],
+         "additionalProperties": false
+        },
+        "predicate": {
+         "type": "string",
+         "enum": [
+          "causes",
+          "contributes_to",
+          "prevents",
+          "enables",
+          "associated_with"
+         ]
+        },
+        "effect": {
+         "type": "object",
+         "properties": {
+          "entity": {
+           "type": "string"
+          },
+          "entity_type": {
+           "type": "string",
+           "enum": [
+            "taxon",
+            "management_intervention",
+            "environmental_variable",
+            "environmental_process",
+            "composite_variable"
+           ]
+          },
+          "attribute": {
+           "anyOf": [
+            {
+             "type": "string"
+            },
+            {
+             "type": "null"
+            }
+           ]
+          },
+          "change": {
+           "anyOf": [
+            {
+             "type": "string",
+             "enum": [
+              "increased",
+              "decreased",
+              "unchanged",
+              "present",
+              "absent",
+              "introduced",
+              "removed",
+              "occurred"
+             ]
+            },
+            {
+             "type": "null"
+            }
+           ]
+          }
+         },
+         "required": [
+          "entity",
+          "entity_type",
+          "attribute",
+          "change"
+         ],
+         "additionalProperties": false
+        },
+        "negated": {
+         "type": "boolean"
+        },
+        "causal_language": {
+         "type": "string",
+         "enum": [
+          "direct_causal",
+          "uncertain_causal",
+          "associational",
+          "no_relationship"
+         ]
+        },
+        "hedge": {
+         "anyOf": [
+          {
+           "type": "string"
+          },
+          {
+           "type": "null"
+          }
+         ]
+        },
+        "amount": {
+         "anyOf": [
+          {
+           "type": "string"
+          },
+          {
+           "type": "null"
+          }
+         ]
+        },
+        "levels": {
+         "type": "array",
+         "items": {
+          "type": "array",
+          "items": {
+           "type": "string"
+          }
+         }
+        },
+        "condition": {
+         "anyOf": [
+          {
+           "type": "string"
+          },
+          {
+           "type": "null"
+          }
+         ]
+        },
+        "compared_to": {
+         "anyOf": [
+          {
+           "type": "string"
+          },
+          {
+           "type": "null"
+          }
+         ]
+        },
+        "source": {
+         "type": "string",
+         "enum": [
+          "this_study",
+          "cited_work",
+          "background"
+         ]
+        }
+       },
+       "required": [
+        "cause",
+        "predicate",
+        "effect",
+        "negated",
+        "causal_language",
+        "hedge",
+        "amount",
+        "levels",
+        "condition",
+        "compared_to",
+        "source"
+       ],
+       "additionalProperties": false
+      }
+     }
+    },
+    "required": [
+     "n",
+     "claims"
+    ],
+    "additionalProperties": false
+   }
+  }
+ },
+ "required": [
+  "results"
+ ],
+ "additionalProperties": false
+}

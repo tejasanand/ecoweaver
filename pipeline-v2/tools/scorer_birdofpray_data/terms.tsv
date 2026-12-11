@@ -1,0 +1,26 @@
+synonym	curie	label	kind	verified
+height	PATO:0000119	height	attribute	yes
+plant height	PATO:0000119	height	attribute	no
+length	PATO:0000122	length	attribute	yes
+temperature	PATO:0000146	temperature	attribute	yes
+age	PATO:0000011	age	attribute	yes
+diameter	PATO:0001334	diameter	attribute	yes
+thickness	PATO:0000915	thickness	attribute	yes
+frequency	PATO:0000044	frequency	attribute	yes
+intensity	PATO:0000049	intensity	attribute	no
+persistence	PATO:0000082	persistence	attribute	no
+depth	PATO:0001595	depth	attribute	yes
+width	PATO:0000921	width	attribute	yes
+volume	PATO:0000918	volume	attribute	yes
+mass	PATO:0000125	mass	attribute	yes
+area	PATO:0001323	area	attribute	yes
+size	PATO:0000117	size	attribute	yes
+rate	PATO:0000161	rate	attribute	yes
+density		mass density (density is a synonym; check this is the density you mean)	attribute	no
+abundance	PATO:0000070	amount (used for abundance per README/schema examples)	attribute	yes
+number of individuals	PATO:0000070	amount (used for abundance per README/schema examples)	attribute	yes
+season	ENVO:03000096	season	entity	yes
+canopy	ENVO:01001242	canopy	entity	yes
+soil	ENVO:00001998	soil	entity	yes
+fire	ENVO:01000786	fire	entity	yes
+precipitation		hydrological precipitation process (precipitation vs. its volume ENVO:01001363: check)	entity	no
