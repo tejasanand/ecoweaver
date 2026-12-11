@@ -1,0 +1,516 @@
+{
+ "results": [
+  {
+   "n": 1,
+   "claims": [
+    {
+     "cause": {
+      "entity": "forest fragmentation",
+      "entity_type": "environmental_process",
+      "attribute": null,
+      "change": "occurred"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "weedy plant species",
+      "entity_type": "composite_variable",
+      "attribute": "invasions",
+      "change": "increased"
+     },
+     "negated": false,
+     "causal_language": "direct_causal",
+     "hedge": null,
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "background"
+    },
+    {
+     "cause": {
+      "entity": "weedy plant species",
+      "entity_type": "composite_variable",
+      "attribute": "invasions",
+      "change": "increased"
+     },
+     "predicate": "contributes_to",
+     "effect": {
+      "entity": "microenvironment",
+      "entity_type": "environmental_variable",
+      "attribute": "change",
+      "change": "occurred"
+     },
+     "negated": false,
+     "causal_language": "direct_causal",
+     "hedge": null,
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "background"
+    },
+    {
+     "cause": {
+      "entity": "weedy plant species",
+      "entity_type": "composite_variable",
+      "attribute": "invasions",
+      "change": "increased"
+     },
+     "predicate": "contributes_to",
+     "effect": {
+      "entity": "ecological problems",
+      "entity_type": "environmental_process",
+      "attribute": "exacerbation",
+      "change": "increased"
+     },
+     "negated": false,
+     "causal_language": "direct_causal",
+     "hedge": null,
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "background"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "claims": [
+    {
+     "cause": {
+      "entity": "Alliaria petiolata",
+      "entity_type": "taxon",
+      "attribute": null,
+      "change": "present"
+     },
+     "predicate": "prevents",
+     "effect": {
+      "entity": "mitigation of fragmentation",
+      "entity_type": "management_intervention",
+      "attribute": null,
+      "change": null
+     },
+     "negated": false,
+     "causal_language": "direct_causal",
+     "hedge": null,
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "background"
+    },
+    {
+     "cause": {
+      "entity": "Alliaria petiolata",
+      "entity_type": "taxon",
+      "attribute": null,
+      "change": "present"
+     },
+     "predicate": "prevents",
+     "effect": {
+      "entity": "restoration efforts",
+      "entity_type": "management_intervention",
+      "attribute": null,
+      "change": null
+     },
+     "negated": false,
+     "causal_language": "direct_causal",
+     "hedge": null,
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "background"
+    },
+    {
+     "cause": {
+      "entity": "Alliaria petiolata",
+      "entity_type": "taxon",
+      "attribute": null,
+      "change": "present"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "native understory species",
+      "entity_type": "composite_variable",
+      "attribute": null,
+      "change": "decreased"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "tends to; possibly",
+     "amount": null,
+     "levels": [],
+     "condition": "on localized scales",
+     "compared_to": null,
+     "source": "background"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "claims": [
+    {
+     "cause": {
+      "entity": "Sanguinaria canadensis",
+      "entity_type": "taxon",
+      "attribute": "density",
+      "change": "present"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "Alliaria petiolata",
+      "entity_type": "taxon",
+      "attribute": null,
+      "change": "decreased"
+     },
+     "negated": false,
+     "causal_language": "direct_causal",
+     "hedge": null,
+     "amount": "as little as 5 ramets/m^2",
+     "levels": [],
+     "condition": "as of 2000",
+     "compared_to": null,
+     "source": "this_study"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "claims": [
+    {
+     "cause": {
+      "entity": "Sanguinaria canadensis",
+      "entity_type": "taxon",
+      "attribute": "density",
+      "change": "present"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "Alliaria petiolata",
+      "entity_type": "taxon",
+      "attribute": "number of late-spring seedlings",
+      "change": "decreased"
+     },
+     "negated": false,
+     "causal_language": "direct_causal",
+     "hedge": null,
+     "amount": null,
+     "levels": [
+      [
+       "9 ramets/m^2",
+       "11 ramets/m^2"
+      ]
+     ],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    },
+    {
+     "cause": {
+      "entity": "Sanguinaria canadensis",
+      "entity_type": "taxon",
+      "attribute": "density",
+      "change": "present"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "Alliaria petiolata",
+      "entity_type": "taxon",
+      "attribute": "number of year 1 and 2 rosettes",
+      "change": "decreased"
+     },
+     "negated": false,
+     "causal_language": "direct_causal",
+     "hedge": null,
+     "amount": null,
+     "levels": [
+      [
+       "9 ramets/m^2",
+       "11 ramets/m^2"
+      ]
+     ],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    },
+    {
+     "cause": {
+      "entity": "Sanguinaria canadensis",
+      "entity_type": "taxon",
+      "attribute": "density",
+      "change": "present"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "Alliaria petiolata",
+      "entity_type": "taxon",
+      "attribute": "size of year 1 and 2 rosettes",
+      "change": "decreased"
+     },
+     "negated": false,
+     "causal_language": "direct_causal",
+     "hedge": null,
+     "amount": null,
+     "levels": [
+      [
+       "9 ramets/m^2",
+       "11 ramets/m^2"
+      ]
+     ],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    },
+    {
+     "cause": {
+      "entity": "Sanguinaria canadensis",
+      "entity_type": "taxon",
+      "attribute": "density",
+      "change": "present"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "Alliaria petiolata",
+      "entity_type": "taxon",
+      "attribute": "number of stem leaves",
+      "change": "decreased"
+     },
+     "negated": false,
+     "causal_language": "direct_causal",
+     "hedge": null,
+     "amount": null,
+     "levels": [
+      [
+       "9 ramets/m^2",
+       "11 ramets/m^2"
+      ]
+     ],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    },
+    {
+     "cause": {
+      "entity": "Sanguinaria canadensis",
+      "entity_type": "taxon",
+      "attribute": "density",
+      "change": "present"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "Alliaria petiolata",
+      "entity_type": "taxon",
+      "attribute": "gross area of stem leaves",
+      "change": "decreased"
+     },
+     "negated": false,
+     "causal_language": "direct_causal",
+     "hedge": null,
+     "amount": null,
+     "levels": [
+      [
+       "9 ramets/m^2",
+       "11 ramets/m^2"
+      ]
+     ],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    },
+    {
+     "cause": {
+      "entity": "Sanguinaria canadensis",
+      "entity_type": "taxon",
+      "attribute": "density",
+      "change": "present"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "Alliaria petiolata",
+      "entity_type": "taxon",
+      "attribute": "number of flowering individuals",
+      "change": "decreased"
+     },
+     "negated": false,
+     "causal_language": "direct_causal",
+     "hedge": null,
+     "amount": null,
+     "levels": [
+      [
+       "9 ramets/m^2",
+       "11 ramets/m^2"
+      ]
+     ],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    },
+    {
+     "cause": {
+      "entity": "Sanguinaria canadensis",
+      "entity_type": "taxon",
+      "attribute": "density",
+      "change": "present"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "Alliaria petiolata",
+      "entity_type": "taxon",
+      "attribute": "number of flowers",
+      "change": "decreased"
+     },
+     "negated": false,
+     "causal_language": "direct_causal",
+     "hedge": null,
+     "amount": null,
+     "levels": [
+      [
+       "9 ramets/m^2",
+       "11 ramets/m^2"
+      ]
+     ],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    },
+    {
+     "cause": {
+      "entity": "Sanguinaria canadensis",
+      "entity_type": "taxon",
+      "attribute": "density",
+      "change": "present"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "Alliaria petiolata",
+      "entity_type": "taxon",
+      "attribute": "number of fruits (siliques)",
+      "change": "decreased"
+     },
+     "negated": false,
+     "causal_language": "direct_causal",
+     "hedge": null,
+     "amount": null,
+     "levels": [
+      [
+       "9 ramets/m^2",
+       "11 ramets/m^2"
+      ]
+     ],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    },
+    {
+     "cause": {
+      "entity": "Sanguinaria canadensis",
+      "entity_type": "taxon",
+      "attribute": "density",
+      "change": "present"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "Alliaria petiolata",
+      "entity_type": "taxon",
+      "attribute": "height at flowering",
+      "change": "decreased"
+     },
+     "negated": false,
+     "causal_language": "direct_causal",
+     "hedge": null,
+     "amount": null,
+     "levels": [
+      [
+       "9 ramets/m^2",
+       "11 ramets/m^2"
+      ]
+     ],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "claims": [
+    {
+     "cause": {
+      "entity": "transplanting Sanguinaria canadensis",
+      "entity_type": "management_intervention",
+      "attribute": null,
+      "change": "occurred"
+     },
+     "predicate": "prevents",
+     "effect": {
+      "entity": "Alliaria petiolata",
+      "entity_type": "taxon",
+      "attribute": "spread",
+      "change": null
+     },
+     "negated": false,
+     "causal_language": "direct_causal",
+     "hedge": null,
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    },
+    {
+     "cause": {
+      "entity": "Sanguinaria canadensis",
+      "entity_type": "taxon",
+      "attribute": "reestablishment",
+      "change": "occurred"
+     },
+     "predicate": "contributes_to",
+     "effect": {
+      "entity": "forest ecosystems",
+      "entity_type": "composite_variable",
+      "attribute": "reassembly",
+      "change": null
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "it remains to be tested whether",
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "claims": [
+    {
+     "cause": {
+      "entity": "habitat fragmentation",
+      "entity_type": "environmental_process",
+      "attribute": null,
+      "change": "occurred"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "edges",
+      "entity_type": "environmental_variable",
+      "attribute": "relative length",
+      "change": "increased"
+     },
+     "negated": false,
+     "causal_language": "direct_causal",
+     "hedge": null,
+     "amount": null,
+     "levels": [],
+     "condition": "surrounding an interior forest",
+     "compared_to": null,
+     "source": "background"
+    }
+   ]
+  }
+ ]
+}

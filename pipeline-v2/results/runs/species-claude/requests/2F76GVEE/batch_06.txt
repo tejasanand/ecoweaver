@@ -1,0 +1,37 @@
+Species named in this paper. When an entity is one of these species, write its full name as listed:
+- Salix pedicellaris (also written S. pedicellaris)
+- Polytrichum strictum (also written P. strictum)
+- Pohlia nutans (also written P. nutans)
+- Carex aquatilis (also written C. aquatilis)
+- Sphagnum angustifolium (also written S. angustifolium)
+- Lophozia ventricosa (also written L. ventricosa)
+- Carex canescens (also written C. canescens)
+- Eriophorum vaginatum (also written E. vaginatum)
+- Picea mariana
+- Oxycoccus microcarpus
+
+Extract claims from the lines marked Sentence only; Before is context.
+
+[1] Section: 4.2. Carbon dioxide fluxes
+Before: Combining all sites and using mean growing season values of CO2 exchange and water table position, GEPmax (Fig. 3b) and NEEmax were both significantly related to water table (linear regression, p < 0.05).
+Sentence: Ecosystem respiration was significantly related to GEPmax (Fig. 3c, linear regression, R^2(adj) = 0.67 , p < 0.001).
+
+[2] Section: 4.2. Carbon dioxide fluxes
+Before: Ecosystem respiration was significantly related to GEPmax (Fig. 3c, linear regression, R^2(adj) = 0.67 , p < 0.001).
+Sentence: Although not significantly related to water table position alone (Fig. 3a), inclusion of this parameter with GEPmax in multiple regression explained an additional 11% of the variation in ER between sample plots (linear regression, R^2(adj) = 0.78 , p < 0.001).
+
+[3] Section: 4.2. Carbon dioxide fluxes
+Before: Although not significantly related to water table position alone (Fig. 3a), inclusion of this parameter with GEPmax in multiple regression explained an additional 11% of the variation in ER between sample plots (linear regression, R^2(adj) = 0.78 , p < 0.001).
+Sentence: The correlation between ER and GEPmax was further supported by a significant linear regression between ER and vascular plant cover (Fig. 4, R^2(adj) = 0.28 , p = 0.024).
+
+[4] Section: 4.2. Carbon dioxide fluxes
+Before: The correlation between ER and GEPmax was further supported by a significant linear regression between ER and vascular plant cover (Fig. 4, R^2(adj) = 0.28 , p = 0.024).
+Sentence: Vascular plant cover was also a significant predictor of log(GEPmax) (Fig. 4, linear regression, R^2(adj) = 0.49 , p = 0.007).
+
+[5] Section: 4.2. Carbon dioxide fluxes
+Before: Vascular plant cover was also a significant predictor of log(GEPmax) (Fig. 4, linear regression, R^2(adj) = 0.49 , p = 0.007).
+Sentence: Graminoid cover was also significantly related to log(GEPmax) ( R^2(adj) = 0.47 , p = 0.008).
+
+[6] Section: 4.3. Methane flux
+Before: All unrestored plots had mean CH4 flux indicating net consumption ranging between -1.13 and -4.00 mg CH4 m^-2 d^-1 .
+Sentence: Methane flux was significantly different between sites (Fig. 2; Kruskal–Wallis, df = 2, H = 10.71, p = 0.005).

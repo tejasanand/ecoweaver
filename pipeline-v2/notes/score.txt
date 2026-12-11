@@ -1,0 +1,16 @@
+for scoring,
+- precision is much easier than recall
+
+options:
+> NLI/entailment models
+- likely not much gain over LLM-as-a-judge, especially given that there hasn't been much advancement in this area for a few years, probably due to advancement of LLMs
+
+> LLM-as-a-judge
+- must be a different family:
+Panickssery et al. 2024, LLM Evaluators Recognize and Favor Their Own Generations: models favor their own outputs.
+- if you look at things at a sentence level, is it true that if an LLM can discern between right and wrong, that it could have also generated the same claim?
+
+> Pooling, where you take the union of multiple model outputs
+- need an odd amount, 5 sounds like a min
+
+

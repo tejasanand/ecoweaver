@@ -1,0 +1,2328 @@
+graph_id: ecolink:YKQQZV93
+schema_version: 0.10.0
+provenance:
+  ontology_framework: ELMO + CAMO
+  causal_mosaic_version: 0.10.0
+  created: '2026-12-10T20:25:46+00:00'
+  source_corpus: corpus/YKQQZV93.md
+  exporter_version: ecolink-0.1.0
+source_document:
+  document_id: 659c814880
+  doi: 10.1111/j.1526-100X.2005.00075.x
+  title: Concurrent Management of an Exotic Species and Initial Restoration Efforts
+    in Forests
+  journal: Restoration Ecology
+  authors: &id001
+  - Murphy, Stephen D.
+  year: 2005
+source_documents:
+- document_id: 659c814880
+  doi: 10.1111/j.1526-100X.2005.00075.x
+  title: Concurrent Management of an Exotic Species and Initial Restoration Efforts
+    in Forests
+  journal: Restoration Ecology
+  authors: *id001
+  year: 2005
+nodes:
+- id: causal_mosaic:sanguinaria_canadensis_density_4c93
+  name: Sanguinaria canadensis density
+  entity_type: taxon
+  entity_term: NCBITaxon:3472
+  measured_attribute: density
+- id: causal_mosaic:alliaria_petiolata_decreased_3c64
+  name: Alliaria petiolata
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:seedlings_numbers_decreased_1cf8
+  name: seedlings numbers
+  entity_type: composite_variable
+  entity_term: seedlings
+  measured_attribute: numbers
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:rosettes_numbers_decreased_342f
+  name: rosettes numbers
+  entity_type: composite_variable
+  entity_term: rosettes
+  measured_attribute: numbers
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:rosettes_sizes_decreased_7806
+  name: rosettes sizes
+  entity_type: composite_variable
+  entity_term: rosettes
+  measured_attribute: sizes
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:stem_leaves_numbers_decreased_e33d
+  name: stem leaves numbers
+  entity_type: composite_variable
+  entity_term: stem leaves
+  measured_attribute: numbers
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:stem_leaves_gross_areas_decreased_db7f
+  name: stem leaves gross areas
+  entity_type: composite_variable
+  entity_term: stem leaves
+  measured_attribute: gross areas
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:flowering_individuals_numbers_decreased_0561
+  name: flowering individuals numbers
+  entity_type: composite_variable
+  entity_term: flowering individuals
+  measured_attribute: numbers
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:flowers_number_decreased_ca7d
+  name: flowers number
+  entity_type: composite_variable
+  entity_term: flowers
+  measured_attribute: number
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:fruits_number_decreased_005f
+  name: fruits number
+  entity_type: composite_variable
+  entity_term: fruits
+  measured_attribute: number
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:alliaria_petiolata_height_at_flowering_decreased_3197
+  name: Alliaria petiolata height at flowering
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: height at flowering
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:transplanting_sanguinaria_canadensis_occurred_e9a8
+  name: transplanting Sanguinaria canadensis
+  entity_type: management_intervention
+  entity_term: transplanting Sanguinaria canadensis
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:alliaria_petiolata_spread_decreased_554a
+  name: Alliaria petiolata spread
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: spread
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:reestablishment_of_sanguinaria_canadensis_occurred_3e68
+  name: reestablishment of Sanguinaria canadensis
+  entity_type: management_intervention
+  entity_term: reestablishment of Sanguinaria canadensis
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:forest_ecosystems_reassembly_80e8
+  name: forest ecosystems reassembly
+  entity_type: composite_variable
+  entity_term: forest ecosystems
+  measured_attribute: reassembly
+- id: causal_mosaic:alliaria_petiolata_invasion_present_863f
+  name: Alliaria petiolata invasion
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: invasion
+  state_or_change_qualifier: present
+- id: causal_mosaic:sanguinaria_canadensis_unchanged_5670
+  name: Sanguinaria canadensis
+  entity_type: taxon
+  entity_term: NCBITaxon:3472
+  state_or_change_qualifier: unchanged
+- id: causal_mosaic:sanguinaria_canadensis_introduced_baaa
+  name: Sanguinaria canadensis
+  entity_type: taxon
+  entity_term: NCBITaxon:3472
+  state_or_change_qualifier: introduced
+- id: causal_mosaic:competitive_exclusion_occurred_53d6
+  name: competitive exclusion
+  entity_type: environmental_process
+  entity_term: competitive exclusion
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:sanguinaria_canadensis_absent_adf1
+  name: Sanguinaria canadensis
+  entity_type: taxon
+  entity_term: NCBITaxon:3472
+  state_or_change_qualifier: absent
+- id: causal_mosaic:microenvironment_ec41
+  name: microenvironment
+  entity_type: environmental_variable
+  entity_term: microenvironment
+- id: causal_mosaic:stochastic_event_occurred_a695
+  name: stochastic event
+  entity_type: environmental_process
+  entity_term: stochastic event
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:transplanting_within_the_same_clod_of_soil_occurre_8f54
+  name: transplanting within the same clod of soil
+  entity_type: management_intervention
+  entity_term: transplanting within the same clod of soil
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:rhizomes_survival_increased_e215
+  name: rhizomes survival
+  entity_type: taxon
+  entity_term: rhizomes
+  measured_attribute: survival
+  state_or_change_qualifier: increased
+- id: causal_mosaic:transplant_shock_decreased_17f0
+  name: transplant shock
+  entity_type: environmental_process
+  entity_term: transplant shock
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:sanguinaria_canadensis_density_increased_285d
+  name: Sanguinaria canadensis density
+  entity_type: taxon
+  entity_term: NCBITaxon:3472
+  measured_attribute: density
+  state_or_change_qualifier: increased
+- id: causal_mosaic:understory_species_present_7f68
+  name: understory species
+  entity_type: composite_variable
+  entity_term: understory species
+  state_or_change_qualifier: present
+- id: causal_mosaic:shading_ce5b
+  name: shading
+  entity_type: environmental_process
+  entity_term: shading
+- id: causal_mosaic:destructive_sampling_occurred_b822
+  name: destructive sampling
+  entity_type: management_intervention
+  entity_term: destructive sampling
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:sanguinaria_canadensis_population_dynamics_594c
+  name: Sanguinaria canadensis population dynamics
+  entity_type: taxon
+  entity_term: NCBITaxon:3472
+  measured_attribute: population dynamics
+- id: causal_mosaic:alliaria_petiolata_population_dynamics_32c5
+  name: Alliaria petiolata population dynamics
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: population dynamics
+- id: causal_mosaic:soil_disturbance_occurred_e0b7
+  name: soil disturbance
+  entity_type: management_intervention
+  entity_term: soil disturbance
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:sanguinaria_canadensis_initial_densities_e3e6
+  name: Sanguinaria canadensis initial densities
+  entity_type: taxon
+  entity_term: NCBITaxon:3472
+  measured_attribute: initial densities
+- id: causal_mosaic:sanguinaria_canadensis_numbers_of_leaves_emerging__fb02
+  name: Sanguinaria canadensis numbers of leaves emerging
+  entity_type: taxon
+  entity_term: NCBITaxon:3472
+  measured_attribute: numbers of leaves emerging
+  state_or_change_qualifier: increased
+- id: causal_mosaic:alliaria_petiolata_1b83
+  name: Alliaria petiolata
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+- id: causal_mosaic:sanguinaria_canadensis_competition_occurred_b84c
+  name: Sanguinaria canadensis competition
+  entity_type: taxon
+  entity_term: NCBITaxon:3472
+  measured_attribute: competition
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:alliaria_petiolata_populations_37d2
+  name: Alliaria petiolata populations
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: populations
+- id: causal_mosaic:alliaria_petiolata_number_of_seedlings_unchanged_ea6d
+  name: Alliaria petiolata number of seedlings
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: number of seedlings
+  state_or_change_qualifier: unchanged
+- id: causal_mosaic:alliaria_petiolata_change_in_numbers_of_seedlings__8778
+  name: Alliaria petiolata change in numbers of seedlings
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: change in numbers of seedlings
+  state_or_change_qualifier: unchanged
+- id: causal_mosaic:alliaria_petiolata_change_in_number_of_year_2_rose_d8f2
+  name: Alliaria petiolata change in number of year 2 rosettes
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: change in number of year 2 rosettes
+  state_or_change_qualifier: unchanged
+- id: causal_mosaic:alliaria_petiolata_unchanged_15b5
+  name: Alliaria petiolata
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  state_or_change_qualifier: unchanged
+- id: causal_mosaic:alliaria_petiolata_numbers_of_seedlings_decreased_683a
+  name: Alliaria petiolata numbers of seedlings
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: numbers of seedlings
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:alliaria_petiolata_leaf_area_decreased_86c7
+  name: Alliaria petiolata leaf area
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: leaf area
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:sanguinaria_canadensis_initial_density_present_51b9
+  name: Sanguinaria canadensis initial density
+  entity_type: taxon
+  entity_term: NCBITaxon:3472
+  measured_attribute: initial density
+  state_or_change_qualifier: present
+- id: causal_mosaic:sanguinaria_canadensis_decreased_bc37
+  name: Sanguinaria canadensis
+  entity_type: taxon
+  entity_term: NCBITaxon:3472
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:density_dependent_intraspecific_competition_occurr_a926
+  name: density-dependent intraspecific competition
+  entity_type: environmental_process
+  entity_term: density-dependent intraspecific competition
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:alliaria_petiolata_seedlings_survival_increased_83c9
+  name: Alliaria petiolata seedlings survival
+  entity_type: taxon
+  entity_term: Alliaria petiolata seedlings
+  measured_attribute: survival
+  state_or_change_qualifier: increased
+- id: causal_mosaic:alliaria_petiolata_rosettes_survival_increased_31a8
+  name: Alliaria petiolata rosettes survival
+  entity_type: taxon
+  entity_term: Alliaria petiolata rosettes
+  measured_attribute: survival
+  state_or_change_qualifier: increased
+- id: causal_mosaic:sanguinaria_canadensis_densities_present_9f72
+  name: Sanguinaria canadensis densities
+  entity_type: taxon
+  entity_term: NCBITaxon:3472
+  measured_attribute: densities
+  state_or_change_qualifier: present
+- id: causal_mosaic:sanguinaria_canadensis_number_of_leaves_increased_8fa1
+  name: Sanguinaria canadensis number of leaves
+  entity_type: taxon
+  entity_term: NCBITaxon:3472
+  measured_attribute: number of leaves
+  state_or_change_qualifier: increased
+- id: causal_mosaic:seed_bank_present_1a8c
+  name: seed bank
+  entity_type: composite_variable
+  entity_term: seed bank
+  state_or_change_qualifier: present
+- id: causal_mosaic:alliaria_petiolata_seedlings_emergence_unchanged_9bf7
+  name: Alliaria petiolata seedlings emergence
+  entity_type: taxon
+  entity_term: Alliaria petiolata seedlings
+  measured_attribute: emergence
+  state_or_change_qualifier: unchanged
+- id: causal_mosaic:sanguinaria_canadensis_present_8c29
+  name: Sanguinaria canadensis
+  entity_type: taxon
+  entity_term: NCBITaxon:3472
+  state_or_change_qualifier: present
+- id: causal_mosaic:seed_bank_unchanged_946b
+  name: seed bank
+  entity_type: composite_variable
+  entity_term: seed bank
+  state_or_change_qualifier: unchanged
+- id: causal_mosaic:sanguinaria_canadensis_leafing_7c5d
+  name: Sanguinaria canadensis leafing
+  entity_type: taxon
+  entity_term: NCBITaxon:3472
+  measured_attribute: leafing
+- id: causal_mosaic:alliaria_petiolata_seed_germination_unchanged_37d9
+  name: Alliaria petiolata seed germination
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: seed germination
+  state_or_change_qualifier: unchanged
+- id: causal_mosaic:alliaria_petiolata_seedling_emergence_unchanged_860a
+  name: Alliaria petiolata seedling emergence
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: seedling emergence
+  state_or_change_qualifier: unchanged
+- id: causal_mosaic:sanguinaria_canadensis_leafing_occurred_e921
+  name: Sanguinaria canadensis leafing
+  entity_type: taxon
+  entity_term: NCBITaxon:3472
+  measured_attribute: leafing
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:alliaria_petiolata_seedlings_decreased_353a
+  name: Alliaria petiolata seedlings
+  entity_type: taxon
+  entity_term: Alliaria petiolata seedlings
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:alliaria_petiolata_seedlings_numbers_decreased_953d
+  name: Alliaria petiolata seedlings numbers
+  entity_type: taxon
+  entity_term: Alliaria petiolata seedlings
+  measured_attribute: numbers
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:alliaria_petiolata_seedlings_change_in_numbers_dec_111c
+  name: Alliaria petiolata seedlings change in numbers
+  entity_type: taxon
+  entity_term: Alliaria petiolata seedlings
+  measured_attribute: change in numbers
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:alliaria_petiolata_seedlings_numbers_unchanged_e5af
+  name: Alliaria petiolata seedlings numbers
+  entity_type: taxon
+  entity_term: Alliaria petiolata seedlings
+  measured_attribute: numbers
+  state_or_change_qualifier: unchanged
+- id: causal_mosaic:alliaria_petiolata_seedlings_change_in_numbers_unc_4247
+  name: Alliaria petiolata seedlings change in numbers
+  entity_type: taxon
+  entity_term: Alliaria petiolata seedlings
+  measured_attribute: change in numbers
+  state_or_change_qualifier: unchanged
+- id: causal_mosaic:alliaria_petiolata_rosettes_numbers_decreased_eda7
+  name: Alliaria petiolata rosettes numbers
+  entity_type: taxon
+  entity_term: Alliaria petiolata rosettes
+  measured_attribute: numbers
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:alliaria_petiolata_rosettes_sizes_decreased_9e1b
+  name: Alliaria petiolata rosettes sizes
+  entity_type: taxon
+  entity_term: Alliaria petiolata rosettes
+  measured_attribute: sizes
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:sanguinaria_canadensis_51a4
+  name: Sanguinaria canadensis
+  entity_type: taxon
+  entity_term: NCBITaxon:3472
+- id: causal_mosaic:alliaria_petiolata_seedlings_ed8f
+  name: Alliaria petiolata seedlings
+  entity_type: taxon
+  entity_term: Alliaria petiolata seedlings
+- id: causal_mosaic:alliaria_petiolata_rosettes_unchanged_3f90
+  name: Alliaria petiolata rosettes
+  entity_type: taxon
+  entity_term: Alliaria petiolata rosettes
+  state_or_change_qualifier: unchanged
+- id: causal_mosaic:alliaria_petiolata_rosettes_decreased_879e
+  name: Alliaria petiolata rosettes
+  entity_type: taxon
+  entity_term: Alliaria petiolata rosettes
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:alliaria_petiolata_rosettes_size_decreased_0a61
+  name: Alliaria petiolata rosettes size
+  entity_type: taxon
+  entity_term: Alliaria petiolata rosettes
+  measured_attribute: size
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:alliaria_petiolata_number_of_stem_leaves_decreased_b0db
+  name: Alliaria petiolata number of stem leaves
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: number of stem leaves
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:alliaria_petiolata_gross_leaf_area_decreased_d5e0
+  name: Alliaria petiolata gross leaf area
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: gross leaf area
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:alliaria_petiolata_number_of_flowers_decreased_9266
+  name: Alliaria petiolata number of flowers
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: number of flowers
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:alliaria_petiolata_number_of_siliques_decreased_98c3
+  name: Alliaria petiolata number of siliques
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: number of siliques
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:alliaria_petiolata_height_at_final_flowering_decre_ddfe
+  name: Alliaria petiolata height at final flowering
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: height at final flowering
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:sanguinaria_canadensis_density_dependent_competiti_188b
+  name: Sanguinaria canadensis density-dependent competition
+  entity_type: taxon
+  entity_term: NCBITaxon:3472
+  measured_attribute: density-dependent competition
+- id: causal_mosaic:sanguinaria_canadensis_densities_84c3
+  name: Sanguinaria canadensis densities
+  entity_type: taxon
+  entity_term: NCBITaxon:3472
+  measured_attribute: densities
+- id: causal_mosaic:alliaria_petiolata_resources_decreased_04d3
+  name: Alliaria petiolata resources
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: resources
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:alliaria_petiolata_leaves_decreased_a429
+  name: Alliaria petiolata leaves
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: leaves
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:alliaria_petiolata_flowers_decreased_10c9
+  name: Alliaria petiolata flowers
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: flowers
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:alliaria_petiolata_fruits_decreased_2d58
+  name: Alliaria petiolata fruits
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: fruits
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:alliaria_petiolata_vegetative_allocations_b7c2
+  name: Alliaria petiolata vegetative allocations
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: vegetative allocations
+- id: causal_mosaic:alliaria_petiolata_reproductive_allocations_ee82
+  name: Alliaria petiolata reproductive allocations
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: reproductive allocations
+- id: causal_mosaic:alliaria_petiolata_height_decreased_ebc4
+  name: Alliaria petiolata height
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: height
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:planting_sanguinaria_canadensis_occurred_8e94
+  name: planting Sanguinaria canadensis
+  entity_type: management_intervention
+  entity_term: planting Sanguinaria canadensis
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:alliaria_petiolata_invasions_decreased_8045
+  name: Alliaria petiolata invasions
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: invasions
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:seedlings_numbers_unchanged_8395
+  name: seedlings numbers
+  entity_type: composite_variable
+  entity_term: seedlings
+  measured_attribute: numbers
+  state_or_change_qualifier: unchanged
+- id: causal_mosaic:alliaria_petiolata_spring_populations_increased_ee91
+  name: Alliaria petiolata spring populations
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: spring populations
+  state_or_change_qualifier: increased
+- id: causal_mosaic:alliaria_petiolata_fruit_set_decreased_74c0
+  name: Alliaria petiolata fruit set
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: fruit set
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:alliaria_petiolata_populations_decreased_610f
+  name: Alliaria petiolata populations
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: populations
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:restoration_efforts_occurred_e882
+  name: restoration efforts
+  entity_type: management_intervention
+  entity_term: restoration efforts
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:competition_with_alliaria_petiolata_success_increa_2cd7
+  name: competition with Alliaria petiolata success
+  entity_type: environmental_process
+  entity_term: competition with Alliaria petiolata
+  measured_attribute: success
+  state_or_change_qualifier: increased
+- id: causal_mosaic:alliaria_petiolata_dominance_decreased_da51
+  name: Alliaria petiolata dominance
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: dominance
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:sanguinaria_canadensis_establishment_occurred_147d
+  name: Sanguinaria canadensis establishment
+  entity_type: taxon
+  entity_term: NCBITaxon:3472
+  measured_attribute: establishment
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:ecological_restoration_occurred_92a4
+  name: ecological restoration
+  entity_type: environmental_process
+  entity_term: ecological restoration
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:other_native_species_reestablishment_occurred_9d89
+  name: other native species reestablishment
+  entity_type: composite_variable
+  entity_term: other native species
+  measured_attribute: reestablishment
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:ecological_restoration_impact_increased_6679
+  name: ecological restoration impact
+  entity_type: environmental_process
+  entity_term: ecological restoration
+  measured_attribute: impact
+  state_or_change_qualifier: increased
+- id: causal_mosaic:treatments_occurred_ae26
+  name: treatments
+  entity_type: management_intervention
+  entity_term: treatments
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:other_native_species_unchanged_9d66
+  name: other native species
+  entity_type: composite_variable
+  entity_term: other native species
+  state_or_change_qualifier: unchanged
+- id: causal_mosaic:other_exotics_unchanged_743d
+  name: other exotics
+  entity_type: composite_variable
+  entity_term: other exotics
+  state_or_change_qualifier: unchanged
+- id: causal_mosaic:alliaria_petiolata_densities_4f3e
+  name: Alliaria petiolata densities
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: densities
+- id: causal_mosaic:other_natives_reestablishment_absent_84ad
+  name: other natives reestablishment
+  entity_type: composite_variable
+  entity_term: other natives
+  measured_attribute: reestablishment
+  state_or_change_qualifier: absent
+- id: causal_mosaic:seed_bank_absent_91b8
+  name: seed bank
+  entity_type: environmental_variable
+  entity_term: seed bank
+  state_or_change_qualifier: absent
+- id: causal_mosaic:immigration_sources_absent_3c75
+  name: immigration sources
+  entity_type: environmental_variable
+  entity_term: immigration sources
+  state_or_change_qualifier: absent
+- id: causal_mosaic:mycorrhizal_communities_8277
+  name: mycorrhizal communities
+  entity_type: composite_variable
+  entity_term: mycorrhizal communities
+- id: causal_mosaic:decomposition_communities_ebfb
+  name: decomposition communities
+  entity_type: composite_variable
+  entity_term: decomposition communities
+- id: causal_mosaic:species_other_than_the_transplanted_sanguinaria_ca_46dd
+  name: species other than the transplanted Sanguinaria canadensis
+  entity_type: composite_variable
+  entity_term: species other than the transplanted Sanguinaria canadensis
+  state_or_change_qualifier: unchanged
+- id: causal_mosaic:transplanting_occurred_677d
+  name: transplanting
+  entity_type: management_intervention
+  entity_term: transplanting
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:exotic_species_threats_decreased_1320
+  name: exotic species threats
+  entity_type: composite_variable
+  entity_term: exotic species
+  measured_attribute: threats
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:native_species_increased_11fd
+  name: native species
+  entity_type: composite_variable
+  entity_term: native species
+  state_or_change_qualifier: increased
+- id: causal_mosaic:planting_of_species_like_sanguinaria_canadensis_oc_dca3
+  name: planting of species like Sanguinaria canadensis
+  entity_type: management_intervention
+  entity_term: planting of species like Sanguinaria canadensis
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:local_barriers_present_2bd1
+  name: local barriers
+  entity_type: environmental_variable
+  entity_term: local barriers
+  state_or_change_qualifier: present
+- id: causal_mosaic:nurse_layer_of_an_understory_species_present_2458
+  name: nurse layer of an understory species
+  entity_type: composite_variable
+  entity_term: nurse layer of an understory species
+  state_or_change_qualifier: present
+- id: causal_mosaic:forest_edge_ecosystem_hostility_to_native_species__09b6
+  name: forest edge ecosystem hostility to native species
+  entity_type: composite_variable
+  entity_term: forest edge ecosystem
+  measured_attribute: hostility to native species
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:shrubs_and_trees_present_d081
+  name: shrubs and trees
+  entity_type: composite_variable
+  entity_term: shrubs and trees
+  state_or_change_qualifier: present
+- id: causal_mosaic:forest_edge_ecosystem_impermeable_structure_increa_04d2
+  name: forest edge ecosystem impermeable structure
+  entity_type: composite_variable
+  entity_term: forest edge ecosystem
+  measured_attribute: impermeable structure
+  state_or_change_qualifier: increased
+- id: causal_mosaic:other_native_species_regeneration_increased_bbe1
+  name: other native species regeneration
+  entity_type: composite_variable
+  entity_term: other native species
+  measured_attribute: regeneration
+  state_or_change_qualifier: increased
+- id: causal_mosaic:nodes_producing_emigrants_present_e96c
+  name: nodes producing emigrants
+  entity_type: composite_variable
+  entity_term: nodes producing emigrants
+  state_or_change_qualifier: present
+- id: causal_mosaic:regeneration_of_other_native_species_increased_8458
+  name: regeneration of other native species
+  entity_type: environmental_process
+  entity_term: regeneration of other native species
+  state_or_change_qualifier: increased
+- id: causal_mosaic:restoration_self_organization_occurred_b2e0
+  name: restoration self-organization
+  entity_type: environmental_process
+  entity_term: restoration
+  measured_attribute: self-organization
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:efforts_to_conserve_interior_forest_ecosystems_occ_45de
+  name: efforts to conserve interior forest ecosystems
+  entity_type: management_intervention
+  entity_term: efforts to conserve interior forest ecosystems
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:restoration_of_forest_edges_rate_increased_8a1b
+  name: restoration of forest edges rate
+  entity_type: environmental_process
+  entity_term: restoration of forest edges
+  measured_attribute: rate
+  state_or_change_qualifier: increased
+- id: causal_mosaic:fragmentation_decreased_0673
+  name: fragmentation
+  entity_type: environmental_process
+  entity_term: fragmentation
+  state_or_change_qualifier: decreased
+edges:
+- id: causal_mosaic:edge_e3497f0c
+  subject: causal_mosaic:sanguinaria_canadensis_density_4c93
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_decreased_3c64
+  causal_language: direct_causal
+  original_sentence: As of 2000, multivariate analyses of variance with repeated measures
+    and simple analyses of variance indicated that initial S. canadensis densities
+    of as little as 5 ramets/m^2 suppressed A. petiolata.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); amount: as little as 5 ramets/m^2; condition: as of 2000; claim:
+    659c814880-2-6-c1'
+- id: causal_mosaic:edge_c0058ed9
+  subject: causal_mosaic:sanguinaria_canadensis_density_4c93
+  predicate: causes
+  object: causal_mosaic:seedlings_numbers_decreased_1cf8
+  causal_language: direct_causal
+  original_sentence: Initial S. canadensis densities of 9 and 11 ramets/m^2 resulted
+    in the lowest numbers of late-spring seedlings, numbers and sizes of year 1 and
+    2 rosettes, numbers and gross areas of stem leaves, numbers of flowering individuals,
+    number of flowers, number of fruits (siliques), and height at flowering.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); condition: in late spring; claim: 659c814880-2-7-c1'
+- id: causal_mosaic:edge_bd2d6dd4
+  subject: causal_mosaic:sanguinaria_canadensis_density_4c93
+  predicate: causes
+  object: causal_mosaic:rosettes_numbers_decreased_342f
+  causal_language: direct_causal
+  original_sentence: Initial S. canadensis densities of 9 and 11 ramets/m^2 resulted
+    in the lowest numbers of late-spring seedlings, numbers and sizes of year 1 and
+    2 rosettes, numbers and gross areas of stem leaves, numbers of flowering individuals,
+    number of flowers, number of fruits (siliques), and height at flowering.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); condition: in year 1 and 2; claim: 659c814880-2-7-c2'
+- id: causal_mosaic:edge_59eb704b
+  subject: causal_mosaic:sanguinaria_canadensis_density_4c93
+  predicate: causes
+  object: causal_mosaic:rosettes_sizes_decreased_7806
+  causal_language: direct_causal
+  original_sentence: Initial S. canadensis densities of 9 and 11 ramets/m^2 resulted
+    in the lowest numbers of late-spring seedlings, numbers and sizes of year 1 and
+    2 rosettes, numbers and gross areas of stem leaves, numbers of flowering individuals,
+    number of flowers, number of fruits (siliques), and height at flowering.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); condition: in year 1 and 2; claim: 659c814880-2-7-c3'
+- id: causal_mosaic:edge_f1a4d3b5
+  subject: causal_mosaic:sanguinaria_canadensis_density_4c93
+  predicate: causes
+  object: causal_mosaic:stem_leaves_numbers_decreased_e33d
+  causal_language: direct_causal
+  original_sentence: Initial S. canadensis densities of 9 and 11 ramets/m^2 resulted
+    in the lowest numbers of late-spring seedlings, numbers and sizes of year 1 and
+    2 rosettes, numbers and gross areas of stem leaves, numbers of flowering individuals,
+    number of flowers, number of fruits (siliques), and height at flowering.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 659c814880-2-7-c4'
+- id: causal_mosaic:edge_e80c5a80
+  subject: causal_mosaic:sanguinaria_canadensis_density_4c93
+  predicate: causes
+  object: causal_mosaic:stem_leaves_gross_areas_decreased_db7f
+  causal_language: direct_causal
+  original_sentence: Initial S. canadensis densities of 9 and 11 ramets/m^2 resulted
+    in the lowest numbers of late-spring seedlings, numbers and sizes of year 1 and
+    2 rosettes, numbers and gross areas of stem leaves, numbers of flowering individuals,
+    number of flowers, number of fruits (siliques), and height at flowering.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 659c814880-2-7-c5'
+- id: causal_mosaic:edge_e5f0681d
+  subject: causal_mosaic:sanguinaria_canadensis_density_4c93
+  predicate: causes
+  object: causal_mosaic:flowering_individuals_numbers_decreased_0561
+  causal_language: direct_causal
+  original_sentence: Initial S. canadensis densities of 9 and 11 ramets/m^2 resulted
+    in the lowest numbers of late-spring seedlings, numbers and sizes of year 1 and
+    2 rosettes, numbers and gross areas of stem leaves, numbers of flowering individuals,
+    number of flowers, number of fruits (siliques), and height at flowering.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 659c814880-2-7-c6'
+- id: causal_mosaic:edge_e7c3ae21
+  subject: causal_mosaic:sanguinaria_canadensis_density_4c93
+  predicate: causes
+  object: causal_mosaic:flowers_number_decreased_ca7d
+  causal_language: direct_causal
+  original_sentence: Initial S. canadensis densities of 9 and 11 ramets/m^2 resulted
+    in the lowest numbers of late-spring seedlings, numbers and sizes of year 1 and
+    2 rosettes, numbers and gross areas of stem leaves, numbers of flowering individuals,
+    number of flowers, number of fruits (siliques), and height at flowering.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 659c814880-2-7-c7'
+- id: causal_mosaic:edge_e434fdd8
+  subject: causal_mosaic:sanguinaria_canadensis_density_4c93
+  predicate: causes
+  object: causal_mosaic:fruits_number_decreased_005f
+  causal_language: direct_causal
+  original_sentence: Initial S. canadensis densities of 9 and 11 ramets/m^2 resulted
+    in the lowest numbers of late-spring seedlings, numbers and sizes of year 1 and
+    2 rosettes, numbers and gross areas of stem leaves, numbers of flowering individuals,
+    number of flowers, number of fruits (siliques), and height at flowering.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 659c814880-2-7-c8'
+- id: causal_mosaic:edge_33468026
+  subject: causal_mosaic:sanguinaria_canadensis_density_4c93
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_height_at_flowering_decreased_3197
+  causal_language: direct_causal
+  original_sentence: Initial S. canadensis densities of 9 and 11 ramets/m^2 resulted
+    in the lowest numbers of late-spring seedlings, numbers and sizes of year 1 and
+    2 rosettes, numbers and gross areas of stem leaves, numbers of flowering individuals,
+    number of flowers, number of fruits (siliques), and height at flowering.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 659c814880-2-7-c9'
+- id: causal_mosaic:edge_3d79075b
+  subject: causal_mosaic:transplanting_sanguinaria_canadensis_occurred_e9a8
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_spread_decreased_554a
+  causal_language: direct_causal
+  original_sentence: While it remains to be tested whether this will continue and
+    if the reestablishment of S. canadensis will help reassemble forest ecosystems,
+    the experiments indicated that transplanting S. canadensis was effective at mitigating
+    the spread of A. petiolata.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 659c814880-2-8-c1'
+- id: causal_mosaic:edge_31e267be
+  subject: causal_mosaic:reestablishment_of_sanguinaria_canadensis_occurred_3e68
+  predicate: contributes_to
+  object: causal_mosaic:forest_ecosystems_reassembly_80e8
+  causal_language: uncertain_causal
+  original_sentence: While it remains to be tested whether this will continue and
+    if the reestablishment of S. canadensis will help reassemble forest ecosystems,
+    the experiments indicated that transplanting S. canadensis was effective at mitigating
+    the spread of A. petiolata.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: it remains to be tested whether; claim: 659c814880-2-8-c2'
+- id: causal_mosaic:edge_0ebcc91b
+  subject: causal_mosaic:alliaria_petiolata_invasion_present_863f
+  predicate: causes
+  object: causal_mosaic:sanguinaria_canadensis_unchanged_5670
+  negated: true
+  causal_language: no_relationship
+  original_sentence: There is some support for my anecdotal observation that S. canadensis
+    seems to be one of the few species that can withstand invasion by A. petiolata.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: seems to be; claim: 659c814880-3-19-c1'
+- id: causal_mosaic:edge_055ff91d
+  subject: causal_mosaic:sanguinaria_canadensis_introduced_baaa
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_decreased_3c64
+  causal_language: uncertain_causal
+  original_sentence: S. canadensis could be used to successfully compete with exotic
+    A. petiolata.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: could; claim: 659c814880-3-23-c1'
+- id: causal_mosaic:edge_a3cb3ff2
+  subject: causal_mosaic:competitive_exclusion_occurred_53d6
+  predicate: causes
+  object: causal_mosaic:sanguinaria_canadensis_absent_adf1
+  causal_language: uncertain_causal
+  original_sentence: This may have been because S. canadensis was competitively excluded,
+    the microenvironment could not support this species, or it may have been a stochastic
+    event.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: may have been; claim: 659c814880-5-5-c1'
+- id: causal_mosaic:edge_c513e3e3
+  subject: causal_mosaic:microenvironment_ec41
+  predicate: causes
+  object: causal_mosaic:sanguinaria_canadensis_absent_adf1
+  causal_language: uncertain_causal
+  original_sentence: This may have been because S. canadensis was competitively excluded,
+    the microenvironment could not support this species, or it may have been a stochastic
+    event.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: may have been; claim: 659c814880-5-5-c2'
+- id: causal_mosaic:edge_110f75b2
+  subject: causal_mosaic:stochastic_event_occurred_a695
+  predicate: causes
+  object: causal_mosaic:sanguinaria_canadensis_absent_adf1
+  causal_language: uncertain_causal
+  original_sentence: This may have been because S. canadensis was competitively excluded,
+    the microenvironment could not support this species, or it may have been a stochastic
+    event.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: may have been; claim: 659c814880-5-5-c3'
+- id: causal_mosaic:edge_565d074f
+  subject: causal_mosaic:transplanting_within_the_same_clod_of_soil_occurre_8f54
+  predicate: causes
+  object: causal_mosaic:rhizomes_survival_increased_e215
+  causal_language: direct_causal
+  original_sentence: This allowed assessment of initial size, facilitated survival,
+    and reduced transplant shock.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 659c814880-6-9-c1'
+- id: causal_mosaic:edge_d6a751ab
+  subject: causal_mosaic:transplanting_within_the_same_clod_of_soil_occurre_8f54
+  predicate: causes
+  object: causal_mosaic:transplant_shock_decreased_17f0
+  causal_language: direct_causal
+  original_sentence: This allowed assessment of initial size, facilitated survival,
+    and reduced transplant shock.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 659c814880-6-9-c2'
+- id: causal_mosaic:edge_d8a14a84
+  subject: causal_mosaic:sanguinaria_canadensis_density_increased_285d
+  predicate: contributes_to
+  object: causal_mosaic:alliaria_petiolata_decreased_3c64
+  causal_language: uncertain_causal
+  original_sentence: The two highest densities chosen were beyond what is found locally,
+    but these densities might be useful or even necessary in restoration approaches
+    designed to manage A. petiolata.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: might be useful or even necessary; amount: two highest
+    densities; condition: in restoration approaches designed to manage A. petiolata;
+    claim: 659c814880-6-14-c1'
+- id: causal_mosaic:edge_2ead1365
+  subject: causal_mosaic:understory_species_present_7f68
+  predicate: causes
+  object: causal_mosaic:shading_ce5b
+  causal_language: direct_causal
+  original_sentence: By mid-May, most trees have not yet leafed out in Waterloo Region,
+    so most shading is related to understory species. - The same observations were
+    made during the last week of September in 1997–2000; I refer to this as the "autumn"
+    observation.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); condition: by mid-May in Waterloo Region, when most trees have
+    not yet leafed out; claim: 659c814880-7-7-c1'
+- id: causal_mosaic:edge_d741e114
+  subject: causal_mosaic:destructive_sampling_occurred_b822
+  predicate: causes
+  object: causal_mosaic:sanguinaria_canadensis_population_dynamics_594c
+  causal_language: uncertain_causal
+  original_sentence: This was because the destructive sampling and soil disturbance
+    required would have affected the population dynamics of both the species and made
+    it difficult to assess the impact of planting S. canadensis on A. petiolata.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: would have; claim: 659c814880-7-11-c1'
+- id: causal_mosaic:edge_bef0b0dd
+  subject: causal_mosaic:destructive_sampling_occurred_b822
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_population_dynamics_32c5
+  causal_language: uncertain_causal
+  original_sentence: This was because the destructive sampling and soil disturbance
+    required would have affected the population dynamics of both the species and made
+    it difficult to assess the impact of planting S. canadensis on A. petiolata.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: would have; claim: 659c814880-7-11-c2'
+- id: causal_mosaic:edge_41d7c8d9
+  subject: causal_mosaic:soil_disturbance_occurred_e0b7
+  predicate: causes
+  object: causal_mosaic:sanguinaria_canadensis_population_dynamics_594c
+  causal_language: uncertain_causal
+  original_sentence: This was because the destructive sampling and soil disturbance
+    required would have affected the population dynamics of both the species and made
+    it difficult to assess the impact of planting S. canadensis on A. petiolata.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: would have; claim: 659c814880-7-11-c3'
+- id: causal_mosaic:edge_bc591e7b
+  subject: causal_mosaic:soil_disturbance_occurred_e0b7
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_population_dynamics_32c5
+  causal_language: uncertain_causal
+  original_sentence: This was because the destructive sampling and soil disturbance
+    required would have affected the population dynamics of both the species and made
+    it difficult to assess the impact of planting S. canadensis on A. petiolata.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: would have; claim: 659c814880-7-11-c4'
+- id: causal_mosaic:edge_be31733d
+  subject: causal_mosaic:sanguinaria_canadensis_initial_densities_e3e6
+  predicate: associated_with
+  object: causal_mosaic:sanguinaria_canadensis_numbers_of_leaves_emerging__fb02
+  causal_language: associational
+  original_sentence: With time the numbers of leaves emerging from S. canadensis rose
+    most rapidly from the ramets planted in initial densities of 7, 9, and 11 ramets/m^2
+    (Fig. 2).
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); condition: with time; claim: 659c814880-9-2-c1'
+- id: causal_mosaic:edge_9a320920
+  subject: causal_mosaic:sanguinaria_canadensis_initial_densities_e3e6
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_1b83
+  causal_language: direct_causal
+  original_sentence: The results for the competition experiments generally showed
+    that the initial densities of S. canadensis had different effects on A. petiolata
+    in subsequent years (Table 1).
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); condition: in subsequent years; claim: 659c814880-9-3-c1'
+- id: causal_mosaic:edge_de4d7b76
+  subject: causal_mosaic:sanguinaria_canadensis_competition_occurred_b84c
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_populations_37d2
+  causal_language: direct_causal
+  original_sentence: The significant time × density interactions indicated that the
+    effects of initial densities changed over time as the populations of A. petiolata
+    were affected by competition with S. canadensis after the first season.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); condition: after the first season; claim: 659c814880-9-4-c1'
+- id: causal_mosaic:edge_e10da21d
+  subject: causal_mosaic:sanguinaria_canadensis_initial_densities_e3e6
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_number_of_seedlings_unchanged_ea6d
+  negated: true
+  causal_language: no_relationship
+  original_sentence: The only variables not affected were number of seedlings in early
+    spring, number of seedlings in autumn, change in numbers of seedlings from autumn
+    to spring, change in number of year 2 rosettes from early to late spring.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); condition: in early spring; claim: 659c814880-9-5-c1'
+- id: causal_mosaic:edge_ea652c25
+  subject: causal_mosaic:sanguinaria_canadensis_initial_densities_e3e6
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_change_in_numbers_of_seedlings__8778
+  negated: true
+  causal_language: no_relationship
+  original_sentence: The only variables not affected were number of seedlings in early
+    spring, number of seedlings in autumn, change in numbers of seedlings from autumn
+    to spring, change in number of year 2 rosettes from early to late spring.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); condition: from autumn to spring; claim: 659c814880-9-5-c3'
+- id: causal_mosaic:edge_881bf8cd
+  subject: causal_mosaic:sanguinaria_canadensis_initial_densities_e3e6
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_change_in_number_of_year_2_rose_d8f2
+  negated: true
+  causal_language: no_relationship
+  original_sentence: The only variables not affected were number of seedlings in early
+    spring, number of seedlings in autumn, change in numbers of seedlings from autumn
+    to spring, change in number of year 2 rosettes from early to late spring.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); condition: from early to late spring; claim: 659c814880-9-5-c4'
+- id: causal_mosaic:edge_c0a1a04c
+  subject: causal_mosaic:sanguinaria_canadensis_initial_densities_e3e6
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_decreased_3c64
+  causal_language: direct_causal
+  original_sentence: Generally, initial S. canadensis densities of 7, 9, and 11 ramets/m^2
+    suppressed A. petiolata most (Tables 1-3; Figs. 3 & 4).
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 659c814880-9-7-c1'
+- id: causal_mosaic:edge_35b9383b
+  subject: causal_mosaic:sanguinaria_canadensis_initial_densities_e3e6
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_unchanged_15b5
+  negated: true
+  causal_language: no_relationship
+  original_sentence: When within-year ANOVAs were run for the 2000 data, there were
+    no significant differences on most variables measured for A. petiolata among initial
+    S. canadensis densities of 9, 11, 15, and 20 ramets/m^2, though 9 and 11 ramets/m^2
+    tended to be the most effective, e.g., see the response of the numbers of seedlings
+    in late spring and leaf area in Tables 1–3.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); condition: in 2000; claim: 659c814880-9-8-c1'
+- id: causal_mosaic:edge_640e60a1
+  subject: causal_mosaic:sanguinaria_canadensis_initial_densities_e3e6
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_numbers_of_seedlings_decreased_683a
+  causal_language: uncertain_causal
+  original_sentence: When within-year ANOVAs were run for the 2000 data, there were
+    no significant differences on most variables measured for A. petiolata among initial
+    S. canadensis densities of 9, 11, 15, and 20 ramets/m^2, though 9 and 11 ramets/m^2
+    tended to be the most effective, e.g., see the response of the numbers of seedlings
+    in late spring and leaf area in Tables 1–3.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: tended to; condition: in late spring, in 2000; compared
+    to: 15 and 20 ramets/m^2; claim: 659c814880-9-8-c2'
+- id: causal_mosaic:edge_d481b383
+  subject: causal_mosaic:sanguinaria_canadensis_initial_densities_e3e6
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_leaf_area_decreased_86c7
+  causal_language: uncertain_causal
+  original_sentence: When within-year ANOVAs were run for the 2000 data, there were
+    no significant differences on most variables measured for A. petiolata among initial
+    S. canadensis densities of 9, 11, 15, and 20 ramets/m^2, though 9 and 11 ramets/m^2
+    tended to be the most effective, e.g., see the response of the numbers of seedlings
+    in late spring and leaf area in Tables 1–3.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: tended to; condition: in 2000; compared to: 15 and 20 ramets/m^2;
+    claim: 659c814880-9-8-c3'
+- id: causal_mosaic:edge_aee768a9
+  subject: causal_mosaic:sanguinaria_canadensis_initial_density_present_51b9
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_unchanged_15b5
+  negated: true
+  causal_language: no_relationship
+  original_sentence: At lower initial densities (3 ramets/m^2 or less), S. canadensis
+    usually could not compete with A. petiolata.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); amount: 3 ramets/m^2 or less; claim: 659c814880-9-9-c1'
+- id: causal_mosaic:edge_79526030
+  subject: causal_mosaic:sanguinaria_canadensis_initial_density_present_51b9
+  predicate: causes
+  object: causal_mosaic:sanguinaria_canadensis_decreased_bc37
+  causal_language: direct_causal
+  original_sentence: At the two highest initial densities (15 and 20 ramets/m^2),
+    S. canadensis ultimately declined, probably through density-dependent intraspecific
+    competition, and more seedlings and rosettes of A. petiolata survived to compete
+    with S. canadensis.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); amount: two highest initial densities; claim: 659c814880-9-10-c1'
+- id: causal_mosaic:edge_7ee5b99f
+  subject: causal_mosaic:density_dependent_intraspecific_competition_occurr_a926
+  predicate: causes
+  object: causal_mosaic:sanguinaria_canadensis_decreased_bc37
+  causal_language: uncertain_causal
+  original_sentence: At the two highest initial densities (15 and 20 ramets/m^2),
+    S. canadensis ultimately declined, probably through density-dependent intraspecific
+    competition, and more seedlings and rosettes of A. petiolata survived to compete
+    with S. canadensis.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: probably; condition: at the two highest initial densities
+    (15 and 20 ramets/m^2); claim: 659c814880-9-10-c2'
+- id: causal_mosaic:edge_8c420648
+  subject: causal_mosaic:sanguinaria_canadensis_initial_density_present_51b9
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_seedlings_survival_increased_83c9
+  causal_language: direct_causal
+  original_sentence: At the two highest initial densities (15 and 20 ramets/m^2),
+    S. canadensis ultimately declined, probably through density-dependent intraspecific
+    competition, and more seedlings and rosettes of A. petiolata survived to compete
+    with S. canadensis.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); amount: two highest initial densities; claim: 659c814880-9-10-c3'
+- id: causal_mosaic:edge_4026ecaf
+  subject: causal_mosaic:sanguinaria_canadensis_initial_density_present_51b9
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_rosettes_survival_increased_31a8
+  causal_language: direct_causal
+  original_sentence: At the two highest initial densities (15 and 20 ramets/m^2),
+    S. canadensis ultimately declined, probably through density-dependent intraspecific
+    competition, and more seedlings and rosettes of A. petiolata survived to compete
+    with S. canadensis.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); amount: two highest initial densities; claim: 659c814880-9-10-c4'
+- id: causal_mosaic:edge_73aeb619
+  subject: causal_mosaic:sanguinaria_canadensis_densities_present_9f72
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_unchanged_15b5
+  negated: true
+  causal_language: no_relationship
+  original_sentence: By 2000, this meant that the higher densities of S. canadensis
+    provided no additional benefit in suppressing A. petiolata and fared slightly,
+    but not significantly, worse than densities of 5, 7, 9, and 11 ramets/m^2.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); amount: higher densities; condition: by 2000; compared to: densities
+    of 5, 7, 9, and 11 ramets/m^2; claim: 659c814880-9-11-c1'
+- id: causal_mosaic:edge_97f11297
+  subject: causal_mosaic:sanguinaria_canadensis_initial_density_present_51b9
+  predicate: causes
+  object: causal_mosaic:sanguinaria_canadensis_number_of_leaves_increased_8fa1
+  causal_language: direct_causal
+  original_sentence: The increase in the number of leaves of S. canadensis at initial
+    intermediate densities of 9 and 11 ramets/m^2 (Fig. 2) to levels equal to or near
+    the highest initial density of 20 ramets/m^2 indicates that these intermediate
+    densities were most useful in competing with A. petiolata.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); amount: intermediate; claim: 659c814880-9-12-c1'
+- id: causal_mosaic:edge_22e529f7
+  subject: causal_mosaic:sanguinaria_canadensis_initial_density_present_51b9
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_decreased_3c64
+  causal_language: uncertain_causal
+  original_sentence: The increase in the number of leaves of S. canadensis at initial
+    intermediate densities of 9 and 11 ramets/m^2 (Fig. 2) to levels equal to or near
+    the highest initial density of 20 ramets/m^2 indicates that these intermediate
+    densities were most useful in competing with A. petiolata.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: indicates; amount: intermediate; claim: 659c814880-9-12-c2'
+- id: causal_mosaic:edge_70d3c1fb
+  subject: causal_mosaic:seed_bank_present_1a8c
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_seedlings_emergence_unchanged_9bf7
+  causal_language: uncertain_causal
+  original_sentence: Early-spring emergence of seedlings in A. petiolata remained
+    relatively constant, probably indicating that an existing, extensive seed bank
+    persisted throughout and was not affected after only 4 years.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: probably indicating; condition: in early spring; claim:
+    659c814880-9-14-c1'
+- id: causal_mosaic:edge_30e65929
+  subject: causal_mosaic:sanguinaria_canadensis_present_8c29
+  predicate: causes
+  object: causal_mosaic:seed_bank_unchanged_946b
+  negated: true
+  causal_language: no_relationship
+  original_sentence: Early-spring emergence of seedlings in A. petiolata remained
+    relatively constant, probably indicating that an existing, extensive seed bank
+    persisted throughout and was not affected after only 4 years.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: probably; condition: after only 4 years; claim: 659c814880-9-14-c2'
+- id: causal_mosaic:edge_7be78d6a
+  subject: causal_mosaic:sanguinaria_canadensis_leafing_7c5d
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_seed_germination_unchanged_37d9
+  negated: true
+  causal_language: no_relationship
+  original_sentence: Additionally, S. canadensis probably leafs too late to suppress
+    most seed germination and seedling emergence in A. petiolata.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: probably; amount: too late; claim: 659c814880-9-16-c1'
+- id: causal_mosaic:edge_b992d1bd
+  subject: causal_mosaic:sanguinaria_canadensis_leafing_7c5d
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_seedling_emergence_unchanged_860a
+  negated: true
+  causal_language: no_relationship
+  original_sentence: Additionally, S. canadensis probably leafs too late to suppress
+    most seed germination and seedling emergence in A. petiolata.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: probably; amount: too late; claim: 659c814880-9-16-c2'
+- id: causal_mosaic:edge_c4a5c29f
+  subject: causal_mosaic:sanguinaria_canadensis_leafing_occurred_e921
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_seedlings_decreased_353a
+  causal_language: direct_causal
+  original_sentence: However, leafing at (initial) densities of S. canadensis above
+    7 ramets/m^2 was early enough to kill significantly more seedlings of A. petiolata
+    before they matured; both the numbers of late-spring seedlings and the change
+    in numbers of seedlings between early and late spring declined significantly at
+    these densities by 2000 (Tables 1 & 3; Fig. 3).
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); amount: above 7 ramets/m^2; condition: before they matured; claim:
+    659c814880-9-18-c1'
+- id: causal_mosaic:edge_0fae24f0
+  subject: causal_mosaic:sanguinaria_canadensis_density_4c93
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_seedlings_numbers_decreased_953d
+  causal_language: direct_causal
+  original_sentence: However, leafing at (initial) densities of S. canadensis above
+    7 ramets/m^2 was early enough to kill significantly more seedlings of A. petiolata
+    before they matured; both the numbers of late-spring seedlings and the change
+    in numbers of seedlings between early and late spring declined significantly at
+    these densities by 2000 (Tables 1 & 3; Fig. 3).
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); amount: above 7 ramets/m^2; condition: late-spring seedlings,
+    by 2000; claim: 659c814880-9-18-c2'
+- id: causal_mosaic:edge_03e2a084
+  subject: causal_mosaic:sanguinaria_canadensis_density_4c93
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_seedlings_change_in_numbers_dec_111c
+  causal_language: direct_causal
+  original_sentence: However, leafing at (initial) densities of S. canadensis above
+    7 ramets/m^2 was early enough to kill significantly more seedlings of A. petiolata
+    before they matured; both the numbers of late-spring seedlings and the change
+    in numbers of seedlings between early and late spring declined significantly at
+    these densities by 2000 (Tables 1 & 3; Fig. 3).
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); amount: above 7 ramets/m^2; condition: between early and late
+    spring, by 2000; claim: 659c814880-9-18-c3'
+- id: causal_mosaic:edge_f997c0d7
+  subject: causal_mosaic:sanguinaria_canadensis_density_4c93
+  predicate: associated_with
+  object: causal_mosaic:alliaria_petiolata_seedlings_numbers_unchanged_e5af
+  negated: true
+  causal_language: no_relationship
+  original_sentence: By summer, however, the leaves of S. canadensis senesced and,
+    with such a large seed bank, there were no differences between density treatments
+    in the numbers of autumn seedlings that emerged during summer or change in numbers
+    of seedlings of A. petiolata between late spring and autumn (Tables 1 & 3).
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); condition: autumn seedlings that emerged during summer; compared
+    to: density treatments; claim: 659c814880-9-19-c1'
+- id: causal_mosaic:edge_72d4fd5b
+  subject: causal_mosaic:sanguinaria_canadensis_density_4c93
+  predicate: associated_with
+  object: causal_mosaic:alliaria_petiolata_seedlings_change_in_numbers_unc_4247
+  negated: true
+  causal_language: no_relationship
+  original_sentence: By summer, however, the leaves of S. canadensis senesced and,
+    with such a large seed bank, there were no differences between density treatments
+    in the numbers of autumn seedlings that emerged during summer or change in numbers
+    of seedlings of A. petiolata between late spring and autumn (Tables 1 & 3).
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); condition: between late spring and autumn; compared to: density
+    treatments; claim: 659c814880-9-19-c2'
+- id: causal_mosaic:edge_1eef4012
+  subject: causal_mosaic:sanguinaria_canadensis_density_4c93
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_rosettes_numbers_decreased_eda7
+  causal_language: direct_causal
+  original_sentence: The numbers and sizes of rosettes of A. petiolata were affected
+    more seriously in the sense that, by 2000, the initial densities of even 5 ramets/m^2
+    of S. canadensis significantly harmed early-spring, late-spring, and autumn rosettes
+    (Tables 2 & 3; Figs. 3 & 4).
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); amount: 5 ramets/m^2; condition: early-spring, late-spring, and
+    autumn rosettes, by 2000; claim: 659c814880-9-20-c1'
+- id: causal_mosaic:edge_4cf53c08
+  subject: causal_mosaic:sanguinaria_canadensis_density_4c93
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_rosettes_sizes_decreased_9e1b
+  causal_language: direct_causal
+  original_sentence: The numbers and sizes of rosettes of A. petiolata were affected
+    more seriously in the sense that, by 2000, the initial densities of even 5 ramets/m^2
+    of S. canadensis significantly harmed early-spring, late-spring, and autumn rosettes
+    (Tables 2 & 3; Figs. 3 & 4).
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); amount: 5 ramets/m^2; condition: early-spring, late-spring, and
+    autumn rosettes, by 2000; claim: 659c814880-9-20-c2'
+- id: causal_mosaic:edge_35577aa3
+  subject: causal_mosaic:sanguinaria_canadensis_51a4
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_seedlings_ed8f
+  causal_language: uncertain_causal
+  original_sentence: Because there were no significant changes in the numbers of rosettes
+    between year 1 autumn and year 2 early spring or year 2 early spring and year
+    2 late spring, it means that the impact was probably related to the effect of
+    S. canadensis on seedlings as opposed to any direct suppression of rosettes of
+    A. petiolata.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: probably; claim: 659c814880-9-22-c1'
+- id: causal_mosaic:edge_84b04ae4
+  subject: causal_mosaic:sanguinaria_canadensis_51a4
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_rosettes_unchanged_3f90
+  negated: true
+  causal_language: no_relationship
+  original_sentence: Because there were no significant changes in the numbers of rosettes
+    between year 1 autumn and year 2 early spring or year 2 early spring and year
+    2 late spring, it means that the impact was probably related to the effect of
+    S. canadensis on seedlings as opposed to any direct suppression of rosettes of
+    A. petiolata.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: probably; condition: direct suppression; claim: 659c814880-9-22-c2'
+- id: causal_mosaic:edge_5a7513a5
+  subject: causal_mosaic:sanguinaria_canadensis_density_4c93
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_seedlings_decreased_353a
+  causal_language: uncertain_causal
+  original_sentence: Higher densities of S. canadensis likely killed or harmed enough
+    seedlings of A. petiolata so that there were fewer survivors to produce year 1
+    rosettes, and those that survived produced smaller rosettes (Tables 1 & 2; Figs.
+    3 & 4).
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: likely; amount: higher; claim: 659c814880-9-23-c1'
+- id: causal_mosaic:edge_f2288174
+  subject: causal_mosaic:alliaria_petiolata_seedlings_decreased_353a
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_rosettes_decreased_879e
+  causal_language: uncertain_causal
+  original_sentence: Higher densities of S. canadensis likely killed or harmed enough
+    seedlings of A. petiolata so that there were fewer survivors to produce year 1
+    rosettes, and those that survived produced smaller rosettes (Tables 1 & 2; Figs.
+    3 & 4).
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: likely; condition: year 1 rosettes; claim: 659c814880-9-23-c2'
+- id: causal_mosaic:edge_f7fe52a5
+  subject: causal_mosaic:sanguinaria_canadensis_density_4c93
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_rosettes_size_decreased_0a61
+  causal_language: uncertain_causal
+  original_sentence: Higher densities of S. canadensis likely killed or harmed enough
+    seedlings of A. petiolata so that there were fewer survivors to produce year 1
+    rosettes, and those that survived produced smaller rosettes (Tables 1 & 2; Figs.
+    3 & 4).
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: likely; amount: higher; condition: survivors; claim: 659c814880-9-23-c3'
+- id: causal_mosaic:edge_d0d04842
+  subject: causal_mosaic:sanguinaria_canadensis_density_4c93
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_number_of_stem_leaves_decreased_b0db
+  causal_language: direct_causal
+  original_sentence: The number of stem leaves, gross leaf area, number of flowers,
+    number of siliques, and height at final flowering were all significantly suppressed
+    by S. canadensis at intermediate and higher densities of 7, 9, 11, 15, and 20
+    ramets/m2 (Tables 1 & 3).
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); amount: intermediate; claim: 659c814880-9-36-c1'
+- id: causal_mosaic:edge_abf686c3
+  subject: causal_mosaic:sanguinaria_canadensis_density_4c93
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_number_of_stem_leaves_decreased_b0db
+  causal_language: direct_causal
+  original_sentence: The number of stem leaves, gross leaf area, number of flowers,
+    number of siliques, and height at final flowering were all significantly suppressed
+    by S. canadensis at intermediate and higher densities of 7, 9, 11, 15, and 20
+    ramets/m2 (Tables 1 & 3).
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); amount: higher; claim: 659c814880-9-36-c2'
+- id: causal_mosaic:edge_6f6d2b4f
+  subject: causal_mosaic:sanguinaria_canadensis_density_4c93
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_gross_leaf_area_decreased_d5e0
+  causal_language: direct_causal
+  original_sentence: The number of stem leaves, gross leaf area, number of flowers,
+    number of siliques, and height at final flowering were all significantly suppressed
+    by S. canadensis at intermediate and higher densities of 7, 9, 11, 15, and 20
+    ramets/m2 (Tables 1 & 3).
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); amount: intermediate; claim: 659c814880-9-36-c3'
+- id: causal_mosaic:edge_31a5cfef
+  subject: causal_mosaic:sanguinaria_canadensis_density_4c93
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_gross_leaf_area_decreased_d5e0
+  causal_language: direct_causal
+  original_sentence: The number of stem leaves, gross leaf area, number of flowers,
+    number of siliques, and height at final flowering were all significantly suppressed
+    by S. canadensis at intermediate and higher densities of 7, 9, 11, 15, and 20
+    ramets/m2 (Tables 1 & 3).
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); amount: higher; claim: 659c814880-9-36-c4'
+- id: causal_mosaic:edge_652d5e39
+  subject: causal_mosaic:sanguinaria_canadensis_density_4c93
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_number_of_flowers_decreased_9266
+  causal_language: direct_causal
+  original_sentence: The number of stem leaves, gross leaf area, number of flowers,
+    number of siliques, and height at final flowering were all significantly suppressed
+    by S. canadensis at intermediate and higher densities of 7, 9, 11, 15, and 20
+    ramets/m2 (Tables 1 & 3).
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); amount: intermediate; claim: 659c814880-9-36-c5'
+- id: causal_mosaic:edge_002cce7a
+  subject: causal_mosaic:sanguinaria_canadensis_density_4c93
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_number_of_flowers_decreased_9266
+  causal_language: direct_causal
+  original_sentence: The number of stem leaves, gross leaf area, number of flowers,
+    number of siliques, and height at final flowering were all significantly suppressed
+    by S. canadensis at intermediate and higher densities of 7, 9, 11, 15, and 20
+    ramets/m2 (Tables 1 & 3).
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); amount: higher; claim: 659c814880-9-36-c6'
+- id: causal_mosaic:edge_acd4125a
+  subject: causal_mosaic:sanguinaria_canadensis_density_4c93
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_number_of_siliques_decreased_98c3
+  causal_language: direct_causal
+  original_sentence: The number of stem leaves, gross leaf area, number of flowers,
+    number of siliques, and height at final flowering were all significantly suppressed
+    by S. canadensis at intermediate and higher densities of 7, 9, 11, 15, and 20
+    ramets/m2 (Tables 1 & 3).
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); amount: intermediate; claim: 659c814880-9-36-c7'
+- id: causal_mosaic:edge_df9d1615
+  subject: causal_mosaic:sanguinaria_canadensis_density_4c93
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_number_of_siliques_decreased_98c3
+  causal_language: direct_causal
+  original_sentence: The number of stem leaves, gross leaf area, number of flowers,
+    number of siliques, and height at final flowering were all significantly suppressed
+    by S. canadensis at intermediate and higher densities of 7, 9, 11, 15, and 20
+    ramets/m2 (Tables 1 & 3).
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); amount: higher; claim: 659c814880-9-36-c8'
+- id: causal_mosaic:edge_a44d51cb
+  subject: causal_mosaic:sanguinaria_canadensis_density_4c93
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_height_at_final_flowering_decre_ddfe
+  causal_language: direct_causal
+  original_sentence: The number of stem leaves, gross leaf area, number of flowers,
+    number of siliques, and height at final flowering were all significantly suppressed
+    by S. canadensis at intermediate and higher densities of 7, 9, 11, 15, and 20
+    ramets/m2 (Tables 1 & 3).
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); amount: intermediate; claim: 659c814880-9-36-c9'
+- id: causal_mosaic:edge_3dfdab16
+  subject: causal_mosaic:sanguinaria_canadensis_density_4c93
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_height_at_final_flowering_decre_ddfe
+  causal_language: direct_causal
+  original_sentence: The number of stem leaves, gross leaf area, number of flowers,
+    number of siliques, and height at final flowering were all significantly suppressed
+    by S. canadensis at intermediate and higher densities of 7, 9, 11, 15, and 20
+    ramets/m2 (Tables 1 & 3).
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); amount: higher; claim: 659c814880-9-36-c10'
+- id: causal_mosaic:edge_eae2a9cd
+  subject: causal_mosaic:sanguinaria_canadensis_density_dependent_competiti_188b
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_1b83
+  causal_language: uncertain_causal
+  original_sentence: These are all good indicators that density-dependent competition
+    from S. canadensis had a significant effect on A. petiolata.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: good indicators; claim: 659c814880-9-37-c1'
+- id: causal_mosaic:edge_8eb2b56e
+  subject: causal_mosaic:sanguinaria_canadensis_densities_84c3
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_resources_decreased_04d3
+  causal_language: uncertain_causal
+  original_sentence: It appears that intermediate and higher densities of S. canadensis
+    deprived A. petiolata of sufficient resources to produce large leaves, flowers,
+    and fruits, indicating that both vegetative and reproductive allocations were
+    affected.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: It appears; amount: intermediate; claim: 659c814880-9-38-c1'
+- id: causal_mosaic:edge_6b28238a
+  subject: causal_mosaic:sanguinaria_canadensis_densities_84c3
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_resources_decreased_04d3
+  causal_language: uncertain_causal
+  original_sentence: It appears that intermediate and higher densities of S. canadensis
+    deprived A. petiolata of sufficient resources to produce large leaves, flowers,
+    and fruits, indicating that both vegetative and reproductive allocations were
+    affected.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: It appears; amount: higher; claim: 659c814880-9-38-c2'
+- id: causal_mosaic:edge_334ada4a
+  subject: causal_mosaic:sanguinaria_canadensis_densities_84c3
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_leaves_decreased_a429
+  causal_language: uncertain_causal
+  original_sentence: It appears that intermediate and higher densities of S. canadensis
+    deprived A. petiolata of sufficient resources to produce large leaves, flowers,
+    and fruits, indicating that both vegetative and reproductive allocations were
+    affected.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: It appears; amount: intermediate; claim: 659c814880-9-38-c3'
+- id: causal_mosaic:edge_b50b686c
+  subject: causal_mosaic:sanguinaria_canadensis_densities_84c3
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_leaves_decreased_a429
+  causal_language: uncertain_causal
+  original_sentence: It appears that intermediate and higher densities of S. canadensis
+    deprived A. petiolata of sufficient resources to produce large leaves, flowers,
+    and fruits, indicating that both vegetative and reproductive allocations were
+    affected.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: It appears; amount: higher; claim: 659c814880-9-38-c4'
+- id: causal_mosaic:edge_ab924d9d
+  subject: causal_mosaic:sanguinaria_canadensis_densities_84c3
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_flowers_decreased_10c9
+  causal_language: uncertain_causal
+  original_sentence: It appears that intermediate and higher densities of S. canadensis
+    deprived A. petiolata of sufficient resources to produce large leaves, flowers,
+    and fruits, indicating that both vegetative and reproductive allocations were
+    affected.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: It appears; amount: intermediate; claim: 659c814880-9-38-c5'
+- id: causal_mosaic:edge_ffe45c0a
+  subject: causal_mosaic:sanguinaria_canadensis_densities_84c3
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_flowers_decreased_10c9
+  causal_language: uncertain_causal
+  original_sentence: It appears that intermediate and higher densities of S. canadensis
+    deprived A. petiolata of sufficient resources to produce large leaves, flowers,
+    and fruits, indicating that both vegetative and reproductive allocations were
+    affected.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: It appears; amount: higher; claim: 659c814880-9-38-c6'
+- id: causal_mosaic:edge_36f5dec3
+  subject: causal_mosaic:sanguinaria_canadensis_densities_84c3
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_fruits_decreased_2d58
+  causal_language: uncertain_causal
+  original_sentence: It appears that intermediate and higher densities of S. canadensis
+    deprived A. petiolata of sufficient resources to produce large leaves, flowers,
+    and fruits, indicating that both vegetative and reproductive allocations were
+    affected.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: It appears; amount: intermediate; claim: 659c814880-9-38-c7'
+- id: causal_mosaic:edge_69f7ef13
+  subject: causal_mosaic:sanguinaria_canadensis_densities_84c3
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_fruits_decreased_2d58
+  causal_language: uncertain_causal
+  original_sentence: It appears that intermediate and higher densities of S. canadensis
+    deprived A. petiolata of sufficient resources to produce large leaves, flowers,
+    and fruits, indicating that both vegetative and reproductive allocations were
+    affected.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: It appears; amount: higher; claim: 659c814880-9-38-c8'
+- id: causal_mosaic:edge_012382f0
+  subject: causal_mosaic:sanguinaria_canadensis_densities_84c3
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_vegetative_allocations_b7c2
+  causal_language: uncertain_causal
+  original_sentence: It appears that intermediate and higher densities of S. canadensis
+    deprived A. petiolata of sufficient resources to produce large leaves, flowers,
+    and fruits, indicating that both vegetative and reproductive allocations were
+    affected.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: It appears; amount: intermediate; claim: 659c814880-9-38-c9'
+- id: causal_mosaic:edge_e4566d1b
+  subject: causal_mosaic:sanguinaria_canadensis_densities_84c3
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_vegetative_allocations_b7c2
+  causal_language: uncertain_causal
+  original_sentence: It appears that intermediate and higher densities of S. canadensis
+    deprived A. petiolata of sufficient resources to produce large leaves, flowers,
+    and fruits, indicating that both vegetative and reproductive allocations were
+    affected.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: It appears; amount: higher; claim: 659c814880-9-38-c10'
+- id: causal_mosaic:edge_bc870d6e
+  subject: causal_mosaic:sanguinaria_canadensis_densities_84c3
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_reproductive_allocations_ee82
+  causal_language: uncertain_causal
+  original_sentence: It appears that intermediate and higher densities of S. canadensis
+    deprived A. petiolata of sufficient resources to produce large leaves, flowers,
+    and fruits, indicating that both vegetative and reproductive allocations were
+    affected.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: It appears; amount: intermediate; claim: 659c814880-9-38-c11'
+- id: causal_mosaic:edge_a6ee168b
+  subject: causal_mosaic:sanguinaria_canadensis_densities_84c3
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_reproductive_allocations_ee82
+  causal_language: uncertain_causal
+  original_sentence: It appears that intermediate and higher densities of S. canadensis
+    deprived A. petiolata of sufficient resources to produce large leaves, flowers,
+    and fruits, indicating that both vegetative and reproductive allocations were
+    affected.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: It appears; amount: higher; claim: 659c814880-9-38-c12'
+- id: causal_mosaic:edge_9ac9b29b
+  subject: causal_mosaic:sanguinaria_canadensis_densities_84c3
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_height_decreased_ebc4
+  causal_language: direct_causal
+  original_sentence: The inability of A. petiolata to allocate more resources to grow
+    taller under intermediate and higher densities of S. canadensis means that it
+    either had insufficient resources or could not reallocate resources quickly enough
+    when in competition.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); amount: intermediate; claim: 659c814880-9-39-c1'
+- id: causal_mosaic:edge_f861d65b
+  subject: causal_mosaic:sanguinaria_canadensis_densities_84c3
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_height_decreased_ebc4
+  causal_language: direct_causal
+  original_sentence: The inability of A. petiolata to allocate more resources to grow
+    taller under intermediate and higher densities of S. canadensis means that it
+    either had insufficient resources or could not reallocate resources quickly enough
+    when in competition.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); amount: higher; claim: 659c814880-9-39-c2'
+- id: causal_mosaic:edge_633ce2f7
+  subject: causal_mosaic:sanguinaria_canadensis_densities_84c3
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_resources_decreased_04d3
+  causal_language: uncertain_causal
+  original_sentence: The inability of A. petiolata to allocate more resources to grow
+    taller under intermediate and higher densities of S. canadensis means that it
+    either had insufficient resources or could not reallocate resources quickly enough
+    when in competition.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: either; amount: intermediate; condition: when in competition;
+    claim: 659c814880-9-39-c3'
+- id: causal_mosaic:edge_f3cb7cfa
+  subject: causal_mosaic:sanguinaria_canadensis_densities_84c3
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_resources_decreased_04d3
+  causal_language: uncertain_causal
+  original_sentence: The inability of A. petiolata to allocate more resources to grow
+    taller under intermediate and higher densities of S. canadensis means that it
+    either had insufficient resources or could not reallocate resources quickly enough
+    when in competition.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: either; amount: higher; condition: when in competition;
+    claim: 659c814880-9-39-c4'
+- id: causal_mosaic:edge_0443063f
+  subject: causal_mosaic:planting_sanguinaria_canadensis_occurred_8e94
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_invasions_decreased_8045
+  causal_language: uncertain_causal
+  original_sentence: For ecological restoration, the results suggest that planting
+    intermediate densities of Sanguinaria canadensis is a good strategy in managing
+    invasions by Alliaria petiolata.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: the results suggest; amount: intermediate densities; condition:
+    for ecological restoration; claim: 659c814880-10-1-c1'
+- id: causal_mosaic:edge_1be2ead2
+  subject: causal_mosaic:sanguinaria_canadensis_51a4
+  predicate: causes
+  object: causal_mosaic:seedlings_numbers_unchanged_8395
+  negated: true
+  causal_language: no_relationship
+  original_sentence: Although the lack of an effect on early- and late-season numbers
+    of seedlings might seem to indicate that the situation is hopeless, this is true
+    only if the goal is to quickly reduce short-term populations of A. petiolata.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); condition: early- and late-season; claim: 659c814880-10-2-c1'
+- id: causal_mosaic:edge_f4b32f2b
+  subject: causal_mosaic:sanguinaria_canadensis_introduced_baaa
+  predicate: prevents
+  object: causal_mosaic:alliaria_petiolata_spring_populations_increased_ee91
+  causal_language: direct_causal
+  original_sentence: Even though the spring populations of A. petiolata remained high,
+    they did not worsen when densities of five or more ramets per square meter of
+    S. canadensis were transplanted.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); amount: five or more ramets per square meter; claim: 659c814880-10-4-c1'
+- id: causal_mosaic:edge_bc506cf2
+  subject: causal_mosaic:alliaria_petiolata_fruit_set_decreased_74c0
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_populations_decreased_610f
+  causal_language: uncertain_causal
+  original_sentence: Given the reduced fruit set, a long-term implication is that
+    populations of A. petiolata will decrease locally as long as immigration of new
+    seeds does not counter this.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: a long-term implication is that; condition: locally, as
+    long as immigration of new seeds does not counter this; claim: 659c814880-10-5-c1'
+- id: causal_mosaic:edge_d6c1b191
+  subject: causal_mosaic:restoration_efforts_occurred_e882
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_populations_decreased_610f
+  causal_language: uncertain_causal
+  original_sentence: In a small woodlot, this is likely to occur with restoration
+    efforts.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: likely; condition: in a small woodlot; claim: 659c814880-10-6-c1'
+- id: causal_mosaic:edge_3f798665
+  subject: causal_mosaic:sanguinaria_canadensis_densities_84c3
+  predicate: causes
+  object: causal_mosaic:competition_with_alliaria_petiolata_success_increa_2cd7
+  causal_language: direct_causal
+  original_sentence: All else being equal, densities of 9 and 11 ramets/m2 of S. canadensis
+    resulted in more successful competition with A. petiolata.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); condition: all else being equal; claim: 659c814880-10-8-c1'
+- id: causal_mosaic:edge_fbded799
+  subject: causal_mosaic:sanguinaria_canadensis_introduced_baaa
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_dominance_decreased_da51
+  causal_language: direct_causal
+  original_sentence: My study has determined that some densities of S. canadensis
+    were indeed successful at halting the dominance of A. petiolata in early to late
+    spring, and S. canadensis established itself to begin ecological restoration.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); amount: some densities; condition: in early to late spring; claim:
+    659c814880-10-15-c1'
+- id: causal_mosaic:edge_28a81b9c
+  subject: causal_mosaic:sanguinaria_canadensis_establishment_occurred_147d
+  predicate: enables
+  object: causal_mosaic:ecological_restoration_occurred_92a4
+  causal_language: direct_causal
+  original_sentence: My study has determined that some densities of S. canadensis
+    were indeed successful at halting the dominance of A. petiolata in early to late
+    spring, and S. canadensis established itself to begin ecological restoration.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 659c814880-10-15-c2'
+- id: causal_mosaic:edge_a677064a
+  subject: causal_mosaic:sanguinaria_canadensis_introduced_baaa
+  predicate: enables
+  object: causal_mosaic:other_native_species_reestablishment_occurred_9d89
+  causal_language: uncertain_causal
+  original_sentence: This success may provide opportunity for other native species
+    to reestablish from nearby propagules sources and increase the impact of ecological
+    restoration, but thus remains to be tested explicitly.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: may; condition: from nearby propagules sources; claim:
+    659c814880-10-16-c1'
+- id: causal_mosaic:edge_f1c8628a
+  subject: causal_mosaic:sanguinaria_canadensis_introduced_baaa
+  predicate: causes
+  object: causal_mosaic:ecological_restoration_impact_increased_6679
+  causal_language: uncertain_causal
+  original_sentence: This success may provide opportunity for other native species
+    to reestablish from nearby propagules sources and increase the impact of ecological
+    restoration, but thus remains to be tested explicitly.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: may; claim: 659c814880-10-16-c2'
+- id: causal_mosaic:edge_9e55d9ca
+  subject: causal_mosaic:treatments_occurred_ae26
+  predicate: causes
+  object: causal_mosaic:other_native_species_unchanged_9d66
+  negated: true
+  causal_language: no_relationship
+  original_sentence: By 2000, I had not detected any increase in other native species
+    or other exotics in any treatments; the data were not reported because of the
+    lack of any large numbers of individuals and the subsequent lack of any trends.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); condition: by 2000; claim: 659c814880-10-18-c1'
+- id: causal_mosaic:edge_3b209db3
+  subject: causal_mosaic:treatments_occurred_ae26
+  predicate: causes
+  object: causal_mosaic:other_exotics_unchanged_743d
+  negated: true
+  causal_language: no_relationship
+  original_sentence: By 2000, I had not detected any increase in other native species
+    or other exotics in any treatments; the data were not reported because of the
+    lack of any large numbers of individuals and the subsequent lack of any trends.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); condition: by 2000; claim: 659c814880-10-18-c2'
+- id: causal_mosaic:edge_7fbfa439
+  subject: causal_mosaic:alliaria_petiolata_densities_4f3e
+  predicate: contributes_to
+  object: causal_mosaic:other_natives_reestablishment_absent_84ad
+  causal_language: uncertain_causal
+  original_sentence: The absence of any significant reestablishment of other natives
+    may be explained by their inability to compete with the still high densities of
+    A. petiolata, the generally higher densities of S. canadensis, a lack of seed
+    bank or immigration sources, and an ecosystem that cannot support their natural
+    regeneration, especially in terms of the mycorrhizal and decomposition communities
+    (doc:dbd31d39f8; doc:bb929d4374; doc:8a5d0ffdcc; doc:c70e194cff; doc:9c72930ecd).
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: may be explained by; amount: still high; claim: 659c814880-10-19-c1'
+- id: causal_mosaic:edge_fb2ff358
+  subject: causal_mosaic:sanguinaria_canadensis_densities_84c3
+  predicate: contributes_to
+  object: causal_mosaic:other_natives_reestablishment_absent_84ad
+  causal_language: uncertain_causal
+  original_sentence: The absence of any significant reestablishment of other natives
+    may be explained by their inability to compete with the still high densities of
+    A. petiolata, the generally higher densities of S. canadensis, a lack of seed
+    bank or immigration sources, and an ecosystem that cannot support their natural
+    regeneration, especially in terms of the mycorrhizal and decomposition communities
+    (doc:dbd31d39f8; doc:bb929d4374; doc:8a5d0ffdcc; doc:c70e194cff; doc:9c72930ecd).
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: may be explained by; amount: generally higher; claim: 659c814880-10-19-c2'
+- id: causal_mosaic:edge_1c4e9fb9
+  subject: causal_mosaic:seed_bank_absent_91b8
+  predicate: contributes_to
+  object: causal_mosaic:other_natives_reestablishment_absent_84ad
+  causal_language: uncertain_causal
+  original_sentence: The absence of any significant reestablishment of other natives
+    may be explained by their inability to compete with the still high densities of
+    A. petiolata, the generally higher densities of S. canadensis, a lack of seed
+    bank or immigration sources, and an ecosystem that cannot support their natural
+    regeneration, especially in terms of the mycorrhizal and decomposition communities
+    (doc:dbd31d39f8; doc:bb929d4374; doc:8a5d0ffdcc; doc:c70e194cff; doc:9c72930ecd).
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: may be explained by; claim: 659c814880-10-19-c3'
+- id: causal_mosaic:edge_1644d51a
+  subject: causal_mosaic:immigration_sources_absent_3c75
+  predicate: contributes_to
+  object: causal_mosaic:other_natives_reestablishment_absent_84ad
+  causal_language: uncertain_causal
+  original_sentence: The absence of any significant reestablishment of other natives
+    may be explained by their inability to compete with the still high densities of
+    A. petiolata, the generally higher densities of S. canadensis, a lack of seed
+    bank or immigration sources, and an ecosystem that cannot support their natural
+    regeneration, especially in terms of the mycorrhizal and decomposition communities
+    (doc:dbd31d39f8; doc:bb929d4374; doc:8a5d0ffdcc; doc:c70e194cff; doc:9c72930ecd).
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: may be explained by; claim: 659c814880-10-19-c4'
+- id: causal_mosaic:edge_5ace399b
+  subject: causal_mosaic:mycorrhizal_communities_8277
+  predicate: contributes_to
+  object: causal_mosaic:other_natives_reestablishment_absent_84ad
+  causal_language: uncertain_causal
+  original_sentence: The absence of any significant reestablishment of other natives
+    may be explained by their inability to compete with the still high densities of
+    A. petiolata, the generally higher densities of S. canadensis, a lack of seed
+    bank or immigration sources, and an ecosystem that cannot support their natural
+    regeneration, especially in terms of the mycorrhizal and decomposition communities
+    (doc:dbd31d39f8; doc:bb929d4374; doc:8a5d0ffdcc; doc:c70e194cff; doc:9c72930ecd).
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: may be explained by; claim: 659c814880-10-19-c5'
+- id: causal_mosaic:edge_6a89e07b
+  subject: causal_mosaic:decomposition_communities_ebfb
+  predicate: contributes_to
+  object: causal_mosaic:other_natives_reestablishment_absent_84ad
+  causal_language: uncertain_causal
+  original_sentence: The absence of any significant reestablishment of other natives
+    may be explained by their inability to compete with the still high densities of
+    A. petiolata, the generally higher densities of S. canadensis, a lack of seed
+    bank or immigration sources, and an ecosystem that cannot support their natural
+    regeneration, especially in terms of the mycorrhizal and decomposition communities
+    (doc:dbd31d39f8; doc:bb929d4374; doc:8a5d0ffdcc; doc:c70e194cff; doc:9c72930ecd).
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: may be explained by; claim: 659c814880-10-19-c6'
+- id: causal_mosaic:edge_ebcb932f
+  subject: causal_mosaic:ecological_restoration_occurred_92a4
+  predicate: causes
+  object: causal_mosaic:species_other_than_the_transplanted_sanguinaria_ca_46dd
+  causal_language: uncertain_causal
+  original_sentence: Of course, it may be a simple case if being too early in ecological
+    restoration to expect and detect any changes for species other than the transplanted
+    S. canadensis.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: may; amount: too early; claim: 659c814880-10-20-c1'
+- id: causal_mosaic:edge_6214b9d3
+  subject: causal_mosaic:transplanting_occurred_677d
+  predicate: causes
+  object: causal_mosaic:exotic_species_threats_decreased_1320
+  causal_language: direct_causal
+  original_sentence: This is a proximate and local-scale solution that addresses immediate
+    threats of exotic species and a lack of native species for ecological restoration.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); condition: local-scale; claim: 659c814880-10-24-c1'
+- id: causal_mosaic:edge_55a5980a
+  subject: causal_mosaic:transplanting_occurred_677d
+  predicate: causes
+  object: causal_mosaic:native_species_increased_11fd
+  causal_language: direct_causal
+  original_sentence: This is a proximate and local-scale solution that addresses immediate
+    threats of exotic species and a lack of native species for ecological restoration.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); condition: local-scale; claim: 659c814880-10-24-c2'
+- id: causal_mosaic:edge_8f2eced8
+  subject: causal_mosaic:planting_of_species_like_sanguinaria_canadensis_oc_dca3
+  predicate: contributes_to
+  object: causal_mosaic:local_barriers_present_2bd1
+  causal_language: uncertain_causal
+  original_sentence: Longer-term, if many locales adopt the planting of species like
+    S. canadensis, it may help establish local barriers that mitigate the spread of
+    A. petiolata.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: may help; condition: longer-term, if many locales adopt;
+    claim: 659c814880-10-25-c1'
+- id: causal_mosaic:edge_e420161e
+  subject: causal_mosaic:local_barriers_present_2bd1
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_spread_decreased_554a
+  causal_language: uncertain_causal
+  original_sentence: Longer-term, if many locales adopt the planting of species like
+    S. canadensis, it may help establish local barriers that mitigate the spread of
+    A. petiolata.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: may; condition: longer-term; claim: 659c814880-10-25-c2'
+- id: causal_mosaic:edge_26688c0a
+  subject: causal_mosaic:nurse_layer_of_an_understory_species_present_2458
+  predicate: causes
+  object: causal_mosaic:forest_edge_ecosystem_hostility_to_native_species__09b6
+  causal_language: uncertain_causal
+  original_sentence: If so, a forest edge ecosystem may redevelop one that is less
+    hostile to native species, including the shrubs and trees that will give it a
+    more impermeable structure.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: If so, may; claim: 659c814880-10-27-c1'
+- id: causal_mosaic:edge_7baf0c4f
+  subject: causal_mosaic:shrubs_and_trees_present_d081
+  predicate: causes
+  object: causal_mosaic:forest_edge_ecosystem_impermeable_structure_increa_04d2
+  causal_language: uncertain_causal
+  original_sentence: If so, a forest edge ecosystem may redevelop one that is less
+    hostile to native species, including the shrubs and trees that will give it a
+    more impermeable structure.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: may; claim: 659c814880-10-27-c2'
+- id: causal_mosaic:edge_a3ee2768
+  subject: causal_mosaic:sanguinaria_canadensis_present_8c29
+  predicate: causes
+  object: causal_mosaic:other_native_species_regeneration_increased_bbe1
+  causal_language: uncertain_causal
+  original_sentence: If S. canadensis ultimately can be demonstrated to encourage
+    regeneration of other native species and create nodes producing emigrants able
+    to colonize other areas, then restoration, like invasion, may self-organize and
+    become passive in that sense.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: If ... ultimately can be demonstrated; claim: 659c814880-10-28-c1'
+- id: causal_mosaic:edge_301f1314
+  subject: causal_mosaic:sanguinaria_canadensis_present_8c29
+  predicate: causes
+  object: causal_mosaic:nodes_producing_emigrants_present_e96c
+  causal_language: uncertain_causal
+  original_sentence: If S. canadensis ultimately can be demonstrated to encourage
+    regeneration of other native species and create nodes producing emigrants able
+    to colonize other areas, then restoration, like invasion, may self-organize and
+    become passive in that sense.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: If ... ultimately can be demonstrated; claim: 659c814880-10-28-c2'
+- id: causal_mosaic:edge_e8c06385
+  subject: causal_mosaic:regeneration_of_other_native_species_increased_8458
+  predicate: enables
+  object: causal_mosaic:restoration_self_organization_occurred_b2e0
+  causal_language: uncertain_causal
+  original_sentence: If S. canadensis ultimately can be demonstrated to encourage
+    regeneration of other native species and create nodes producing emigrants able
+    to colonize other areas, then restoration, like invasion, may self-organize and
+    become passive in that sense.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: may; claim: 659c814880-10-28-c3'
+- id: causal_mosaic:edge_97cef7c9
+  subject: causal_mosaic:efforts_to_conserve_interior_forest_ecosystems_occ_45de
+  predicate: contributes_to
+  object: causal_mosaic:restoration_of_forest_edges_rate_increased_8a1b
+  causal_language: uncertain_causal
+  original_sentence: Though it remains to be determined whether the necessary ecosystem
+    functions will return and how much active restoration will be needed (doc:c02aef3342;
+    doc:3332cf6f4e; doc:01af9bebc6; doc:16fcb3e23b; doc:d447dcfc98), if there are
+    simultaneous larger-scale efforts to conserve interior forest ecosystems and reduce
+    fragmentation, then the rate of active and passive restoration of forest edges
+    eventually will be able to catch up and overtake the rate of damage.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: if ... eventually will be able to; amount: larger-scale;
+    compared to: rate of damage; claim: 659c814880-10-31-c1'
+- id: causal_mosaic:edge_1856394b
+  subject: causal_mosaic:fragmentation_decreased_0673
+  predicate: contributes_to
+  object: causal_mosaic:restoration_of_forest_edges_rate_increased_8a1b
+  causal_language: uncertain_causal
+  original_sentence: Though it remains to be determined whether the necessary ecosystem
+    functions will return and how much active restoration will be needed (doc:c02aef3342;
+    doc:3332cf6f4e; doc:01af9bebc6; doc:16fcb3e23b; doc:d447dcfc98), if there are
+    simultaneous larger-scale efforts to conserve interior forest ecosystems and reduce
+    fragmentation, then the rate of active and passive restoration of forest edges
+    eventually will be able to catch up and overtake the rate of damage.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/claude-opus-5-5 (Claude subagent, replayed)
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: if ... eventually will be able to; compared to: rate of
+    damage; claim: 659c814880-10-31-c2'

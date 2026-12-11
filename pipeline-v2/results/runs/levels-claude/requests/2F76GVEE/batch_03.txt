@@ -1,0 +1,25 @@
+Extract claims from the lines marked Sentence only; Before is context.
+
+[1] Section: 1. Introduction
+Before: Spontaneous recolonization of harvested peatlands has been found to increase CH4 flux (doc:3ea4c6dc96) by providing an escape through plant pathways, while it may also decrease CO2 flux (doc:0235e418a7) as a result of increased productivity.
+Sentence: Considering CO2 and CH4 exchange from northern peatlands it has been concluded that these ecosystems have resulted in net atmospheric cooling over the Holocene (doc:24c4ae61f4).
+
+[2] Section: 1. Introduction
+Before: Considering CO2 and CH4 exchange from northern peatlands it has been concluded that these ecosystems have resulted in net atmospheric cooling over the Holocene (doc:24c4ae61f4).
+Sentence: Extracted peatlands represent a persistent source of CO2 (doc:9cab941fc2) and given modern concerns about the role of these greenhouse gases (GHGs) in accelerating climate change, there is a need to develop methods for restoring extracted peatlands.
+
+[3] Section: 1. Introduction
+Before: Extracted peatlands represent a persistent source of CO2 (doc:9cab941fc2) and given modern concerns about the role of these greenhouse gases (GHGs) in accelerating climate change, there is a need to develop methods for restoring extracted peatlands.
+Sentence: This increase inCO2 emissionresults fromthe removal of vegetation and the drawing down of the water table.
+
+[4] Section: 1. Introduction
+Before: Therefore the process of restoring a peatland must include the reestablishment of hydrological conditions typical of a natural peatland system and the re-establishment of natural peatland vegetation communities (doc:9cab941fc2).
+Sentence: While spontaneous revegetation of harvested peatlands may be beneficial in restoring a site back to a net carbon sequestering system (doc:0235e418a7; doc:0a54ca99e7; doc:dcee6a96c5), active restoration practices may be necessary to enhance recovery (doc:7d156b027f; doc:9cab941fc2).
+
+[5] Section: 1. Introduction
+Before: In contrast, peat extraction areas in Alberta receive an average of 500-600 mm of precipitation annually and mean annual temperatures of 0-3.4 °C (doc:6d007da43a).
+Sentence: Given the limited number of restoration projects in western Canada and the lack of GHG flux measurements at these sites, it remains unclear what constraint these climatic conditions place on restoration success and the carbon balance of these restored areas.
+
+[6] Section: 1. Introduction
+Before: The goal of this study was to evaluate the effectiveness of restoration techniques based on Quinty and Rochefort (doc:b23f5b81f9) as applied on a cutover peat bog in northern Alberta.
+Sentence: Based on previous research on restored peatlands in Québec (doc:3ea4c6dc96; doc:7a541d4ee5; doc:9cab941fc2) we hypothesized that: (1) restoration would decrease the CO2 source from peat fields and possibly result in a CO2 sink, (2) restoration would increase CH4 efflux and (3) water table and plant cover would be significant controls on rates of GHG exchange.

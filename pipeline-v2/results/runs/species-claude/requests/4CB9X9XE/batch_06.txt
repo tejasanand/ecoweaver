@@ -1,0 +1,41 @@
+Species named in this paper. When an entity is one of these species, write its full name as listed:
+- Zapus hudsonius (also written Z. hudsonius)
+- Conyza canadensis (also written C. canadensis)
+- Myodes gapperi (also written M. gapperi)
+- Sorex cinereus (also written S. cinereus)
+- Blarina brevicauda (also written B. brevicauda)
+- Mustela erminea (also written M. erminea)
+- Helianthus divaricatus (also written H. divaricatus)
+- Rudbeckia hirta (also written R. hirta)
+- Elymus canadensis (also written E. canadensis)
+- Bromus kalmii (also written B. kalmii)
+- Andropogon gerardii (also written A. gerardii)
+- Lespedeza capitata (also written L. capitata)
+- Mustela ermine (also written M. ermine)
+- Acer saccarhum (also written A. saccarhum)
+
+Extract claims from the lines marked Sentence only; Before is context.
+
+[1] Section: Results
+Before: Most notable was E. canadensis (C3 grass), with 51 individuals observed in the exclosures, but none in open areas.
+Sentence: There were no recruitment differences for oldfield plants inside vs. outside the exclosures.
+
+[2] Section: Results
+Before: There were no recruitment differences for oldfield plants inside vs. outside the exclosures.
+Sentence: The richness of planted prairie species outside the cages was especially low in seeded plots that were experimentally defoliated with mowing (Fig. S1), suggesting that small mammals were more able to detect native seed in these areas – species richness was reduced on average 46 9 compared to the same treatment in the cages (F1,47 = 723, P = 00104 Tukey's HSD).
+
+[3] Section: Discussion
+Before: We specifically examined the relative preferences of native rodent consumers for prairie vs. non-targeted and regionally widespread oldfield plants under open conditions (i.e. free-ranging animals), whether these preferences changed seasonally, the potential impacts on the diversity of one or both plant communities, and how this affected restoration success several years after planting.
+Sentence: Past work on anthropogenic-based changes to resource–consumer interactions (i.e. combinations of native and non-native producers and consumers, which is increasingly common globally) has suggested a range of possible outcomes (Parker, doc:11312eb1d7), which can be hard to test given the difficulty in tracking consumption patterns of free ranging individuals and whether these patterns change by season (doc:cbfd57f338).
+
+[4] Section: Discussion
+Before: Past work on anthropogenic-based changes to resource–consumer interactions (i.e. combinations of native and non-native producers and consumers, which is increasingly common globally) has suggested a range of possible outcomes (Parker, doc:11312eb1d7), which can be hard to test given the difficulty in tracking consumption patterns of free ranging individuals and whether these patterns change by season (doc:cbfd57f338).
+Sentence: These outcomes can include native consumers preferring native plants despite their increasing rarity, native consumers relying on non-native plants given their prevalence regionally, or no consumer preferences if the resident species happen to be generalist and opportunistic feeders (e.g. doc:2fc72addfd; doc:2cbc7d541a; doc:9a03b269a7; Parker, doc:11312eb1d7; doc:4e13172e0f).
+
+[5] Section: Discussion
+Before: These outcomes can include native consumers preferring native plants despite their increasing rarity, native consumers relying on non-native plants given their prevalence regionally, or no consumer preferences if the resident species happen to be generalist and opportunistic feeders (e.g. doc:2fc72addfd; doc:2cbc7d541a; doc:9a03b269a7; Parker, doc:11312eb1d7; doc:4e13172e0f).
+Sentence: We mostly observed the first outcome, with native consumers showing preferences for subsets of planted native prairie species despite their rarity regionally, and almost exclusively at times of peak seed output.
+
+[6] Section: Discussion
+Before: We mostly observed the first outcome, with native consumers showing preferences for subsets of planted native prairie species despite their rarity regionally, and almost exclusively at times of peak seed output.
+Sentence: The consumption of seeds of these plants were observed year-round in the monthly cafeteria trials, with same subset of species taken consistently and in the same order, suggesting that consumption levels in this system could be determined more by seed availability than by changes in consumer preference by season (i.e. seed consumption appears to end in late fall because of food limitation, rather than switching to different species).

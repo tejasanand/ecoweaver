@@ -1,0 +1,241 @@
+{
+ "results": [
+  {
+   "n": 1,
+   "claims": [
+    {
+     "cause": {
+      "entity": "traps",
+      "entity_type": "environmental_variable",
+      "attribute": "location",
+      "change": null
+     },
+     "predicate": "associated_with",
+     "effect": {
+      "entity": "trapping",
+      "entity_type": "composite_variable",
+      "attribute": "numbers",
+      "change": "unchanged"
+     },
+     "negated": true,
+     "causal_language": "no_relationship",
+     "hedge": null,
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "claims": [
+    {
+     "cause": {
+      "entity": "captured rodents",
+      "entity_type": "composite_variable",
+      "attribute": null,
+      "change": "present"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "Mustela erminea",
+      "entity_type": "taxon",
+      "attribute": null,
+      "change": "present"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "presumably",
+     "amount": null,
+     "levels": [],
+     "condition": "in the traps",
+     "compared_to": null,
+     "source": "this_study"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "claims": [
+    {
+     "cause": {
+      "entity": "non-targeted plants",
+      "entity_type": "composite_variable",
+      "attribute": null,
+      "change": "absent"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "rodents",
+      "entity_type": "composite_variable",
+      "attribute": null,
+      "change": null
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "suggested several possibilities",
+     "amount": null,
+     "levels": [],
+     "condition": "in August-September",
+     "compared_to": null,
+     "source": "this_study"
+    },
+    {
+     "cause": {
+      "entity": "native prairie seed",
+      "entity_type": "composite_variable",
+      "attribute": "abundance",
+      "change": "increased"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "rodents",
+      "entity_type": "composite_variable",
+      "attribute": null,
+      "change": null
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "suggested several possibilities",
+     "amount": null,
+     "levels": [],
+     "condition": "in August-September",
+     "compared_to": null,
+     "source": "this_study"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "claims": [
+    {
+     "cause": {
+      "entity": "plant cover",
+      "entity_type": "environmental_variable",
+      "attribute": null,
+      "change": null
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "rodent",
+      "entity_type": "composite_variable",
+      "attribute": "feeding behaviour",
+      "change": null
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "can be",
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "cited_work"
+    },
+    {
+     "cause": {
+      "entity": "open areas",
+      "entity_type": "environmental_variable",
+      "attribute": null,
+      "change": "present"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "seeds",
+      "entity_type": "composite_variable",
+      "attribute": "removal",
+      "change": "increased"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "potentially",
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "cited_work"
+    },
+    {
+     "cause": {
+      "entity": "open areas",
+      "entity_type": "environmental_variable",
+      "attribute": null,
+      "change": "present"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "seeds",
+      "entity_type": "composite_variable",
+      "attribute": "removal",
+      "change": "decreased"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "potentially",
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "cited_work"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "claims": [
+    {
+     "cause": {
+      "entity": "season",
+      "entity_type": "environmental_variable",
+      "attribute": null,
+      "change": null
+     },
+     "predicate": "associated_with",
+     "effect": {
+      "entity": "rodents",
+      "entity_type": "composite_variable",
+      "attribute": "diet",
+      "change": null
+     },
+     "negated": false,
+     "causal_language": "associational",
+     "hedge": null,
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "claims": [
+    {
+     "cause": {
+      "entity": "Mustela erminea",
+      "entity_type": "taxon",
+      "attribute": null,
+      "change": "present"
+     },
+     "predicate": "associated_with",
+     "effect": {
+      "entity": "deer mouse",
+      "entity_type": "taxon",
+      "attribute": "population size",
+      "change": "decreased"
+     },
+     "negated": false,
+     "causal_language": "associational",
+     "hedge": null,
+     "amount": "nine",
+     "levels": [],
+     "condition": "during August and September 2012",
+     "compared_to": null,
+     "source": "this_study"
+    }
+   ]
+  }
+ ]
+}

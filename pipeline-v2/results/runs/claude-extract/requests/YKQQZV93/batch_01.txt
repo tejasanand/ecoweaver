@@ -1,0 +1,25 @@
+Extract claims from the lines marked Sentence only; Before is context.
+
+[1] Section: Abstract
+Before: (start of section)
+Sentence: One of the proximate results of forest fragmentation, and a cause of continued microenvironmental change and exacerbation of ecological problems, is increased invasions by weedy plant species.
+
+[2] Section: Abstract
+Before: One such example is Alliaria petiolata (Brassicaceae), a serious pest threatening much of eastern North America.
+Sentence: Alliaria petiolata impedes mitigation of fragmentation and restoration efforts because it tends to outcompete and possibly extirpate much of the native understory species on localized scales.
+
+[3] Section: Abstract
+Before: Using an additive design, I transplanted S. canadensis at densities of 0, 1, 2, 3, 5, 7, 9, 11, 15, and 20 ramets/m^2 in 1997 and allowed them to interact with initial A. petiolata densities of 128 seedlings and 31 rosettes/m^2.
+Sentence: As of 2000, multivariate analyses of variance with repeated measures and simple analyses of variance indicated that initial S. canadensis densities of as little as 5 ramets/m^2 suppressed A. petiolata.
+
+[4] Section: Abstract
+Before: As of 2000, multivariate analyses of variance with repeated measures and simple analyses of variance indicated that initial S. canadensis densities of as little as 5 ramets/m^2 suppressed A. petiolata.
+Sentence: Initial S. canadensis densities of 9 and 11 ramets/m^2 resulted in the lowest numbers of late-spring seedlings, numbers and sizes of year 1 and 2 rosettes, numbers and gross areas of stem leaves, numbers of flowering individuals, number of flowers, number of fruits (siliques), and height at flowering.
+
+[5] Section: Abstract
+Before: Initial S. canadensis densities of 9 and 11 ramets/m^2 resulted in the lowest numbers of late-spring seedlings, numbers and sizes of year 1 and 2 rosettes, numbers and gross areas of stem leaves, numbers of flowering individuals, number of flowers, number of fruits (siliques), and height at flowering.
+Sentence: While it remains to be tested whether this will continue and if the reestablishment of S. canadensis will help reassemble forest ecosystems, the experiments indicated that transplanting S. canadensis was effective at mitigating the spread of A. petiolata.
+
+[6] Section: Introduction
+Before: (start of section)
+Sentence: One impact of habitat fragmentation is increasing the relative length of the edges that surround an interior forest.

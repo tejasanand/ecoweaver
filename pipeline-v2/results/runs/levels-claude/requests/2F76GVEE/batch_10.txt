@@ -1,0 +1,25 @@
+Extract claims from the lines marked Sentence only; Before is context.
+
+[1] Section: 5. Discussion
+Before: Vegetation surveys on abandoned cutover fens indicate that these sites are more likely to spontaneously re-vegetate than cutover bogs, particularly when drainage is blocked (doc:0a54ca99e7).
+Sentence: Thus, when planning peatland restoration it is important for managers to measure chemistry of the residual peat and choose an appropriate donor site to increase the likelihood of propagule survival, and reduce cost and effort on sites where application of donor material may not be required.
+
+[2] Section: 5. Discussion
+Before: The presence of many wetland species not characteristic of bogs following restoration has also be reported in previous studies (e.g. doc:56b6ed6324).
+Sentence: Although spontaneous revegetation can occur following peatland extraction, moss cover often remains low (doc:0a54ca99e7; doc:c2080f6c0c).
+
+[3] Section: 5. Discussion
+Before: Although spontaneous revegetation can occur following peatland extraction, moss cover often remains low (doc:0a54ca99e7; doc:c2080f6c0c).
+Sentence: Mosses are important components of many undisturbed peatlands, make a major contribution to peat accumulation (doc:0ad3af429c), and Sphagnum has been called a keynote genus for peatland restoration (doc:4fd9e9fcb1).
+
+[4] Section: 5. Discussion
+Before: Mosses are important components of many undisturbed peatlands, make a major contribution to peat accumulation (doc:0ad3af429c), and Sphagnum has been called a keynote genus for peatland restoration (doc:4fd9e9fcb1).
+Sentence: Because of the very different porosity and water retention of near surface Sphagnum moss, newly formed Sphagnum moss carpets on restored cutover peatlands and the residual cutover peat, establishment of a thick new Sphagnum moss layer appears critical to return hydrologic function to restored sites (doc:92c5521764; doc:2da24e06fb).
+
+[5] Section: 5. Discussion
+Before: However, it remains unclear how important this near-surface moss layer is for fen hydrology (doc:6b5ea1ead4).
+Sentence: On the other hand, the present study highlights the importance of vascular plants, particularly graminoid cover in this case, for carbon sequestration.
+
+[6] Section: 5. Discussion
+Before: On the other hand, the present study highlights the importance of vascular plants, particularly graminoid cover in this case, for carbon sequestration.
+Sentence: This has been reported elsewhere, with E. vaginatum often playing an important role in initial high rates of CO2 uptake following restoration (e.g. doc:bee0331822).

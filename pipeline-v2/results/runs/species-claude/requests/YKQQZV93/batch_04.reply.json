@@ -1,0 +1,310 @@
+{
+ "results": [
+  {
+   "n": 1,
+   "claims": [
+    {
+     "cause": {
+      "entity": "Alliaria petiolata",
+      "entity_type": "taxon",
+      "attribute": null,
+      "change": "introduced"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "Sanguinaria canadensis",
+      "entity_type": "taxon",
+      "attribute": null,
+      "change": "unchanged"
+     },
+     "negated": true,
+     "causal_language": "no_relationship",
+     "hedge": "seems to be",
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "claims": [
+    {
+     "cause": {
+      "entity": "light",
+      "entity_type": "environmental_variable",
+      "attribute": null,
+      "change": "increased"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "Sanguinaria canadensis",
+      "entity_type": "taxon",
+      "attribute": "asexual reproduction",
+      "change": "increased"
+     },
+     "negated": false,
+     "causal_language": "direct_causal",
+     "hedge": null,
+     "amount": null,
+     "levels": [],
+     "condition": "typical of fragmented forests and their edges",
+     "compared_to": null,
+     "source": "cited_work"
+    },
+    {
+     "cause": {
+      "entity": "light",
+      "entity_type": "environmental_variable",
+      "attribute": null,
+      "change": "increased"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "Sanguinaria canadensis",
+      "entity_type": "taxon",
+      "attribute": "leaf size",
+      "change": "increased"
+     },
+     "negated": false,
+     "causal_language": "direct_causal",
+     "hedge": null,
+     "amount": null,
+     "levels": [],
+     "condition": "typical of fragmented forests and their edges",
+     "compared_to": null,
+     "source": "cited_work"
+    },
+    {
+     "cause": {
+      "entity": "nutrients",
+      "entity_type": "environmental_variable",
+      "attribute": null,
+      "change": "increased"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "Sanguinaria canadensis",
+      "entity_type": "taxon",
+      "attribute": "asexual reproduction",
+      "change": "increased"
+     },
+     "negated": false,
+     "causal_language": "direct_causal",
+     "hedge": null,
+     "amount": null,
+     "levels": [],
+     "condition": "typical of fragmented forests and their edges",
+     "compared_to": null,
+     "source": "cited_work"
+    },
+    {
+     "cause": {
+      "entity": "nutrients",
+      "entity_type": "environmental_variable",
+      "attribute": null,
+      "change": "increased"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "Sanguinaria canadensis",
+      "entity_type": "taxon",
+      "attribute": "leaf size",
+      "change": "increased"
+     },
+     "negated": false,
+     "causal_language": "direct_causal",
+     "hedge": null,
+     "amount": null,
+     "levels": [],
+     "condition": "typical of fragmented forests and their edges",
+     "compared_to": null,
+     "source": "cited_work"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "claims": [
+    {
+     "cause": {
+      "entity": "fragmented areas",
+      "entity_type": "environmental_variable",
+      "attribute": null,
+      "change": "present"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "Sanguinaria canadensis",
+      "entity_type": "taxon",
+      "attribute": "seed production",
+      "change": "unchanged"
+     },
+     "negated": true,
+     "causal_language": "no_relationship",
+     "hedge": null,
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "cited_work"
+    },
+    {
+     "cause": {
+      "entity": "fragmented areas",
+      "entity_type": "environmental_variable",
+      "attribute": null,
+      "change": "present"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "Sanguinaria canadensis",
+      "entity_type": "taxon",
+      "attribute": "seed dispersal",
+      "change": "unchanged"
+     },
+     "negated": true,
+     "causal_language": "no_relationship",
+     "hedge": null,
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "cited_work"
+    },
+    {
+     "cause": {
+      "entity": "Sanguinaria canadensis",
+      "entity_type": "taxon",
+      "attribute": "viable seeds",
+      "change": "present"
+     },
+     "predicate": "contributes_to",
+     "effect": {
+      "entity": "seed bank",
+      "entity_type": "environmental_variable",
+      "attribute": null,
+      "change": "increased"
+     },
+     "negated": false,
+     "causal_language": "direct_causal",
+     "hedge": null,
+     "amount": "up to 500 viable seeds/ramet",
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "cited_work"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "claims": [
+    {
+     "cause": {
+      "entity": "Sanguinaria canadensis",
+      "entity_type": "taxon",
+      "attribute": "alkaloids",
+      "change": "present"
+     },
+     "predicate": "prevents",
+     "effect": {
+      "entity": "herbivores",
+      "entity_type": "composite_variable",
+      "attribute": null,
+      "change": "decreased"
+     },
+     "negated": false,
+     "causal_language": "direct_causal",
+     "hedge": null,
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "cited_work"
+    },
+    {
+     "cause": {
+      "entity": "Sanguinaria canadensis",
+      "entity_type": "taxon",
+      "attribute": "alkaloids",
+      "change": "present"
+     },
+     "predicate": "prevents",
+     "effect": {
+      "entity": "other plants",
+      "entity_type": "composite_variable",
+      "attribute": null,
+      "change": "decreased"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "possibly",
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "cited_work"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "claims": [
+    {
+     "cause": {
+      "entity": "Sanguinaria canadensis",
+      "entity_type": "taxon",
+      "attribute": null,
+      "change": "introduced"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "Alliaria petiolata",
+      "entity_type": "taxon",
+      "attribute": null,
+      "change": "decreased"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "could",
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "claims": [
+    {
+     "cause": {
+      "entity": "prevailing north and west winds",
+      "entity_type": "environmental_process",
+      "attribute": null,
+      "change": "occurred"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "woodlots",
+      "entity_type": "environmental_variable",
+      "attribute": "vulnerability",
+      "change": "increased"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "tend to",
+     "amount": null,
+     "levels": [],
+     "condition": "on north and west faces of woodlots in this part of Ontario",
+     "compared_to": null,
+     "source": "background"
+    }
+   ]
+  }
+ ]
+}

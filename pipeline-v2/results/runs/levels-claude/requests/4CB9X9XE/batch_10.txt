@@ -1,0 +1,21 @@
+Extract claims from the lines marked Sentence only; Before is context.
+
+[1] Section: Discussion
+Before: However, this seems to be insufficient to shelter rarer prairie species from targeted granivory, which in turn may hamper their persistence.
+Sentence: This observation is consistent with the demonstration of indirect consumer effects influencing shifts in invasive-native plant abundances in grasslands generally (Parker, doc:11312eb1d7; doc:be9c111d0c).
+
+[2] Section: Discussion
+Before: This observation is consistent with the demonstration of indirect consumer effects influencing shifts in invasive-native plant abundances in grasslands generally (Parker, doc:11312eb1d7; doc:be9c111d0c).
+Sentence: It also suggests that some prairie plants, already regionally rare, may be locked in an extinction debt that may be difficult to solve with seed additions alone, with little consumption detected on adults or seedlings (doc:2ac030c6f2) but intense granivory that suggest future recruitment difficulties (Bricker, doc:51002f9cc8).
+
+[3] Section: Discussion
+Before: It also suggests that some prairie plants, already regionally rare, may be locked in an extinction debt that may be difficult to solve with seed additions alone, with little consumption detected on adults or seedlings (doc:2ac030c6f2) but intense granivory that suggest future recruitment difficulties (Bricker, doc:51002f9cc8).
+Sentence: The occurrence of such so-called 'rodent plagues' (doc:01f0257239) thus presents a significant restoration challenge that may be difficult to manage, especially if rodents are native, regionally widespread, and have impacts difficult to observe (i.e. 'cryptic consumers' – doc:d308fb4948).
+
+[4] Section: Discussion
+Before: The occurrence of such so-called 'rodent plagues' (doc:01f0257239) thus presents a significant restoration challenge that may be difficult to manage, especially if rodents are native, regionally widespread, and have impacts difficult to observe (i.e. 'cryptic consumers' – doc:d308fb4948).
+Sentence: Some work suggests that maximizing the size of restored prairie areas may increase the odds of plants escaping detection by rodents during recruitment (doc:2ac030c6f2).
+
+[5] Section: Discussion
+Before: Some work suggests that maximizing the size of restored prairie areas may increase the odds of plants escaping detection by rodents during recruitment (doc:2ac030c6f2).
+Sentence: It may also be important to consider restoring habitat features that favor rodent predators such as raptors and small mammalian carnivores such as badgers (Taxidea taxus), although these species tend to be even rarer and more at-risk in grasslands than the plants they may indirectly protect (e.g. doc:c2df60fed2; doc:d196dfa390).

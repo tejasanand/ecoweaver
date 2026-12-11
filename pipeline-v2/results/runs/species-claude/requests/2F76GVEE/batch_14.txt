@@ -1,0 +1,37 @@
+Species named in this paper. When an entity is one of these species, write its full name as listed:
+- Salix pedicellaris (also written S. pedicellaris)
+- Polytrichum strictum (also written P. strictum)
+- Pohlia nutans (also written P. nutans)
+- Carex aquatilis (also written C. aquatilis)
+- Sphagnum angustifolium (also written S. angustifolium)
+- Lophozia ventricosa (also written L. ventricosa)
+- Carex canescens (also written C. canescens)
+- Eriophorum vaginatum (also written E. vaginatum)
+- Picea mariana
+- Oxycoccus microcarpus
+
+Extract claims from the lines marked Sentence only; Before is context.
+
+[1] Section: 5. Discussion
+Before: More data on GHG fluxes from restored areas with very shallow water tables are needed to evaluate whether an upper water table limit should be considered to minimize CH4 emissions and enhance GHG sinks.
+Sentence: Finally, although peatland restoration provides an opportunity for possible GHG mitigation (e.g. doc:6c3836df96), this is only one function of peatland ecosystems and restoration decisions should also consider other peatland ecosystem services such as hydrologic regulation and habitat provision.
+
+[2] Section: 6. Conclusions
+Before: (start of section)
+Sentence: Application of methods outlined in the North American Restoration Guide (doc:b23f5b81f9) to a cutover peatland in the Western Boreal Plain Ecozone in Alberta, Canada resulted in a switch from a large growing season CO2 source on unrestored plots to a growing season CO2 sink 3 yr following restoration.
+
+[3] Section: 6. Conclusions
+Before: Application of methods outlined in the North American Restoration Guide (doc:b23f5b81f9) to a cutover peatland in the Western Boreal Plain Ecozone in Alberta, Canada resulted in a switch from a large growing season CO2 source on unrestored plots to a growing season CO2 sink 3 yr following restoration.
+Sentence: Restoration also resulted in a shift from a small CH4 sink to a CH4 source of 3.7 g CH4 C m−^2 over the growing season.
+
+[4] Section: 6. Conclusions
+Before: Restoration also resulted in a shift from a small CH4 sink to a CH4 source of 3.7 g CH4 C m−^2 over the growing season.
+Sentence: Plant cover increased post restoration with mean moss and vascular cover of restored plots of 27% and 57%, respectively.
+
+[5] Section: 6. Conclusions
+Before: These results suggest that, despite the dry climate of the Western Boreal Plain, restoration methods developed in eastern Canada can be applied in this region.
+Sentence: Water table position on the restored peatland was well correlated to both CO2 and CH4 flux.
+
+[6] Section: 6. Conclusions
+Before: Water table position on the restored peatland was well correlated to both CO2 and CH4 flux.
+Sentence: Graminoid cover was positively correlated to water table resulting in wetter sites having higher graminoid cover while often also having higher vascular plant and total plant cover in general, and thus higher rates of net CO2 uptake.

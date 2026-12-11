@@ -1,0 +1,25 @@
+Extract claims from the lines marked Sentence only; Before is context.
+
+[1] Section: 5. Discussion
+Before: Based on measurements at the same Quebec site 10 yr after restoration, Strack and Zuback (doc:7a541d4ee5) determined that the site was annually a source of 102 g CO2 –C m^-2 and 0.8 g CH4 –C m^-2, likely due to the dry conditions during the study period.
+Sentence: This illustrates the sensitivity of greenhouse gas flux estimates to the weather during the study period (e.g. doc:924dbf9be2; doc:3f69acdfe4) indicating the importance of long-term studies to determine robust estimates of peatland carbon balance.
+
+[2] Section: 5. Discussion
+Before: Donor material for this site was collected from an ombrotrophic bog, which in this region would be dominated by black spruce (Picea mariana), ericaceous shrubs (e.g. Ledum groenlandicum, Chamadaphne calyculata, Vaccinium vitis-idaea), small herbs (Rubus chamaemorus, Smilacina trifolia) and Sphagnum moss (Sphagnum fuscum, Sphagnum angustifolium, Sphagnum magellanicum) (e.g. doc:27279b3759; doc:b1378fbceb; Xu, unpublished data).
+Sentence: Aside from P. strictum, a small amount of S. angustifolium and Oxycoccus microcarpus, the majority of the plants on site likely spontaneously colonized the restored area following rewetting.
+
+[3] Section: 5. Discussion
+Before: Aside from P. strictum, a small amount of S. angustifolium and Oxycoccus microcarpus, the majority of the plants on site likely spontaneously colonized the restored area following rewetting.
+Sentence: This probably occurred due to the peat chemistry on the site that has pH in surface water and shallow subsurface water of 6.71 and 5.39.
+
+[4] Section: 5. Discussion
+Before: This probably occurred due to the peat chemistry on the site that has pH in surface water and shallow subsurface water of 6.71 and 5.39.
+Sentence: This pH is higher than would be found in ombrotrophic conditions (bog pH 3.9-4.0, doc:6d67deea9d) and may indicate more minerotrophic or fen-like conditions on site.
+
+[5] Section: 5. Discussion
+Before: This pH is higher than would be found in ombrotrophic conditions (bog pH 3.9-4.0, doc:6d67deea9d) and may indicate more minerotrophic or fen-like conditions on site.
+Sentence: This often occurs for cutover peatlands if a large portion of the Sphagnum peat layer is removed resulting in extraction down to former fen peat (doc:0a54ca99e7; doc:39b2798a4d).
+
+[6] Section: 5. Discussion
+Before: This often occurs for cutover peatlands if a large portion of the Sphagnum peat layer is removed resulting in extraction down to former fen peat (doc:0a54ca99e7; doc:39b2798a4d).
+Sentence: Vegetation surveys on abandoned cutover fens indicate that these sites are more likely to spontaneously re-vegetate than cutover bogs, particularly when drainage is blocked (doc:0a54ca99e7).

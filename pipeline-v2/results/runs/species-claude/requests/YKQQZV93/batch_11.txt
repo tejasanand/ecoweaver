@@ -1,0 +1,30 @@
+Species named in this paper. When an entity is one of these species, write its full name as listed:
+- Alliaria petiolata (also written A. petiolata)
+- Sanguinaria canadensis (also written S. canadensis)
+- Claytonia virginica
+
+Extract claims from the lines marked Sentence only; Before is context.
+
+[1] Section: Discussion
+Before: However, the scope of my experiment already was labor intensive and complex; hence, this hypothetical experiment may be too unwieldy.
+Sentence: My study has determined that some densities of S. canadensis were indeed successful at halting the dominance of A. petiolata in early to late spring, and S. canadensis established itself to begin ecological restoration.
+
+[2] Section: Discussion
+Before: My study has determined that some densities of S. canadensis were indeed successful at halting the dominance of A. petiolata in early to late spring, and S. canadensis established itself to begin ecological restoration.
+Sentence: This success may provide opportunity for other native species to reestablish from nearby propagules sources and increase the impact of ecological restoration, but thus remains to be tested explicitly.
+
+[3] Section: Discussion
+Before: This success may provide opportunity for other native species to reestablish from nearby propagules sources and increase the impact of ecological restoration, but thus remains to be tested explicitly.
+Sentence: In my study, there is no evidence yet of regeneration of other native species from the existing propagules.
+
+[4] Section: Discussion
+Before: In my study, there is no evidence yet of regeneration of other native species from the existing propagules.
+Sentence: By 2000, I had not detected any increase in other native species or other exotics in any treatments; the data were not reported because of the lack of any large numbers of individuals and the subsequent lack of any trends.
+
+[5] Section: Discussion
+Before: By 2000, I had not detected any increase in other native species or other exotics in any treatments; the data were not reported because of the lack of any large numbers of individuals and the subsequent lack of any trends.
+Sentence: The absence of any significant reestablishment of other natives may be explained by their inability to compete with the still high densities of A. petiolata, the generally higher densities of S. canadensis, a lack of seed bank or immigration sources, and an ecosystem that cannot support their natural regeneration, especially in terms of the mycorrhizal and decomposition communities (doc:dbd31d39f8; doc:bb929d4374; doc:8a5d0ffdcc; doc:c70e194cff; doc:9c72930ecd).
+
+[6] Section: Discussion
+Before: The absence of any significant reestablishment of other natives may be explained by their inability to compete with the still high densities of A. petiolata, the generally higher densities of S. canadensis, a lack of seed bank or immigration sources, and an ecosystem that cannot support their natural regeneration, especially in terms of the mycorrhizal and decomposition communities (doc:dbd31d39f8; doc:bb929d4374; doc:8a5d0ffdcc; doc:c70e194cff; doc:9c72930ecd).
+Sentence: Of course, it may be a simple case if being too early in ecological restoration to expect and detect any changes for species other than the transplanted S. canadensis.

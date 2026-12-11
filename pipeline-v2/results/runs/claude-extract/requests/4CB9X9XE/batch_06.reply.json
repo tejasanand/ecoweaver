@@ -1,0 +1,44 @@
+{"results": [
+{"n": 1, "claims": [
+ {"cause": {"entity": "exclosures", "entity_type": "management_intervention", "attribute": null, "change": "present"},
+  "predicate": "causes",
+  "effect": {"entity": "oldfield plants", "entity_type": "composite_variable", "attribute": "recruitment", "change": "unchanged"},
+  "negated": true, "causal_language": "no_relationship", "hedge": null, "amount": null, "condition": null, "compared_to": "outside the exclosures", "source": "this_study"}]},
+{"n": 2, "claims": [
+ {"cause": {"entity": "cages", "entity_type": "management_intervention", "attribute": null, "change": "absent"},
+  "predicate": "causes",
+  "effect": {"entity": "planted prairie species", "entity_type": "composite_variable", "attribute": "richness", "change": "decreased"},
+  "negated": false, "causal_language": "direct_causal", "hedge": null, "amount": null, "condition": "in seeded plots that were experimentally defoliated with mowing", "compared_to": "the same treatment in the cages", "source": "this_study"},
+ {"cause": {"entity": "mowing", "entity_type": "management_intervention", "attribute": null, "change": "occurred"},
+  "predicate": "associated_with",
+  "effect": {"entity": "planted prairie species", "entity_type": "composite_variable", "attribute": "richness", "change": "decreased"},
+  "negated": false, "causal_language": "associational", "hedge": null, "amount": null, "condition": "outside the cages, in seeded plots", "compared_to": null, "source": "this_study"},
+ {"cause": {"entity": "mowing", "entity_type": "management_intervention", "attribute": null, "change": "occurred"},
+  "predicate": "causes",
+  "effect": {"entity": "small mammals", "entity_type": "composite_variable", "attribute": "detection of native seed", "change": "increased"},
+  "negated": false, "causal_language": "uncertain_causal", "hedge": "suggesting", "amount": null, "condition": "outside the cages", "compared_to": null, "source": "this_study"}]},
+{"n": 3, "claims": []},
+{"n": 4, "claims": [
+ {"cause": {"entity": "non-native plants", "entity_type": "composite_variable", "attribute": "prevalence", "change": null},
+  "predicate": "causes",
+  "effect": {"entity": "native consumers", "entity_type": "composite_variable", "attribute": "reliance on non-native plants", "change": "increased"},
+  "negated": false, "causal_language": "uncertain_causal", "hedge": "can", "amount": null, "condition": "regionally", "compared_to": null, "source": "cited_work"},
+ {"cause": {"entity": "resident species", "entity_type": "composite_variable", "attribute": "generalist and opportunistic feeding", "change": "present"},
+  "predicate": "causes",
+  "effect": {"entity": "consumers", "entity_type": "composite_variable", "attribute": "preferences", "change": "absent"},
+  "negated": false, "causal_language": "uncertain_causal", "hedge": "can", "amount": null, "condition": null, "compared_to": null, "source": "cited_work"}]},
+{"n": 5, "claims": [
+ {"cause": {"entity": "seed", "entity_type": "environmental_variable", "attribute": "output", "change": "increased"},
+  "predicate": "associated_with",
+  "effect": {"entity": "native consumers", "entity_type": "composite_variable", "attribute": "preferences for planted native prairie species", "change": "present"},
+  "negated": false, "causal_language": "associational", "hedge": null, "amount": "peak", "condition": null, "compared_to": null, "source": "this_study"}]},
+{"n": 6, "claims": [
+ {"cause": {"entity": "seed", "entity_type": "environmental_variable", "attribute": "availability", "change": null},
+  "predicate": "causes",
+  "effect": {"entity": "seeds", "entity_type": "composite_variable", "attribute": "consumption", "change": null},
+  "negated": false, "causal_language": "uncertain_causal", "hedge": "suggesting; could", "amount": null, "condition": "in this system", "compared_to": "changes in consumer preference by season", "source": "this_study"},
+ {"cause": {"entity": "food limitation", "entity_type": "environmental_variable", "attribute": null, "change": "present"},
+  "predicate": "causes",
+  "effect": {"entity": "seeds", "entity_type": "composite_variable", "attribute": "consumption", "change": "decreased"},
+  "negated": false, "causal_language": "uncertain_causal", "hedge": "appears", "amount": null, "condition": "in late fall", "compared_to": null, "source": "this_study"}]}
+]}

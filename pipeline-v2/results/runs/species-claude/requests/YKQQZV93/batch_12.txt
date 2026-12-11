@@ -1,0 +1,26 @@
+Species named in this paper. When an entity is one of these species, write its full name as listed:
+- Alliaria petiolata (also written A. petiolata)
+- Sanguinaria canadensis (also written S. canadensis)
+- Claytonia virginica
+
+Extract claims from the lines marked Sentence only; Before is context.
+
+[1] Section: Discussion
+Before: The transplanting in my study required about 8 hours for 40 m^2 of plots, but this was because I positioned the ramets in a consistent geometric pattern; it would take much less time with a team of volunteers who need only approximate spacing and densities to reduce intraspecific competition.
+Sentence: This is a proximate and local-scale solution that addresses immediate threats of exotic species and a lack of native species for ecological restoration.
+
+[2] Section: Discussion
+Before: This is a proximate and local-scale solution that addresses immediate threats of exotic species and a lack of native species for ecological restoration.
+Sentence: Longer-term, if many locales adopt the planting of species like S. canadensis, it may help establish local barriers that mitigate the spread of A. petiolata.
+
+[3] Section: Discussion
+Before: Ultimately, there may be opportunity to test whether this mitigation occurs and whether there is creation of a possible nurse layer of an understory species.
+Sentence: If so, a forest edge ecosystem may redevelop one that is less hostile to native species, including the shrubs and trees that will give it a more impermeable structure.
+
+[4] Section: Discussion
+Before: If so, a forest edge ecosystem may redevelop one that is less hostile to native species, including the shrubs and trees that will give it a more impermeable structure.
+Sentence: If S. canadensis ultimately can be demonstrated to encourage regeneration of other native species and create nodes producing emigrants able to colonize other areas, then restoration, like invasion, may self-organize and become passive in that sense.
+
+[5] Section: Discussion
+Before: A second question is whether S. canadensis or any returning native species will begin to experience densitydependent herbivory or long-term problems related to fragmentation impacts on ant dispersal of its seeds (doc:935b93712f; doc:e79032a6ad; doc:fa6888e013).
+Sentence: Though it remains to be determined whether the necessary ecosystem functions will return and how much active restoration will be needed (doc:c02aef3342; doc:3332cf6f4e; doc:01af9bebc6; doc:16fcb3e23b; doc:d447dcfc98), if there are simultaneous larger-scale efforts to conserve interior forest ecosystems and reduce fragmentation, then the rate of active and passive restoration of forest edges eventually will be able to catch up and overtake the rate of damage.

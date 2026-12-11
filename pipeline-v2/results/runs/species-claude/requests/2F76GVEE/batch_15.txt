@@ -1,0 +1,25 @@
+Species named in this paper. When an entity is one of these species, write its full name as listed:
+- Salix pedicellaris (also written S. pedicellaris)
+- Polytrichum strictum (also written P. strictum)
+- Pohlia nutans (also written P. nutans)
+- Carex aquatilis (also written C. aquatilis)
+- Sphagnum angustifolium (also written S. angustifolium)
+- Lophozia ventricosa (also written L. ventricosa)
+- Carex canescens (also written C. canescens)
+- Eriophorum vaginatum (also written E. vaginatum)
+- Picea mariana
+- Oxycoccus microcarpus
+
+Extract claims from the lines marked Sentence only; Before is context.
+
+[1] Section: 6. Conclusions
+Before: Graminoid cover was positively correlated to water table resulting in wetter sites having higher graminoid cover while often also having higher vascular plant and total plant cover in general, and thus higher rates of net CO2 uptake.
+Sentence: On the other hand, some of the wettest plots were also very large sources of CH4.
+
+[2] Section: 6. Conclusions
+Before: On the other hand, some of the wettest plots were also very large sources of CH4.
+Sentence: Thus, care should be taken to avoid very dry microsites following restoration in order to maximize GHG emission reduction.
+
+[3] Section: 6. Conclusions
+Before: Thus, care should be taken to avoid very dry microsites following restoration in order to maximize GHG emission reduction.
+Sentence: Although wet sites will likely accumulate more carbon, there is potential for large CH4 efflux.

@@ -1,0 +1,143 @@
+{
+ "results": [
+  {
+   "n": 1,
+   "claims": [
+    {
+     "cause": {
+      "entity": "indirect consumer effects",
+      "entity_type": "environmental_process",
+      "attribute": null,
+      "change": "occurred"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "invasive-native plants",
+      "entity_type": "composite_variable",
+      "attribute": "abundances",
+      "change": null
+     },
+     "negated": false,
+     "causal_language": "direct_causal",
+     "hedge": null,
+     "amount": null,
+     "levels": [],
+     "condition": "in grasslands",
+     "compared_to": null,
+     "source": "cited_work"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "claims": [
+    {
+     "cause": {
+      "entity": "granivory",
+      "entity_type": "environmental_process",
+      "attribute": null,
+      "change": "occurred"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "prairie plants",
+      "entity_type": "composite_variable",
+      "attribute": "recruitment",
+      "change": "decreased"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "suggest",
+     "amount": "intense",
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "cited_work"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "claims": []
+  },
+  {
+   "n": 4,
+   "claims": [
+    {
+     "cause": {
+      "entity": "restored prairie areas",
+      "entity_type": "environmental_variable",
+      "attribute": "size",
+      "change": "increased"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "plants",
+      "entity_type": "composite_variable",
+      "attribute": "odds of escaping detection by rodents",
+      "change": "increased"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "suggests; may",
+     "amount": null,
+     "levels": [],
+     "condition": "during recruitment",
+     "compared_to": null,
+     "source": "cited_work"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "claims": [
+    {
+     "cause": {
+      "entity": "restoring habitat features",
+      "entity_type": "management_intervention",
+      "attribute": null,
+      "change": "occurred"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "rodent predators",
+      "entity_type": "composite_variable",
+      "attribute": null,
+      "change": "increased"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "may also be important to consider",
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    },
+    {
+     "cause": {
+      "entity": "rodent predators",
+      "entity_type": "composite_variable",
+      "attribute": null,
+      "change": "present"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "plants",
+      "entity_type": "composite_variable",
+      "attribute": null,
+      "change": null
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "may",
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "cited_work"
+    }
+   ]
+  }
+ ]
+}

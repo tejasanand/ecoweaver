@@ -1,0 +1,41 @@
+Species named in this paper. When an entity is one of these species, write its full name as listed:
+- Zapus hudsonius (also written Z. hudsonius)
+- Conyza canadensis (also written C. canadensis)
+- Myodes gapperi (also written M. gapperi)
+- Sorex cinereus (also written S. cinereus)
+- Blarina brevicauda (also written B. brevicauda)
+- Mustela erminea (also written M. erminea)
+- Helianthus divaricatus (also written H. divaricatus)
+- Rudbeckia hirta (also written R. hirta)
+- Elymus canadensis (also written E. canadensis)
+- Bromus kalmii (also written B. kalmii)
+- Andropogon gerardii (also written A. gerardii)
+- Lespedeza capitata (also written L. capitata)
+- Mustela ermine (also written M. ermine)
+- Acer saccarhum (also written A. saccarhum)
+
+Extract claims from the lines marked Sentence only; Before is context.
+
+[1] Section: ESTIMATING RODENT POPULATION SIZE BY SEASON
+Before: Fifty Sherman Live Traps (5 × 7 × 27 cm) were spaced along five 150 m parallel transects that ran from the surrounding invaded area into the planted prairie – 5 traps were in the unplanted area (each 5 m from the planted prairie boundary) and 45 in the prairie.
+Sentence: Trapping numbers did not significantly vary by location of the 50 traps, and we routinely recaptured animals in one or the other of the two habitat types, suggesting they were moving back and forth between the two areas (S. Schneider, unpublished data).
+
+[2] Section: ESTIMATING RODENT POPULATION SIZE BY SEASON
+Before: Small mammals were sexed, weighed, and numeric ear tags were placed on the most commonly trapped species (Peromyscus maniculatus, Zapus hudsonius - see Table 1) in case of recapture.
+Sentence: Myodes gapperi, Sorex cinereus, Blarina brevicauda, and Mustela erminea were also trapped; the latter presumably entering the traps to predate on captured rodents (two, two, one, and nine captures over the 12 months, respectively – Table 1).
+
+[3] Section: CAFETERIA TRIALS, EXCLOSURES, AND FEEDING TRIALS
+Before: The DNA data indicated that rodents were primarily consuming planted prairie species in 2 months – August and September; diet in the remaining 10 months consisted of mostly non-targeted oldfield species occurring in the prairie and in surrounding areas (see Results below).
+Sentence: This suggested several possibilities: (i) the rodents prefer non-targeted plants but these are unavailable in these 2 months, (ii) the rodents target that most abundant species, and that native prairie seed is the most abundant at this time, or (iii) the rodents prefer native seed, and it is only available in August-September.
+
+[4] Section: Exclosures
+Before: Mowing occurred to ground level in March 2012, with all material raked and carried off-site.
+Sentence: Plant cover can be critical for rodent feeding behaviour, with open areas potentially magnifying removal because seeds are easier to detect or suppressing removal because of predator concerns (doc:2ac030c6f2).
+
+[5] Section: Results
+Before: (start of section)
+Sentence: We detected pronounced seasonal diet trends with the monthly DNA sampling, with non-targeted oldfield species constituting most of the diet annually except in late summer when rodents preferentially consumed subsets of native prairie plants presumably as seed ( F4,11 = 17.2 , P < 0.0001).
+
+[6] Section: Results
+Before: Recaptured animals averaged 2.91 individuals per month (SE = 0.54), and this did not vary seasonally (Wilcoxon test, P = 0.443).
+Sentence: Nine M. erminea were captured in the latter months of the year (December 2011 and doc:9ac7947d91), and were correlated with a sixfold reduction of deer mouse population size during August and September 2012 (Table 1).

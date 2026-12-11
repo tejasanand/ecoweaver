@@ -1,0 +1,332 @@
+{
+ "results": [
+  {
+   "n": 1,
+   "claims": [
+    {
+     "cause": {
+      "entity": "Sanguinaria canadensis",
+      "entity_type": "taxon",
+      "attribute": "densities",
+      "change": "introduced"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "Alliaria petiolata",
+      "entity_type": "taxon",
+      "attribute": "dominance",
+      "change": "decreased"
+     },
+     "negated": false,
+     "causal_language": "direct_causal",
+     "hedge": null,
+     "amount": "some densities",
+     "levels": [],
+     "condition": "in early to late spring",
+     "compared_to": null,
+     "source": "this_study"
+    },
+    {
+     "cause": {
+      "entity": "Sanguinaria canadensis",
+      "entity_type": "taxon",
+      "attribute": "establishment",
+      "change": "occurred"
+     },
+     "predicate": "enables",
+     "effect": {
+      "entity": "ecological restoration",
+      "entity_type": "environmental_process",
+      "attribute": null,
+      "change": "occurred"
+     },
+     "negated": false,
+     "causal_language": "direct_causal",
+     "hedge": null,
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "claims": [
+    {
+     "cause": {
+      "entity": "Sanguinaria canadensis",
+      "entity_type": "taxon",
+      "attribute": "success",
+      "change": "occurred"
+     },
+     "predicate": "enables",
+     "effect": {
+      "entity": "other native species",
+      "entity_type": "composite_variable",
+      "attribute": "reestablishment",
+      "change": "increased"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "may; remains to be tested explicitly",
+     "amount": null,
+     "levels": [],
+     "condition": "from nearby propagules sources",
+     "compared_to": null,
+     "source": "this_study"
+    },
+    {
+     "cause": {
+      "entity": "other native species",
+      "entity_type": "composite_variable",
+      "attribute": "reestablishment",
+      "change": "increased"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "ecological restoration",
+      "entity_type": "environmental_process",
+      "attribute": "impact",
+      "change": "increased"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "may; remains to be tested explicitly",
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "claims": []
+  },
+  {
+   "n": 4,
+   "claims": [
+    {
+     "cause": {
+      "entity": "treatments",
+      "entity_type": "management_intervention",
+      "attribute": null,
+      "change": "occurred"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "other native species",
+      "entity_type": "composite_variable",
+      "attribute": null,
+      "change": "unchanged"
+     },
+     "negated": true,
+     "causal_language": "no_relationship",
+     "hedge": null,
+     "amount": null,
+     "levels": [],
+     "condition": "by 2000",
+     "compared_to": null,
+     "source": "this_study"
+    },
+    {
+     "cause": {
+      "entity": "treatments",
+      "entity_type": "management_intervention",
+      "attribute": null,
+      "change": "occurred"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "other exotics",
+      "entity_type": "composite_variable",
+      "attribute": null,
+      "change": "unchanged"
+     },
+     "negated": true,
+     "causal_language": "no_relationship",
+     "hedge": null,
+     "amount": null,
+     "levels": [],
+     "condition": "by 2000",
+     "compared_to": null,
+     "source": "this_study"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "claims": [
+    {
+     "cause": {
+      "entity": "Alliaria petiolata",
+      "entity_type": "taxon",
+      "attribute": "densities",
+      "change": "present"
+     },
+     "predicate": "contributes_to",
+     "effect": {
+      "entity": "other natives",
+      "entity_type": "composite_variable",
+      "attribute": "reestablishment",
+      "change": "absent"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "may be explained by",
+     "amount": "still high",
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    },
+    {
+     "cause": {
+      "entity": "Sanguinaria canadensis",
+      "entity_type": "taxon",
+      "attribute": "densities",
+      "change": "present"
+     },
+     "predicate": "contributes_to",
+     "effect": {
+      "entity": "other natives",
+      "entity_type": "composite_variable",
+      "attribute": "reestablishment",
+      "change": "absent"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "may be explained by",
+     "amount": "generally higher",
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    },
+    {
+     "cause": {
+      "entity": "seed bank",
+      "entity_type": "environmental_variable",
+      "attribute": null,
+      "change": "absent"
+     },
+     "predicate": "contributes_to",
+     "effect": {
+      "entity": "other natives",
+      "entity_type": "composite_variable",
+      "attribute": "reestablishment",
+      "change": "absent"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "may be explained by",
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    },
+    {
+     "cause": {
+      "entity": "immigration sources",
+      "entity_type": "environmental_variable",
+      "attribute": null,
+      "change": "absent"
+     },
+     "predicate": "contributes_to",
+     "effect": {
+      "entity": "other natives",
+      "entity_type": "composite_variable",
+      "attribute": "reestablishment",
+      "change": "absent"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "may be explained by",
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    },
+    {
+     "cause": {
+      "entity": "mycorrhizal communities",
+      "entity_type": "composite_variable",
+      "attribute": null,
+      "change": null
+     },
+     "predicate": "contributes_to",
+     "effect": {
+      "entity": "other natives",
+      "entity_type": "composite_variable",
+      "attribute": "reestablishment",
+      "change": "absent"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "may be explained by",
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    },
+    {
+     "cause": {
+      "entity": "decomposition communities",
+      "entity_type": "composite_variable",
+      "attribute": null,
+      "change": null
+     },
+     "predicate": "contributes_to",
+     "effect": {
+      "entity": "other natives",
+      "entity_type": "composite_variable",
+      "attribute": "reestablishment",
+      "change": "absent"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "may be explained by",
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "claims": [
+    {
+     "cause": {
+      "entity": "ecological restoration",
+      "entity_type": "environmental_process",
+      "attribute": null,
+      "change": "occurred"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "species other than the transplanted Sanguinaria canadensis",
+      "entity_type": "composite_variable",
+      "attribute": null,
+      "change": "unchanged"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "may",
+     "amount": "too early",
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    }
+   ]
+  }
+ ]
+}
