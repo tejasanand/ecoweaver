@@ -1,0 +1,41 @@
+Species named in this paper. When an entity is one of these species, write its full name as listed:
+- Zapus hudsonius (also written Z. hudsonius)
+- Conyza canadensis (also written C. canadensis)
+- Myodes gapperi (also written M. gapperi)
+- Sorex cinereus (also written S. cinereus)
+- Blarina brevicauda (also written B. brevicauda)
+- Mustela erminea (also written M. erminea)
+- Helianthus divaricatus (also written H. divaricatus)
+- Rudbeckia hirta (also written R. hirta)
+- Elymus canadensis (also written E. canadensis)
+- Bromus kalmii (also written B. kalmii)
+- Andropogon gerardii (also written A. gerardii)
+- Lespedeza capitata (also written L. capitata)
+- Mustela ermine (also written M. ermine)
+- Acer saccarhum (also written A. saccarhum)
+
+Extract claims from the lines marked Sentence only; Before is context.
+
+[1] Section: Discussion
+Before: Rodent densities subsequently dropped by 54% in the next month, despite peak seed production by preferred native species, and remained in decline for the rest of the year.
+Sentence: There could also be a predatory influence of weasels, which were trapped in highest numbers in late summer.
+
+[2] Section: Discussion
+Before: There could also be a predatory influence of weasels, which were trapped in highest numbers in late summer.
+Sentence: Weasels can have rapid and sizeable impacts on grassland rodent populations (doc:7b339c71db), although the reduced rodent population size was not associated with changes in the magnitude of seed removal from the cafeteria trials.
+
+[3] Section: Discussion
+Before: This accidental observation of weasel predation does raise an important consideration for grassland restoration – the emphasis tends to be on plants species with an assumed 'build it and they will come' model for associated insects, herbivores and predators.
+Sentence: As our work suggests, not all of these groups may re-appear in similar abundance or at similar times, with the potential for strong and unanticipated effects such as selective rodent granivory.
+
+[4] Section: Discussion
+Before: As our work suggests, not all of these groups may re-appear in similar abundance or at similar times, with the potential for strong and unanticipated effects such as selective rodent granivory.
+Sentence: Our most striking finding, deriving largely from the DNA data, was the strong seasonal switching of plant consumption between planted vs. oldfield plants, and its implications for how consumer–producer interactions shape restoration outcomes in our system.
+
+[5] Section: Discussion
+Before: Our most striking finding, deriving largely from the DNA data, was the strong seasonal switching of plant consumption between planted vs. oldfield plants, and its implications for how consumer–producer interactions shape restoration outcomes in our system.
+Sentence: The consumption of non-targeted oldfield species appears sufficient to maintain rodent populations at high levels (doc:a492098da8).
+
+[6] Section: Discussion
+Before: The consumption of non-targeted oldfield species appears sufficient to maintain rodent populations at high levels (doc:a492098da8).
+Sentence: However, this seems to be insufficient to shelter rarer prairie species from targeted granivory, which in turn may hamper their persistence.

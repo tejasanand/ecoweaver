@@ -1,0 +1,425 @@
+{
+ "results": [
+  {
+   "n": 1,
+   "claims": [
+    {
+     "cause": {
+      "entity": "peatland rewetting",
+      "entity_type": "management_intervention",
+      "attribute": null,
+      "change": "occurred"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "carbon",
+      "entity_type": "environmental_variable",
+      "attribute": "losses",
+      "change": "decreased"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "suggests",
+     "amount": null,
+     "levels": [],
+     "condition": "to the atmosphere",
+     "compared_to": null,
+     "source": "cited_work"
+    },
+    {
+     "cause": {
+      "entity": "peatland rewetting",
+      "entity_type": "management_intervention",
+      "attribute": null,
+      "change": "occurred"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "greenhouse gas",
+      "entity_type": "environmental_variable",
+      "attribute": "losses",
+      "change": "decreased"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "suggests",
+     "amount": null,
+     "levels": [],
+     "condition": "to the atmosphere",
+     "compared_to": null,
+     "source": "cited_work"
+    },
+    {
+     "cause": {
+      "entity": "peatland rewetting",
+      "entity_type": "management_intervention",
+      "attribute": null,
+      "change": "occurred"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "carbon sinks",
+      "entity_type": "environmental_process",
+      "attribute": null,
+      "change": "present"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "may",
+     "amount": null,
+     "levels": [],
+     "condition": "over time",
+     "compared_to": null,
+     "source": "cited_work"
+    },
+    {
+     "cause": {
+      "entity": "restoration",
+      "entity_type": "management_intervention",
+      "attribute": null,
+      "change": "occurred"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "carbon",
+      "entity_type": "environmental_variable",
+      "attribute": "losses",
+      "change": "decreased"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "suggests",
+     "amount": null,
+     "levels": [],
+     "condition": "to the atmosphere",
+     "compared_to": null,
+     "source": "cited_work"
+    },
+    {
+     "cause": {
+      "entity": "restoration",
+      "entity_type": "management_intervention",
+      "attribute": null,
+      "change": "occurred"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "greenhouse gas",
+      "entity_type": "environmental_variable",
+      "attribute": "losses",
+      "change": "decreased"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "suggests",
+     "amount": null,
+     "levels": [],
+     "condition": "to the atmosphere",
+     "compared_to": null,
+     "source": "cited_work"
+    },
+    {
+     "cause": {
+      "entity": "restoration",
+      "entity_type": "management_intervention",
+      "attribute": null,
+      "change": "occurred"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "carbon sinks",
+      "entity_type": "environmental_process",
+      "attribute": null,
+      "change": "present"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "may",
+     "amount": null,
+     "levels": [],
+     "condition": "over time",
+     "compared_to": null,
+     "source": "cited_work"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "claims": [
+    {
+     "cause": {
+      "entity": "rewetting",
+      "entity_type": "management_intervention",
+      "attribute": null,
+      "change": "occurred"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "CH4",
+      "entity_type": "environmental_variable",
+      "attribute": "flux",
+      "change": "increased"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "can",
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "cited_work"
+    },
+    {
+     "cause": {
+      "entity": "aerenchymatous species",
+      "entity_type": "composite_variable",
+      "attribute": "colonization",
+      "change": "occurred"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "CH4",
+      "entity_type": "environmental_variable",
+      "attribute": "flux",
+      "change": "increased"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "can",
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "cited_work"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "claims": [
+    {
+     "cause": {
+      "entity": "restoration",
+      "entity_type": "management_intervention",
+      "attribute": null,
+      "change": "occurred"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "CO2",
+      "entity_type": "environmental_variable",
+      "attribute": "net flux",
+      "change": "decreased"
+     },
+     "negated": false,
+     "causal_language": "direct_causal",
+     "hedge": null,
+     "amount": null,
+     "levels": [],
+     "condition": "growing season",
+     "compared_to": "unrestored site",
+     "source": "this_study"
+    },
+    {
+     "cause": {
+      "entity": "restoration",
+      "entity_type": "management_intervention",
+      "attribute": null,
+      "change": "occurred"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "CH4",
+      "entity_type": "environmental_variable",
+      "attribute": "net flux",
+      "change": "increased"
+     },
+     "negated": false,
+     "causal_language": "direct_causal",
+     "hedge": null,
+     "amount": null,
+     "levels": [],
+     "condition": "growing season",
+     "compared_to": "unrestored site",
+     "source": "this_study"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "claims": [
+    {
+     "cause": {
+      "entity": "wetness",
+      "entity_type": "environmental_variable",
+      "attribute": null,
+      "change": null
+     },
+     "predicate": "associated_with",
+     "effect": {
+      "entity": "vascular plants",
+      "entity_type": "composite_variable",
+      "attribute": "cover",
+      "change": null
+     },
+     "negated": false,
+     "causal_language": "associational",
+     "hedge": null,
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "cited_work"
+    },
+    {
+     "cause": {
+      "entity": "vascular plants",
+      "entity_type": "composite_variable",
+      "attribute": "cover",
+      "change": null
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "CO2",
+      "entity_type": "environmental_process",
+      "attribute": "sequestration",
+      "change": "increased"
+     },
+     "negated": false,
+     "causal_language": "direct_causal",
+     "hedge": null,
+     "amount": null,
+     "levels": [],
+     "condition": "in wetter zones",
+     "compared_to": null,
+     "source": "cited_work"
+    },
+    {
+     "cause": {
+      "entity": "wetness",
+      "entity_type": "environmental_variable",
+      "attribute": null,
+      "change": "increased"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "CO2",
+      "entity_type": "environmental_process",
+      "attribute": "sequestration",
+      "change": "increased"
+     },
+     "negated": false,
+     "causal_language": "direct_causal",
+     "hedge": null,
+     "amount": null,
+     "levels": [],
+     "condition": "in wetter zones",
+     "compared_to": null,
+     "source": "cited_work"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "claims": [
+    {
+     "cause": {
+      "entity": "continental climate",
+      "entity_type": "environmental_variable",
+      "attribute": null,
+      "change": "present"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "CO2",
+      "entity_type": "environmental_variable",
+      "attribute": "flux",
+      "change": "unchanged"
+     },
+     "negated": true,
+     "causal_language": "no_relationship",
+     "hedge": "suggesting",
+     "amount": null,
+     "levels": [],
+     "condition": "effect of restoration, at least in the short term",
+     "compared_to": null,
+     "source": "this_study"
+    },
+    {
+     "cause": {
+      "entity": "continental climate",
+      "entity_type": "environmental_variable",
+      "attribute": null,
+      "change": "present"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "CH4",
+      "entity_type": "environmental_variable",
+      "attribute": "flux",
+      "change": "unchanged"
+     },
+     "negated": true,
+     "causal_language": "no_relationship",
+     "hedge": "suggesting",
+     "amount": null,
+     "levels": [],
+     "condition": "effect of restoration, at least in the short term",
+     "compared_to": null,
+     "source": "this_study"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "claims": [
+    {
+     "cause": {
+      "entity": "dry conditions",
+      "entity_type": "environmental_variable",
+      "attribute": null,
+      "change": "present"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "CO2",
+      "entity_type": "environmental_variable",
+      "attribute": "source",
+      "change": "present"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "likely",
+     "amount": null,
+     "levels": [],
+     "condition": "10 yr after restoration, during the study period",
+     "compared_to": null,
+     "source": "cited_work"
+    },
+    {
+     "cause": {
+      "entity": "dry conditions",
+      "entity_type": "environmental_variable",
+      "attribute": null,
+      "change": "present"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "CH4",
+      "entity_type": "environmental_variable",
+      "attribute": "source",
+      "change": "present"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "likely",
+     "amount": null,
+     "levels": [],
+     "condition": "10 yr after restoration, during the study period",
+     "compared_to": null,
+     "source": "cited_work"
+    }
+   ]
+  }
+ ]
+}

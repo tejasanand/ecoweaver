@@ -1,0 +1,25 @@
+Extract claims from the lines marked Sentence only; Before is context.
+
+[1] Section: Discussion
+Before: We cannot comment on the diet of the rodent community prior to the arrival of exotic plants in the 19th century, or how the present-day diet would change if native plant populations were more widespread.
+Sentence: However, with our observed deer mouse population densities at normal to high levels for southern Canada (doc:a492098da8), the implication is that these introduced species provide sufficient resources to maintain rodent populations in this system.
+
+[2] Section: Discussion
+Before: However, with our observed deer mouse population densities at normal to high levels for southern Canada (doc:a492098da8), the implication is that these introduced species provide sufficient resources to maintain rodent populations in this system.
+Sentence: If true, the net effect is likely twofold: normal to high population levels of rodents being maintained, which in turn exerts intense granivore pressure thereby inhibiting recruitment by some native prairie plants.
+
+[3] Section: Discussion
+Before: While the latter observation has been observed previously (e.g. Howe, doc:3ceed415e0; doc:09e68e6215), its causal connection with rodent feeding preferences in systems with widespread introduced plant populations has not been directly demonstrated because of the difficulty in assessing diet without DNA methods.
+Sentence: This targeted granviory may present a substantial challenge for the restoration success of planted high-diversity prairie, if subsets of species are preferentially consumed by native rodents once the prairie reaches canopy closure and rodent populations become established.
+
+[4] Section: Discussion
+Before: This targeted granviory may present a substantial challenge for the restoration success of planted high-diversity prairie, if subsets of species are preferentially consumed by native rodents once the prairie reaches canopy closure and rodent populations become established.
+Sentence: This creates a subtle but difficult restoration challenge – prairie plantings on unvegetated fields may initially succeed because rodents are absent (see doc:2ac030c6f2), but future recruitment may be significantly constrained for some species.
+
+[5] Section: Discussion
+Before: This creates a subtle but difficult restoration challenge – prairie plantings on unvegetated fields may initially succeed because rodents are absent (see doc:2ac030c6f2), but future recruitment may be significantly constrained for some species.
+Sentence: Co-evolved linkages between consumers and producers have been hypothesized to be important for determining changes in plant community composition with human disturbance, potentially driving invasion meltdowns or, conversely, biotic resistance (Parker, doc:11312eb1d7; doc:578516adf2).
+
+[6] Section: Discussion
+Before: Co-evolved linkages between consumers and producers have been hypothesized to be important for determining changes in plant community composition with human disturbance, potentially driving invasion meltdowns or, conversely, biotic resistance (Parker, doc:11312eb1d7; doc:578516adf2).
+Sentence: We observed high consumption levels of native seed by native consumers, suggesting the possible facilitation of introduced species initially – if natives plants were preferred, all things being equal, this would have provided fitness advantages for establishing invasive populations of incoming oldfield species introduced accidently or intentionally by humans (MacDougall, doc:c22b690d74; Kalisz, doc:e11c50c451).

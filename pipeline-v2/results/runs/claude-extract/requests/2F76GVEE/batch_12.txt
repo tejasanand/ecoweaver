@@ -1,0 +1,25 @@
+Extract claims from the lines marked Sentence only; Before is context.
+
+[1] Section: 5. Discussion
+Before: Water table also largely controls CH4 flux (this study, doc:4187681cc5) and thus, while wet restored sites were larger seasonal sinks for CO2, they were also much larger sources of CH4.
+Sentence: As peatland restoration may be implemented with a goal to reduce GHG emissions from disturbed sites, it is important to consider the impact of management decisions on resulting greenhouse gas budgets.While on average restoration reduced GWP from CO2 and CH4 at both dry and wet restored plots, both very dry and very wet plots remained GHG sources due to continued high emissions of CO2 (dry sites) or high CH4 efflux (wet sites).
+
+[2] Section: 5. Discussion
+Before: As peatland restoration may be implemented with a goal to reduce GHG emissions from disturbed sites, it is important to consider the impact of management decisions on resulting greenhouse gas budgets.While on average restoration reduced GWP from CO2 and CH4 at both dry and wet restored plots, both very dry and very wet plots remained GHG sources due to continued high emissions of CO2 (dry sites) or high CH4 efflux (wet sites).
+Sentence: Total GHG balance in a peatland will also depend on fluxes of nitrous oxide (N2O), which was not measured in this study.
+
+[3] Section: 5. Discussion
+Before: Total GHG balance in a peatland will also depend on fluxes of nitrous oxide (N2O), which was not measured in this study.
+Sentence: Although several studies report low N2O emissions from undisturbed northern peatlands, drainage tends to increase emissions (doc:b5503b7bb9).
+
+[4] Section: 5. Discussion
+Before: Even given this increase, reported values from active and abandoned cutover peatlands are low, between 0.06 and 0.09 g N2O m−^2 yr−^1 (doc:b5503b7bb9; doc:0e4d3a72da).
+Sentence: Given that the GWP of N2O is 298 times that of CO2 on a 100 yr time scale (doc:4abf3e2d3e), these fluxes would contribute 18–27 g CO2-e m−^2 yr−^1 to measured GWP, having little effect onmost estimated values presented inthis study.
+
+[5] Section: 5. Discussion
+Before: No N2O flux estimates are available for cutover peatlands restored using mosstransfer.
+Sentence: Investigation of nitrogen cycling in a restored cutover bog in Finland suggests that vascular plants compete with microbes for nitrate possibly reducing N2O flux (doc:43f74783fe) suggesting vegetation establishment following restoration would lower flux.
+
+[6] Section: 5. Discussion
+Before: Investigation of nitrogen cycling in a restored cutover bog in Finland suggests that vascular plants compete with microbes for nitrate possibly reducing N2O flux (doc:43f74783fe) suggesting vegetation establishment following restoration would lower flux.
+Sentence: Emission of N2O is also well correlated to soil C/N ratio with very low emission below a ratio of 25 (doc:804c79adfd).

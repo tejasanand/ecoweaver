@@ -1,0 +1,40 @@
+{"results": [
+{"n": 1, "claims": [
+ {"cause": {"entity": "weasels", "entity_type": "taxon", "attribute": "predatory influence", "change": "present"},
+  "predicate": "contributes_to",
+  "effect": {"entity": "rodents", "entity_type": "composite_variable", "attribute": "densities", "change": "decreased"},
+  "negated": false, "causal_language": "uncertain_causal", "hedge": "could", "amount": null, "condition": "in late summer", "compared_to": null, "source": "this_study"}]},
+{"n": 2, "claims": [
+ {"cause": {"entity": "weasels", "entity_type": "taxon", "attribute": null, "change": "present"},
+  "predicate": "causes",
+  "effect": {"entity": "grassland rodent populations", "entity_type": "composite_variable", "attribute": null, "change": null},
+  "negated": false, "causal_language": "uncertain_causal", "hedge": "can", "amount": null, "condition": null, "compared_to": null, "source": "cited_work"},
+ {"cause": {"entity": "rodent population", "entity_type": "composite_variable", "attribute": "size", "change": "decreased"},
+  "predicate": "associated_with",
+  "effect": {"entity": "seed removal", "entity_type": "environmental_process", "attribute": "magnitude", "change": "unchanged"},
+  "negated": true, "causal_language": "no_relationship", "hedge": null, "amount": null, "condition": "in the cafeteria trials", "compared_to": null, "source": "this_study"}]},
+{"n": 3, "claims": [
+ {"cause": {"entity": "insects, herbivores and predators", "entity_type": "composite_variable", "attribute": "abundance", "change": null},
+  "predicate": "causes",
+  "effect": {"entity": "rodent granivory", "entity_type": "environmental_process", "attribute": null, "change": "occurred"},
+  "negated": false, "causal_language": "uncertain_causal", "hedge": "suggests; may; potential", "amount": null, "condition": "in grassland restoration", "compared_to": null, "source": "this_study"}]},
+{"n": 4, "claims": [
+ {"cause": {"entity": "consumer–producer interactions", "entity_type": "environmental_process", "attribute": null, "change": null},
+  "predicate": "causes",
+  "effect": {"entity": "restoration outcomes", "entity_type": "composite_variable", "attribute": null, "change": null},
+  "negated": false, "causal_language": "direct_causal", "hedge": null, "amount": null, "condition": "in our system", "compared_to": null, "source": "this_study"}]},
+{"n": 5, "claims": [
+ {"cause": {"entity": "non-targeted oldfield species", "entity_type": "composite_variable", "attribute": "consumption", "change": "occurred"},
+  "predicate": "enables",
+  "effect": {"entity": "rodent populations", "entity_type": "composite_variable", "attribute": null, "change": "present"},
+  "negated": false, "causal_language": "uncertain_causal", "hedge": "appears", "amount": null, "condition": null, "compared_to": null, "source": "this_study"}]},
+{"n": 6, "claims": [
+ {"cause": {"entity": "oldfield species", "entity_type": "composite_variable", "attribute": "consumption", "change": "occurred"},
+  "predicate": "prevents",
+  "effect": {"entity": "granivory", "entity_type": "environmental_process", "attribute": null, "change": "unchanged"},
+  "negated": true, "causal_language": "no_relationship", "hedge": "seems", "amount": null, "condition": "for rarer prairie species", "compared_to": null, "source": "this_study"},
+ {"cause": {"entity": "granivory", "entity_type": "environmental_process", "attribute": null, "change": "occurred"},
+  "predicate": "causes",
+  "effect": {"entity": "rarer prairie species", "entity_type": "composite_variable", "attribute": "persistence", "change": "decreased"},
+  "negated": false, "causal_language": "uncertain_causal", "hedge": "may", "amount": null, "condition": null, "compared_to": null, "source": "this_study"}]}
+]}

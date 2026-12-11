@@ -1,0 +1,25 @@
+Extract claims from the lines marked Sentence only; Before is context.
+
+[1] Section: Introduction
+Before: One impact of habitat fragmentation is increasing the relative length of the edges that surround an interior forest.
+Sentence: The microenvironment in edges changes more rapidly than the historical ecotones surrounding the forest interior, and this creates new selection pressures that are unfavorable to many native species (e.g., doc:00c9c880d3).
+
+[2] Section: Introduction
+Before: The microenvironment in edges changes more rapidly than the historical ecotones surrounding the forest interior, and this creates new selection pressures that are unfavorable to many native species (e.g., doc:00c9c880d3).
+Sentence: Exotic species may be adapted to edge microenvironments, and fragmentation facilitates invasion (e.g., doc:18f5480690; doc:3332cf6f4e; doc:06c66b94d0; doc:92519f0811).
+
+[3] Section: Introduction
+Before: Exotic species may be adapted to edge microenvironments, and fragmentation facilitates invasion (e.g., doc:18f5480690; doc:3332cf6f4e; doc:06c66b94d0; doc:92519f0811).
+Sentence: The exotics tend to dominate, suppressing or even extirpating most native competitors, and alter the ecosystem structure and functions, e.g., gradually eliminate larger trees and shrubs by preventing recruitment, suppress or change mycorrhizae and other microflora and microfauna, and alter pH, cation exchange capacity, and nutrient cycling (doc:6364fce17b; doc:13626ead5b; doc:deb808c794; doc:01af9bebc6; doc:a859c846d3; doc:8f666c835e; doc:a6edb82ab6; doc:747c0f6fc9; doc:2fa064bb16; doc:07a89f8d57; doc:59788f5bc8).
+
+[4] Section: Introduction
+Before: The exotics tend to dominate, suppressing or even extirpating most native competitors, and alter the ecosystem structure and functions, e.g., gradually eliminate larger trees and shrubs by preventing recruitment, suppress or change mycorrhizae and other microflora and microfauna, and alter pH, cation exchange capacity, and nutrient cycling (doc:6364fce17b; doc:13626ead5b; doc:deb808c794; doc:01af9bebc6; doc:a859c846d3; doc:8f666c835e; doc:a6edb82ab6; doc:747c0f6fc9; doc:2fa064bb16; doc:07a89f8d57; doc:59788f5bc8).
+Sentence: Ultimately, exotics may help make edge effects and fragmentation a selforganizing process (e.g., doc:f9629819da; doc:6c754a60ce).
+
+[5] Section: Introduction
+Before: Ultimately, exotics may help make edge effects and fragmentation a selforganizing process (e.g., doc:f9629819da; doc:6c754a60ce).
+Sentence: Of particular concern is that exotic species may extirpate spring ephemerals comprising the "vernal dam."
+
+[6] Section: Introduction
+Before: Of particular concern is that exotic species may extirpate spring ephemerals comprising the "vernal dam."
+Sentence: This term refers to species that prevent excess loss of nutrients in spring, following decomposition (doc:2502153ff0; doc:7390421b80; doc:ff2a28bb5f; doc:f82ed2b5dc; doc:b219b7af68; doc:dc39e766f5; doc:ef1752c203).

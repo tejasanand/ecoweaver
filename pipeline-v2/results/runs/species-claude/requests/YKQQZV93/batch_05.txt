@@ -1,0 +1,30 @@
+Species named in this paper. When an entity is one of these species, write its full name as listed:
+- Alliaria petiolata (also written A. petiolata)
+- Sanguinaria canadensis (also written S. canadensis)
+- Claytonia virginica
+
+Extract claims from the lines marked Sentence only; Before is context.
+
+[1] Section: Study Site
+Before: The choice of experimental locations within the site was based on the criteria that they had large populations of Alliaria petiolata but few or no individuals of Sanguinaria canadensis.
+Sentence: This may have been because S. canadensis was competitively excluded, the microenvironment could not support this species, or it may have been a stochastic event.
+
+[2] Section: Experimental Design
+Before: In autumn of that year, the rhizomes were harvested inside a clod of soil, removed briefly to measure length and biomass in a laboratory, and quickly transplanted within the same clod of the soil in which they originated.
+Sentence: This allowed assessment of initial size, facilitated survival, and reduced transplant shock.
+
+[3] Section: Experimental Design
+Before: The mean density of S. canadensis at the experimental site and at five others sampled within a 30-km radius was 3.7 ( ± 1.8 ) per m^2 , with the highest mean density recorded as 8.2 (±1.6) per m^2 (N = 25 randomly selected 1- m^2 quadrats at each of the six sites).
+Sentence: Because competitive effects often become nonlinear at extremely low densities (e.g., doc:07482496e3), more emphasis was placed on densities below this mean and standard error.
+
+[4] Section: Experimental Design
+Before: Because competitive effects often become nonlinear at extremely low densities (e.g., doc:07482496e3), more emphasis was placed on densities below this mean and standard error.
+Sentence: The two highest densities chosen were beyond what is found locally, but these densities might be useful or even necessary in restoration approaches designed to manage A. petiolata.
+
+[5] Section: Variables Measured
+Before: I monitored populations throughout the growing season, so the decision as to when this leafing period ended actually was retroactive and more accurate that way.
+Sentence: By mid-May, most trees have not yet leafed out in Waterloo Region, so most shading is related to understory species. - The same observations were made during the last week of September in 1997–2000; I refer to this as the "autumn" observation.
+
+[6] Section: Variables Measured
+Before: Neither biomass of tissues nor viable seed set in either species was measured.
+Sentence: This was because the destructive sampling and soil disturbance required would have affected the population dynamics of both the species and made it difficult to assess the impact of planting S. canadensis on A. petiolata.

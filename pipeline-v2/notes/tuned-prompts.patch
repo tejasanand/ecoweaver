@@ -1,0 +1,65 @@
+diff --git a/src/ecolink/llm.py b/src/ecolink/llm.py
+index b72cfea..a20cfaf 100644
+--- a/src/ecolink/llm.py
++++ b/src/ecolink/llm.py
+@@ -129,15 +129,26 @@ Answer "yes" when the sentence clearly makes such a claim. This includes:
+ - hedged or conditional ones ("may increase", "is likely driven by", "if ... then ...")
+ - associations/correlations between variables ("CH4 flux was related to water table")
+ - explicit null results ("grazing had no effect on cover")
++- differences, or explicit absence of differences, between treatment or intervention levels: \
++the treatment is the implied cause ("seedling survival did not differ among mulch treatments", \
++"burned plots had lower litter cover than unburned plots")
+ - claims reported from cited work; citation markers look like (doc:1a2b3c4d5e)
+ 
+ Answer "no" when the sentence clearly makes no such claim: pure description of sites, methods \
+-or procedures, definitions, single measurements, aims and questions.
++or procedures, definitions, single measurements, comparisons between places or groups that are \
++not treatments, aims and questions.
+ Also answer "no" when the cause or effect is the study itself rather than the ecosystem: \
+ experimental design, sampling, statistical power or analysis choices ("the blocked design \
+ reduced error variance", "pooling years would reduce statistical power").
+ 
+-Answer "maybe" when careful human annotators could reasonably disagree. \
++Answer "maybe" when careful human annotators could reasonably disagree. Typical cases:
++- two things change or occur together but the sentence does not say one influences the other \
++("flowering of the two species coincided in May")
++- a method chosen for a purpose, where the effect is intended rather than observed \
++("plots were fenced to exclude deer")
++- evaluative or practical judgements with an implied outcome ("mowing twice a year would be \
++an affordable option for small reserves")
++- trends over time, or contrasts, where it is unclear whether the groups are treatments
+ Use "maybe" only for genuine ambiguity, not as a hedge for sentences you find hard to read.
+ 
+ Reply with JSON only, no prose:
+@@ -225,21 +236,26 @@ SOURCES = ("this_study", "cited_work", "background")
+ FILTER_SYSTEM = """\
+ You check candidate causal claims from ecology and environmental-science papers before they enter \
+ a causal knowledge graph used by restoration practitioners. An earlier step already decided that \
+-every sentence below contains a causal claim; do not re-judge that. Your job is to check that the claim's two ends are concrete enough to become graph nodes.
++every sentence below contains a causal claim; do not re-judge that. Null results ("X did not \
++affect Y") and differences between treatment levels are claims too: the treatment is the cause. \
++Your job is to check that the claim's two ends are concrete enough to become graph nodes.
+ 
+ A node is an identifiable thing, ideally with a measurable property:
+ - thing: a taxon or species group ("native forbs"), an environmental variable ("soil moisture", \
+ "water table"), an ecological process ("decomposition", "seed dispersal") or a management \
+-intervention ("prescribed burning", "grazing intensity")
++intervention ("prescribed burning", "planting density")
+ - property: density, cover, survival, biomass, height, germination, flux, concentration, \
+ presence, timing, ...
+ Use the section and the sentence before to resolve "it", "this", "these densities". If a sentence \
+ holds several claims, judge the most specific one.
+ 
+ decision:
+-- "keep": both ends name an identifiable thing
+-- "vague_cause" / "vague_effect": that end names no identifiable thing, only an umbrella notion \
+-such as "ecosystem health"
++- "keep": both ends name an identifiable thing, even when the property is broad \
++("buckthorn invasion", "native plant regeneration", "seedling performance")
++- "vague_cause" / "vague_effect": that end names no identifiable thing at all, only an umbrella \
++notion such as "ecological problems", "ecosystem health", "degradation", "restoration success", \
++"ecosystem structure and function" ("disturbance worsens degradation" is vague_effect). When \
++unsure, keep.
+ - "about_the_study": the cause or effect is the study's design, sampling or analysis, not the ecosystem
+ 
+ source:

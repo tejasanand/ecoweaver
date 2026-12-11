@@ -1,0 +1,310 @@
+{
+ "results": [
+  {
+   "n": 1,
+   "claims": [
+    {
+     "cause": {
+      "entity": "competitive exclusion",
+      "entity_type": "environmental_process",
+      "attribute": null,
+      "change": "occurred"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "S. canadensis",
+      "entity_type": "taxon",
+      "attribute": null,
+      "change": "absent"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "may have been",
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    },
+    {
+     "cause": {
+      "entity": "microenvironment",
+      "entity_type": "environmental_variable",
+      "attribute": null,
+      "change": null
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "S. canadensis",
+      "entity_type": "taxon",
+      "attribute": null,
+      "change": "absent"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "may have been",
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    },
+    {
+     "cause": {
+      "entity": "stochastic event",
+      "entity_type": "environmental_process",
+      "attribute": null,
+      "change": "occurred"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "S. canadensis",
+      "entity_type": "taxon",
+      "attribute": null,
+      "change": "absent"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "may have been",
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "claims": [
+    {
+     "cause": {
+      "entity": "transplanting within the same clod of soil",
+      "entity_type": "management_intervention",
+      "attribute": null,
+      "change": "occurred"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "rhizomes",
+      "entity_type": "taxon",
+      "attribute": "survival",
+      "change": "increased"
+     },
+     "negated": false,
+     "causal_language": "direct_causal",
+     "hedge": null,
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    },
+    {
+     "cause": {
+      "entity": "transplanting within the same clod of soil",
+      "entity_type": "management_intervention",
+      "attribute": null,
+      "change": "occurred"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "transplant shock",
+      "entity_type": "environmental_process",
+      "attribute": null,
+      "change": "decreased"
+     },
+     "negated": false,
+     "causal_language": "direct_causal",
+     "hedge": null,
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "claims": [
+    {
+     "cause": {
+      "entity": "density",
+      "entity_type": "environmental_variable",
+      "attribute": null,
+      "change": null
+     },
+     "predicate": "associated_with",
+     "effect": {
+      "entity": "competitive effects",
+      "entity_type": "environmental_process",
+      "attribute": null,
+      "change": null
+     },
+     "negated": false,
+     "causal_language": "associational",
+     "hedge": "often",
+     "amount": "extremely low",
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "cited_work"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "claims": [
+    {
+     "cause": {
+      "entity": "S. canadensis",
+      "entity_type": "taxon",
+      "attribute": "density",
+      "change": "increased"
+     },
+     "predicate": "contributes_to",
+     "effect": {
+      "entity": "A. petiolata",
+      "entity_type": "taxon",
+      "attribute": null,
+      "change": "decreased"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "might be useful or even necessary",
+     "amount": "two highest densities",
+     "levels": [],
+     "condition": "in restoration approaches designed to manage A. petiolata",
+     "compared_to": null,
+     "source": "this_study"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "claims": [
+    {
+     "cause": {
+      "entity": "understory species",
+      "entity_type": "composite_variable",
+      "attribute": null,
+      "change": "present"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "shading",
+      "entity_type": "environmental_process",
+      "attribute": null,
+      "change": null
+     },
+     "negated": false,
+     "causal_language": "direct_causal",
+     "hedge": null,
+     "amount": null,
+     "levels": [],
+     "condition": "by mid-May in Waterloo Region, when most trees have not yet leafed out",
+     "compared_to": null,
+     "source": "this_study"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "claims": [
+    {
+     "cause": {
+      "entity": "destructive sampling",
+      "entity_type": "management_intervention",
+      "attribute": null,
+      "change": "occurred"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "S. canadensis",
+      "entity_type": "taxon",
+      "attribute": "population dynamics",
+      "change": null
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "would have",
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    },
+    {
+     "cause": {
+      "entity": "destructive sampling",
+      "entity_type": "management_intervention",
+      "attribute": null,
+      "change": "occurred"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "A. petiolata",
+      "entity_type": "taxon",
+      "attribute": "population dynamics",
+      "change": null
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "would have",
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    },
+    {
+     "cause": {
+      "entity": "soil disturbance",
+      "entity_type": "management_intervention",
+      "attribute": null,
+      "change": "occurred"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "S. canadensis",
+      "entity_type": "taxon",
+      "attribute": "population dynamics",
+      "change": null
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "would have",
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    },
+    {
+     "cause": {
+      "entity": "soil disturbance",
+      "entity_type": "management_intervention",
+      "attribute": null,
+      "change": "occurred"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "A. petiolata",
+      "entity_type": "taxon",
+      "attribute": "population dynamics",
+      "change": null
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "would have",
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+Extract claims from the lines marked Sentence only; Before is context.
+
+[1] Section: Introduction
+Before: A fundamental challenge in quantifying food web dynamics in natural and restored systems is determining consumption patterns of primary producers by consumers, especially what combinations of species are being eaten and at what times (Pimm, doc:9137a623cf; doc:05b8296b9b; doc:929602556b; doc:8e019aee15; doc:cbfd57f338).
+Sentence: This question may be especially difficult in anthropogenically transformed terrestrial systems that are targets for restoration, where changes can occur simultaneously to the composition and relative abundance of planted producer communities via plant invasion, and to size and diversity of consumer communi- *Correspondence author.
+
+[2] Section: Introduction
+Before: This question may be especially difficult in anthropogenically transformed terrestrial systems that are targets for restoration, where changes can occur simultaneously to the composition and relative abundance of planted producer communities via plant invasion, and to size and diversity of consumer communi- *Correspondence author.
+Sentence: E-mail: asm@uoguelph.ca ties by factors including trophic collapse (e.g. predator loss).
+
+[3] Section: Introduction
+Before: E-mail: asm@uoguelph.ca ties by factors including trophic collapse (e.g. predator loss).
+Sentence: These systemic transformations of producers and consumers can also interact, as when invasive plants subsidize consumer populations, or when elevated levels of herbivory associated with predator loss transform the composition and diversity of producer communities (doc:7189a9ebd2; Howe, doc:3ceed415e0; doc:2ac030c6f2; doc:3636c680dd; Kalisz, doc:e11c50c451).
+
+[4] Section: Introduction
+Before: These systemic transformations of producers and consumers can also interact, as when invasive plants subsidize consumer populations, or when elevated levels of herbivory associated with predator loss transform the composition and diversity of producer communities (doc:7189a9ebd2; Howe, doc:3ceed415e0; doc:2ac030c6f2; doc:3636c680dd; Kalisz, doc:e11c50c451).
+Sentence: The net effects may alter the assembly outcomes of restored plant communities, in ways that can be difficult to predict or detect.
+
+[5] Section: Introduction
+Before: The net effects may alter the assembly outcomes of restored plant communities, in ways that can be difficult to predict or detect.
+Sentence: In grasslands globally, trophic dynamics have been affected by the combined effects of plant invasion, habitat loss, and alterations to the size, diversity, and composition of consumer communities (Parker, doc:11312eb1d7; doc:0d838053f6; doc:4e13172e0f; doc:d13210dfbe).
+
+[6] Section: Introduction
+Before: In grasslands globally, trophic dynamics have been affected by the combined effects of plant invasion, habitat loss, and alterations to the size, diversity, and composition of consumer communities (Parker, doc:11312eb1d7; doc:0d838053f6; doc:4e13172e0f; doc:d13210dfbe).
+Sentence: On one hand, these changes underlie the need for grassland restoration in many regions; on the other they create substantial challenges for defining and achieving restoration targets.

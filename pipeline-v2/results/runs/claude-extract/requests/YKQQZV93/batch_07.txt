@@ -1,0 +1,25 @@
+Extract claims from the lines marked Sentence only; Before is context.
+
+[1] Section: Results
+Before: When within-year ANOVAs were run for the 2000 data, there were no significant differences on most variables measured for A. petiolata among initial S. canadensis densities of 9, 11, 15, and 20 ramets/m^2, though 9 and 11 ramets/m^2 tended to be the most effective, e.g., see the response of the numbers of seedlings in late spring and leaf area in Tables 1–3.
+Sentence: At lower initial densities (3 ramets/m^2 or less), S. canadensis usually could not compete with A. petiolata.
+
+[2] Section: Results
+Before: At lower initial densities (3 ramets/m^2 or less), S. canadensis usually could not compete with A. petiolata.
+Sentence: At the two highest initial densities (15 and 20 ramets/m^2), S. canadensis ultimately declined, probably through density-dependent intraspecific competition, and more seedlings and rosettes of A. petiolata survived to compete with S. canadensis.
+
+[3] Section: Results
+Before: At the two highest initial densities (15 and 20 ramets/m^2), S. canadensis ultimately declined, probably through density-dependent intraspecific competition, and more seedlings and rosettes of A. petiolata survived to compete with S. canadensis.
+Sentence: By 2000, this meant that the higher densities of S. canadensis provided no additional benefit in suppressing A. petiolata and fared slightly, but not significantly, worse than densities of 5, 7, 9, and 11 ramets/m^2.
+
+[4] Section: Results
+Before: By 2000, this meant that the higher densities of S. canadensis provided no additional benefit in suppressing A. petiolata and fared slightly, but not significantly, worse than densities of 5, 7, 9, and 11 ramets/m^2.
+Sentence: The increase in the number of leaves of S. canadensis at initial intermediate densities of 9 and 11 ramets/m^2 (Fig. 2) to levels equal to or near the highest initial density of 20 ramets/m^2 indicates that these intermediate densities were most useful in competing with A. petiolata.
+
+[5] Section: Results
+Before: However, I do not suggest that this one measure is a substitute for a complete response surface test for intra- and interspecific competition affecting S. canadensis.
+Sentence: Early-spring emergence of seedlings in A. petiolata remained relatively constant, probably indicating that an existing, extensive seed bank persisted throughout and was not affected after only 4 years.
+
+[6] Section: Results
+Before: This was not surprising because soil cores of seven woodlots of similar area and within 5 km of my study site have revealed that the mean number of seeds of A. petiolata was 2,567 ( ± 478 ) per m^3.
+Sentence: Additionally, S. canadensis probably leafs too late to suppress most seed germination and seedling emergence in A. petiolata.

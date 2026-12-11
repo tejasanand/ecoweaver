@@ -1,0 +1,284 @@
+{
+ "results": [
+  {
+   "n": 1,
+   "claims": [
+    {
+     "cause": {
+      "entity": "Sanguinaria canadensis",
+      "entity_type": "taxon",
+      "attribute": "initial densities",
+      "change": "present"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "Alliaria petiolata",
+      "entity_type": "taxon",
+      "attribute": null,
+      "change": "unchanged"
+     },
+     "negated": true,
+     "causal_language": "no_relationship",
+     "hedge": "usually",
+     "amount": "3 ramets/m^2 or less",
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "claims": [
+    {
+     "cause": {
+      "entity": "density-dependent intraspecific competition",
+      "entity_type": "environmental_process",
+      "attribute": null,
+      "change": "occurred"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "Sanguinaria canadensis",
+      "entity_type": "taxon",
+      "attribute": null,
+      "change": "decreased"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "probably",
+     "amount": null,
+     "levels": [],
+     "condition": "at the two highest initial densities (15 and 20 ramets/m^2)",
+     "compared_to": null,
+     "source": "this_study"
+    },
+    {
+     "cause": {
+      "entity": "Sanguinaria canadensis",
+      "entity_type": "taxon",
+      "attribute": "initial densities",
+      "change": "present"
+     },
+     "predicate": "associated_with",
+     "effect": {
+      "entity": "Alliaria petiolata",
+      "entity_type": "taxon",
+      "attribute": "seedling survival",
+      "change": "increased"
+     },
+     "negated": false,
+     "causal_language": "associational",
+     "hedge": null,
+     "amount": "two highest initial densities",
+     "levels": [
+      [
+       "15 ramets/m^2",
+       "20 ramets/m^2"
+      ]
+     ],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    },
+    {
+     "cause": {
+      "entity": "Sanguinaria canadensis",
+      "entity_type": "taxon",
+      "attribute": "initial densities",
+      "change": "present"
+     },
+     "predicate": "associated_with",
+     "effect": {
+      "entity": "Alliaria petiolata",
+      "entity_type": "taxon",
+      "attribute": "rosette survival",
+      "change": "increased"
+     },
+     "negated": false,
+     "causal_language": "associational",
+     "hedge": null,
+     "amount": "two highest initial densities",
+     "levels": [
+      [
+       "15 ramets/m^2",
+       "20 ramets/m^2"
+      ]
+     ],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "claims": [
+    {
+     "cause": {
+      "entity": "Sanguinaria canadensis",
+      "entity_type": "taxon",
+      "attribute": "densities",
+      "change": "present"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "Alliaria petiolata",
+      "entity_type": "taxon",
+      "attribute": null,
+      "change": "unchanged"
+     },
+     "negated": true,
+     "causal_language": "no_relationship",
+     "hedge": null,
+     "amount": "higher densities",
+     "levels": [],
+     "condition": "by 2000",
+     "compared_to": "densities of 5, 7, 9, and 11 ramets/m^2",
+     "source": "this_study"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "claims": [
+    {
+     "cause": {
+      "entity": "Sanguinaria canadensis",
+      "entity_type": "taxon",
+      "attribute": "initial densities",
+      "change": "present"
+     },
+     "predicate": "associated_with",
+     "effect": {
+      "entity": "Sanguinaria canadensis",
+      "entity_type": "taxon",
+      "attribute": "number of leaves",
+      "change": "increased"
+     },
+     "negated": false,
+     "causal_language": "associational",
+     "hedge": null,
+     "amount": "intermediate densities",
+     "levels": [
+      [
+       "9 ramets/m^2",
+       "11 ramets/m^2"
+      ]
+     ],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    },
+    {
+     "cause": {
+      "entity": "Sanguinaria canadensis",
+      "entity_type": "taxon",
+      "attribute": "initial densities",
+      "change": "present"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "Alliaria petiolata",
+      "entity_type": "taxon",
+      "attribute": null,
+      "change": "decreased"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "indicates",
+     "amount": "intermediate densities",
+     "levels": [
+      [
+       "9 ramets/m^2",
+       "11 ramets/m^2"
+      ]
+     ],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "claims": [
+    {
+     "cause": {
+      "entity": "seed bank",
+      "entity_type": "environmental_variable",
+      "attribute": null,
+      "change": "present"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "Alliaria petiolata",
+      "entity_type": "taxon",
+      "attribute": "early-spring seedling emergence",
+      "change": "unchanged"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "probably indicating",
+     "amount": "existing, extensive",
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "claims": [
+    {
+     "cause": {
+      "entity": "Sanguinaria canadensis",
+      "entity_type": "taxon",
+      "attribute": "leafing",
+      "change": "occurred"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "Alliaria petiolata",
+      "entity_type": "taxon",
+      "attribute": "seed germination",
+      "change": "unchanged"
+     },
+     "negated": true,
+     "causal_language": "no_relationship",
+     "hedge": "probably",
+     "amount": "too late",
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    },
+    {
+     "cause": {
+      "entity": "Sanguinaria canadensis",
+      "entity_type": "taxon",
+      "attribute": "leafing",
+      "change": "occurred"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "Alliaria petiolata",
+      "entity_type": "taxon",
+      "attribute": "seedling emergence",
+      "change": "unchanged"
+     },
+     "negated": true,
+     "causal_language": "no_relationship",
+     "hedge": "probably",
+     "amount": "too late",
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    }
+   ]
+  }
+ ]
+}

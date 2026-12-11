@@ -1,0 +1,41 @@
+Species named in this paper. When an entity is one of these species, write its full name as listed:
+- Zapus hudsonius (also written Z. hudsonius)
+- Conyza canadensis (also written C. canadensis)
+- Myodes gapperi (also written M. gapperi)
+- Sorex cinereus (also written S. cinereus)
+- Blarina brevicauda (also written B. brevicauda)
+- Mustela erminea (also written M. erminea)
+- Helianthus divaricatus (also written H. divaricatus)
+- Rudbeckia hirta (also written R. hirta)
+- Elymus canadensis (also written E. canadensis)
+- Bromus kalmii (also written B. kalmii)
+- Andropogon gerardii (also written A. gerardii)
+- Lespedeza capitata (also written L. capitata)
+- Mustela ermine (also written M. ermine)
+- Acer saccarhum (also written A. saccarhum)
+
+Extract claims from the lines marked Sentence only; Before is context.
+
+[1] Section: Discussion
+Before: However, we also see that these regionally prevalent oldfield species now constitute the bulk of the rodent diet in most months.
+Sentence: The connections between consumer diet and the provenance of producer species, therefore, were relatively weak compared to some previous predictions that coevolved specializations might be strongly conserved (e.g. the sole dependence of native rodents on native plants) in food webs (doc:578516adf2).
+
+[2] Section: Discussion
+Before: The connections between consumer diet and the provenance of producer species, therefore, were relatively weak compared to some previous predictions that coevolved specializations might be strongly conserved (e.g. the sole dependence of native rodents on native plants) in food webs (doc:578516adf2).
+Sentence: This result may derive partly by deer mice – the dominant rodent species in our system – being a generalist and sometimes opportunistic feeder (doc:a492098da8).
+
+[3] Section: Discussion
+Before: This result may derive partly by deer mice – the dominant rodent species in our system – being a generalist and sometimes opportunistic feeder (doc:a492098da8).
+Sentence: It may also relate to oldfield plants, introduced but also including native species such as Canada goldenrod, now serving as the main standing carbohydrate reserve on the landscape, given the dominance of these plants across the region for at least the last century – it seems likely that there would have been strong pressure on rodents to utilize these flora.
+
+[4] Section: Discussion
+Before: It may also relate to oldfield plants, introduced but also including native species such as Canada goldenrod, now serving as the main standing carbohydrate reserve on the landscape, given the dominance of these plants across the region for at least the last century – it seems likely that there would have been strong pressure on rodents to utilize these flora.
+Sentence: This reliance on mostly non-native oldfield plants plays an unclear role in the current regulation of these plant populations, in our restored prairie and more generally within our study region.
+
+[5] Section: Discussion
+Before: This reliance on mostly non-native oldfield plants plays an unclear role in the current regulation of these plant populations, in our restored prairie and more generally within our study region.
+Sentence: One implication is the expansion rate of these plant species, including some aggressive invasives, could even be curtailed by rodent consumers, compared to what it would be in their absence (e.g. Levine, doc:237abda6bd).
+
+[6] Section: Discussion
+Before: The DNA data provided insight into consumer–producer interactions in restored grassland that would be otherwise difficult to detect, including seasonal variation in rodent diet and the potential for indirect consumer effects on plant interactions (doc:7189a9ebd2).
+Sentence: For example, at peak rodent population density in July we observed the widest range of plant species in the rodent diet, including non-native and potentially invasive trees, grasses, and forbs, as well as the most rapid depletion of seed from the widest range of plants in the cafeteria trials – both suggest the possibility of density-related responses to food limitation, which can be fierce in deer mouse populations (doc:a492098da8).

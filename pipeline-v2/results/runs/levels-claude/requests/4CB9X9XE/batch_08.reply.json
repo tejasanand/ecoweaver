@@ -1,0 +1,241 @@
+{
+ "results": [
+  {
+   "n": 1,
+   "claims": [
+    {
+     "cause": {
+      "entity": "producer species",
+      "entity_type": "composite_variable",
+      "attribute": "provenance",
+      "change": null
+     },
+     "predicate": "associated_with",
+     "effect": {
+      "entity": "consumer diet",
+      "entity_type": "composite_variable",
+      "attribute": null,
+      "change": null
+     },
+     "negated": false,
+     "causal_language": "associational",
+     "hedge": "relatively weak",
+     "amount": null,
+     "levels": [],
+     "condition": "in food webs",
+     "compared_to": null,
+     "source": "this_study"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "claims": [
+    {
+     "cause": {
+      "entity": "deer mice",
+      "entity_type": "taxon",
+      "attribute": "generalist and sometimes opportunistic feeder",
+      "change": "present"
+     },
+     "predicate": "contributes_to",
+     "effect": {
+      "entity": "connections between consumer diet and the provenance of producer species",
+      "entity_type": "composite_variable",
+      "attribute": null,
+      "change": "decreased"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "may derive partly",
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "claims": [
+    {
+     "cause": {
+      "entity": "oldfield plants",
+      "entity_type": "composite_variable",
+      "attribute": null,
+      "change": "present"
+     },
+     "predicate": "contributes_to",
+     "effect": {
+      "entity": "connections between consumer diet and the provenance of producer species",
+      "entity_type": "composite_variable",
+      "attribute": null,
+      "change": "decreased"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "may also",
+     "amount": null,
+     "levels": [],
+     "condition": "on the landscape",
+     "compared_to": null,
+     "source": "this_study"
+    },
+    {
+     "cause": {
+      "entity": "oldfield plants",
+      "entity_type": "composite_variable",
+      "attribute": "dominance",
+      "change": "present"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "rodents",
+      "entity_type": "composite_variable",
+      "attribute": "pressure to utilize these flora",
+      "change": "increased"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "it seems likely",
+     "amount": null,
+     "levels": [],
+     "condition": "across the region for at least the last century",
+     "compared_to": null,
+     "source": "this_study"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "claims": [
+    {
+     "cause": {
+      "entity": "reliance on mostly non-native oldfield plants",
+      "entity_type": "environmental_process",
+      "attribute": null,
+      "change": "present"
+     },
+     "predicate": "contributes_to",
+     "effect": {
+      "entity": "oldfield plant populations",
+      "entity_type": "composite_variable",
+      "attribute": "regulation",
+      "change": null
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "plays an unclear role",
+     "amount": null,
+     "levels": [],
+     "condition": "in our restored prairie and more generally within our study region",
+     "compared_to": null,
+     "source": "this_study"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "claims": [
+    {
+     "cause": {
+      "entity": "rodent consumers",
+      "entity_type": "composite_variable",
+      "attribute": null,
+      "change": "present"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "these plant species",
+      "entity_type": "composite_variable",
+      "attribute": "expansion rate",
+      "change": "decreased"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "could even",
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": "in their absence",
+     "source": "this_study"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "claims": [
+    {
+     "cause": {
+      "entity": "rodent population",
+      "entity_type": "composite_variable",
+      "attribute": "density",
+      "change": "increased"
+     },
+     "predicate": "associated_with",
+     "effect": {
+      "entity": "rodent diet",
+      "entity_type": "composite_variable",
+      "attribute": "range of plant species",
+      "change": "increased"
+     },
+     "negated": false,
+     "causal_language": "associational",
+     "hedge": null,
+     "amount": "peak",
+     "levels": [],
+     "condition": "in July",
+     "compared_to": null,
+     "source": "this_study"
+    },
+    {
+     "cause": {
+      "entity": "rodent population",
+      "entity_type": "composite_variable",
+      "attribute": "density",
+      "change": "increased"
+     },
+     "predicate": "associated_with",
+     "effect": {
+      "entity": "seed",
+      "entity_type": "environmental_variable",
+      "attribute": "depletion",
+      "change": "increased"
+     },
+     "negated": false,
+     "causal_language": "associational",
+     "hedge": null,
+     "amount": "peak",
+     "levels": [],
+     "condition": "in July in the cafeteria trials",
+     "compared_to": null,
+     "source": "this_study"
+    },
+    {
+     "cause": {
+      "entity": "food limitation",
+      "entity_type": "environmental_variable",
+      "attribute": null,
+      "change": "present"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "rodent diet",
+      "entity_type": "composite_variable",
+      "attribute": "range of plant species",
+      "change": "increased"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "suggest the possibility",
+     "amount": null,
+     "levels": [],
+     "condition": "at peak rodent population density",
+     "compared_to": null,
+     "source": "this_study"
+    }
+   ]
+  }
+ ]
+}

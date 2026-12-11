@@ -1,0 +1,3350 @@
+graph_id: ecolink:YKQQZV93
+schema_version: 0.10.0
+provenance:
+  ontology_framework: ELMO + CAMO
+  causal_mosaic_version: 0.10.0
+  created: '2026-12-10T23:54:20+00:00'
+  source_corpus: /private/tmp/claude-501/s/675286101560/scratchpad/ecolink-src/repo/corpus/YKQQZV93.md
+  exporter_version: ecolink-0.1.0
+source_document:
+  document_id: 659c814880
+  doi: 10.1111/j.1526-100X.2005.00075.x
+  title: Concurrent Management of an Exotic Species and Initial Restoration Efforts
+    in Forests
+  journal: Restoration Ecology
+  authors: &id001
+  - Murphy, Stephen D.
+  year: 2005
+source_documents:
+- document_id: 659c814880
+  doi: 10.1111/j.1526-100X.2005.00075.x
+  title: Concurrent Management of an Exotic Species and Initial Restoration Efforts
+    in Forests
+  journal: Restoration Ecology
+  authors: *id001
+  year: 2005
+nodes:
+- id: causal_mosaic:sanguinaria_canadensis_densities_introduced_f8e1
+  name: Sanguinaria canadensis densities
+  entity_type: taxon
+  entity_term: NCBITaxon:3472
+  measured_attribute: densities
+  state_or_change_qualifier: introduced
+- id: causal_mosaic:alliaria_petiolata_decreased_3c64
+  name: Alliaria petiolata
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:alliaria_petiolata_numbers_of_late_spring_seedling_1cbd
+  name: Alliaria petiolata numbers of late-spring seedlings
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: numbers of late-spring seedlings
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:alliaria_petiolata_numbers_of_year_1_and_2_rosette_4625
+  name: Alliaria petiolata numbers of year 1 and 2 rosettes
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: numbers of year 1 and 2 rosettes
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:alliaria_petiolata_sizes_of_year_1_and_2_rosettes__1cde
+  name: Alliaria petiolata sizes of year 1 and 2 rosettes
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: sizes of year 1 and 2 rosettes
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:alliaria_petiolata_numbers_of_stem_leaves_decrease_7e75
+  name: Alliaria petiolata numbers of stem leaves
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: numbers of stem leaves
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:alliaria_petiolata_gross_areas_of_stem_leaves_decr_655f
+  name: Alliaria petiolata gross areas of stem leaves
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: gross areas of stem leaves
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:alliaria_petiolata_numbers_of_flowering_individual_5d00
+  name: Alliaria petiolata numbers of flowering individuals
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: numbers of flowering individuals
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:alliaria_petiolata_number_of_flowers_decreased_9266
+  name: Alliaria petiolata number of flowers
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: number of flowers
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:alliaria_petiolata_number_of_fruits_siliques_decre_e151
+  name: Alliaria petiolata number of fruits (siliques)
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: number of fruits (siliques)
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:alliaria_petiolata_height_at_flowering_decreased_3197
+  name: Alliaria petiolata height at flowering
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: height at flowering
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:transplanting_sanguinaria_canadensis_occurred_e9a8
+  name: transplanting Sanguinaria canadensis
+  entity_type: management_intervention
+  entity_term: transplanting Sanguinaria canadensis
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:spread_of_alliaria_petiolata_occurred_6d0a
+  name: spread of Alliaria petiolata
+  entity_type: environmental_process
+  entity_term: spread of Alliaria petiolata
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:exotic_species_occurred_a1a5
+  name: exotic species
+  entity_type: composite_variable
+  entity_term: exotic species
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:spring_ephemerals_decreased_edf5
+  name: spring ephemerals
+  entity_type: composite_variable
+  entity_term: spring ephemerals
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:alliaria_petiolata_occurred_e015
+  name: Alliaria petiolata
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:microclimate_increased_731d
+  name: microclimate
+  entity_type: environmental_variable
+  entity_term: microclimate
+  state_or_change_qualifier: increased
+- id: causal_mosaic:open_edges_increased_8ab2
+  name: open edges
+  entity_type: environmental_variable
+  entity_term: open edges
+  state_or_change_qualifier: increased
+- id: causal_mosaic:forests_vulnerability_to_windthrow_increased_4fe7
+  name: forests vulnerability to windthrow
+  entity_type: composite_variable
+  entity_term: forests
+  measured_attribute: vulnerability to windthrow
+  state_or_change_qualifier: increased
+- id: causal_mosaic:temperature_increased_e798
+  name: temperature
+  entity_type: environmental_variable
+  entity_term: temperature
+  state_or_change_qualifier: increased
+- id: causal_mosaic:humidity_increased_14e0
+  name: humidity
+  entity_type: environmental_variable
+  entity_term: humidity
+  state_or_change_qualifier: increased
+- id: causal_mosaic:light_increased_1730
+  name: light
+  entity_type: environmental_variable
+  entity_term: light
+  state_or_change_qualifier: increased
+- id: causal_mosaic:changes_in_temperature_humidity_and_light_occurred_a983
+  name: changes in temperature, humidity, and light
+  entity_type: environmental_variable
+  entity_term: changes in temperature, humidity, and light
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:invasion_of_exotics_increased_38ba
+  name: invasion of exotics
+  entity_type: environmental_process
+  entity_term: invasion of exotics
+  state_or_change_qualifier: increased
+- id: causal_mosaic:natives_adapted_to_forest_environments_decreased_8e4e
+  name: natives adapted to forest environments
+  entity_type: composite_variable
+  entity_term: natives adapted to forest environments
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:invasion_by_alliaria_petiolata_occurred_585f
+  name: invasion by Alliaria petiolata
+  entity_type: environmental_process
+  entity_term: invasion by Alliaria petiolata
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:sanguinaria_canadensis_present_8c29
+  name: Sanguinaria canadensis
+  entity_type: taxon
+  entity_term: NCBITaxon:3472
+  state_or_change_qualifier: present
+- id: causal_mosaic:competition_with_alliaria_petiolata_occurred_73db
+  name: competition with Alliaria petiolata
+  entity_type: environmental_process
+  entity_term: competition with Alliaria petiolata
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:sanguinaria_canadensis_absent_adf1
+  name: Sanguinaria canadensis
+  entity_type: taxon
+  entity_term: NCBITaxon:3472
+  state_or_change_qualifier: absent
+- id: causal_mosaic:competitive_exclusion_occurred_53d6
+  name: competitive exclusion
+  entity_type: environmental_process
+  entity_term: competitive exclusion
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:microenvironment_ec41
+  name: microenvironment
+  entity_type: environmental_variable
+  entity_term: microenvironment
+- id: causal_mosaic:stochastic_event_occurred_a695
+  name: stochastic event
+  entity_type: environmental_process
+  entity_term: stochastic event
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:transplanting_within_same_clod_occurred_5c8c
+  name: transplanting within same clod
+  entity_type: management_intervention
+  entity_term: transplanting within same clod
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:assessment_initial_size_occurred_827c
+  name: assessment initial size
+  entity_type: composite_variable
+  entity_term: assessment
+  measured_attribute: initial size
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:survival_increased_8c88
+  name: survival
+  entity_type: composite_variable
+  entity_term: survival
+  state_or_change_qualifier: increased
+- id: causal_mosaic:transplant_shock_decreased_17f0
+  name: transplant shock
+  entity_type: environmental_process
+  entity_term: transplant shock
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:densities_introduced_5242
+  name: densities
+  entity_type: environmental_variable
+  entity_term: densities
+  state_or_change_qualifier: introduced
+- id: causal_mosaic:destructive_sampling_occurred_b822
+  name: destructive sampling
+  entity_type: management_intervention
+  entity_term: destructive sampling
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:population_dynamics_decreased_2bd5
+  name: population dynamics
+  entity_type: composite_variable
+  entity_term: population dynamics
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:assessment_impact_of_planting_s_canadensis_on_a_pe_46f9
+  name: assessment impact of planting S. canadensis on A. petiolata
+  entity_type: composite_variable
+  entity_term: assessment
+  measured_attribute: impact of planting S. canadensis on A. petiolata
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:sanguinaria_canadensis_occurred_2f69
+  name: Sanguinaria canadensis
+  entity_type: taxon
+  entity_term: NCBITaxon:3472
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:sanguinaria_canadensis_number_of_leaves_increased_8fa1
+  name: Sanguinaria canadensis number of leaves
+  entity_type: taxon
+  entity_term: NCBITaxon:3472
+  measured_attribute: number of leaves
+  state_or_change_qualifier: increased
+- id: causal_mosaic:sanguinaria_canadensis_initial_density_occurred_f1d5
+  name: Sanguinaria canadensis initial density
+  entity_type: taxon
+  entity_term: NCBITaxon:3472
+  measured_attribute: initial density
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:competition_with_sanguinaria_canadensis_occurred_e21b
+  name: competition with Sanguinaria canadensis
+  entity_type: environmental_process
+  entity_term: competition with Sanguinaria canadensis
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:alliaria_petiolata_population_occurred_9dd1
+  name: Alliaria petiolata population
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: population
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:alliaria_petiolata_number_of_seedlings_unchanged_ea6d
+  name: Alliaria petiolata number of seedlings
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: number of seedlings
+  state_or_change_qualifier: unchanged
+- id: causal_mosaic:alliaria_petiolata_change_in_numbers_of_seedlings__8778
+  name: Alliaria petiolata change in numbers of seedlings
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: change in numbers of seedlings
+  state_or_change_qualifier: unchanged
+- id: causal_mosaic:alliaria_petiolata_change_in_number_of_year_2_rose_d8f2
+  name: Alliaria petiolata change in number of year 2 rosettes
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: change in number of year 2 rosettes
+  state_or_change_qualifier: unchanged
+- id: causal_mosaic:alliaria_petiolata_variables_unchanged_14aa
+  name: Alliaria petiolata variables
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: variables
+  state_or_change_qualifier: unchanged
+- id: causal_mosaic:alliaria_petiolata_present_882e
+  name: Alliaria petiolata
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  state_or_change_qualifier: present
+- id: causal_mosaic:sanguinaria_canadensis_decreased_bc37
+  name: Sanguinaria canadensis
+  entity_type: taxon
+  entity_term: NCBITaxon:3472
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:density_dependent_intraspecific_competition_occurr_a926
+  name: density-dependent intraspecific competition
+  entity_type: environmental_process
+  entity_term: density-dependent intraspecific competition
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:alliaria_petiolata_survival_increased_f0dd
+  name: Alliaria petiolata survival
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: survival
+  state_or_change_qualifier: increased
+- id: causal_mosaic:number_of_leaves_increased_244d
+  name: number of leaves
+  entity_type: environmental_process
+  entity_term: number of leaves
+  state_or_change_qualifier: increased
+- id: causal_mosaic:seed_bank_present_1a8c
+  name: seed bank
+  entity_type: composite_variable
+  entity_term: seed bank
+  state_or_change_qualifier: present
+- id: causal_mosaic:alliaria_petiolata_emergence_unchanged_65fe
+  name: Alliaria petiolata emergence
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: emergence
+  state_or_change_qualifier: unchanged
+- id: causal_mosaic:sanguinaria_canadensis_leafing_occurred_e921
+  name: Sanguinaria canadensis leafing
+  entity_type: taxon
+  entity_term: NCBITaxon:3472
+  measured_attribute: leafing
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:alliaria_petiolata_germination_decreased_d0a1
+  name: Alliaria petiolata germination
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: germination
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:alliaria_petiolata_emergence_decreased_3c2c
+  name: Alliaria petiolata emergence
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: emergence
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:sanguinaria_canadensis_densities_present_9f72
+  name: Sanguinaria canadensis densities
+  entity_type: taxon
+  entity_term: NCBITaxon:3472
+  measured_attribute: densities
+  state_or_change_qualifier: present
+- id: causal_mosaic:alliaria_petiolata_seedlings_decreased_697d
+  name: Alliaria petiolata seedlings
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: seedlings
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:early_leafing_of_sanguinaria_canadensis_occurred_9f22
+  name: early leafing of Sanguinaria canadensis
+  entity_type: environmental_process
+  entity_term: early leafing of Sanguinaria canadensis
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:alliaria_petiolata_change_in_numbers_of_seedlings__6cf2
+  name: Alliaria petiolata change in numbers of seedlings between early and late spring
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: change in numbers of seedlings between early and late spring
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:alliaria_petiolata_numbers_of_autumn_seedlings_unc_c0fe
+  name: Alliaria petiolata numbers of autumn seedlings
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: numbers of autumn seedlings
+  state_or_change_qualifier: unchanged
+- id: causal_mosaic:senescence_of_sanguinaria_canadensis_leaves_occurr_ccd6
+  name: senescence of Sanguinaria canadensis leaves
+  entity_type: environmental_process
+  entity_term: senescence of Sanguinaria canadensis leaves
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:alliaria_petiolata_change_in_numbers_of_seedlings__a214
+  name: Alliaria petiolata change in numbers of seedlings between late spring and
+    autumn
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: change in numbers of seedlings between late spring and autumn
+  state_or_change_qualifier: unchanged
+- id: causal_mosaic:sanguinaria_canadensis_introduced_baaa
+  name: Sanguinaria canadensis
+  entity_type: taxon
+  entity_term: NCBITaxon:3472
+  state_or_change_qualifier: introduced
+- id: causal_mosaic:alliaria_petiolata_rosette_numbers_decreased_e12b
+  name: Alliaria petiolata rosette numbers
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: rosette numbers
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:alliaria_petiolata_rosette_sizes_decreased_10fb
+  name: Alliaria petiolata rosette sizes
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: rosette sizes
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:effect_on_seedlings_occurred_804b
+  name: effect on seedlings
+  entity_type: environmental_process
+  entity_term: effect on seedlings
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:sanguinaria_canadensis_densities_increased_5420
+  name: Sanguinaria canadensis densities
+  entity_type: taxon
+  entity_term: NCBITaxon:3472
+  measured_attribute: densities
+  state_or_change_qualifier: increased
+- id: causal_mosaic:alliaria_petiolata_survival_decreased_7455
+  name: Alliaria petiolata survival
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: survival
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:seedling_mortality_or_harm_increased_3384
+  name: seedling mortality or harm
+  entity_type: environmental_process
+  entity_term: seedling mortality or harm
+  state_or_change_qualifier: increased
+- id: causal_mosaic:alliaria_petiolata_rosettes_decreased_4acd
+  name: Alliaria petiolata rosettes
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: rosettes
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:seedling_survival_decreased_d74d
+  name: seedling survival
+  entity_type: environmental_process
+  entity_term: seedling survival
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:alliaria_petiolata_stem_leaves_decreased_69cd
+  name: Alliaria petiolata stem leaves
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: stem leaves
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:alliaria_petiolata_gross_leaf_area_decreased_d5e0
+  name: Alliaria petiolata gross leaf area
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: gross leaf area
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:alliaria_petiolata_flowers_decreased_10c9
+  name: Alliaria petiolata flowers
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: flowers
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:alliaria_petiolata_siliques_decreased_d0d1
+  name: Alliaria petiolata siliques
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: siliques
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:alliaria_petiolata_height_decreased_ebc4
+  name: Alliaria petiolata height
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: height
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:density_dependent_competition_increased_3061
+  name: density-dependent competition
+  entity_type: environmental_process
+  entity_term: density-dependent competition
+  state_or_change_qualifier: increased
+- id: causal_mosaic:alliaria_petiolata_leaf_size_decreased_4a31
+  name: Alliaria petiolata leaf size
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: leaf size
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:resource_availability_decreased_3f3c
+  name: resource availability
+  entity_type: environmental_process
+  entity_term: resource availability
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:alliaria_petiolata_flower_production_decreased_1eb5
+  name: Alliaria petiolata flower production
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: flower production
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:alliaria_petiolata_fruit_production_decreased_3a77
+  name: Alliaria petiolata fruit production
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: fruit production
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:planting_sanguinaria_canadensis_occurred_8e94
+  name: planting Sanguinaria canadensis
+  entity_type: management_intervention
+  entity_term: planting Sanguinaria canadensis
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:alliaria_petiolata_invasion_decreased_2bd0
+  name: Alliaria petiolata invasion
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: invasion
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:alliaria_petiolata_spring_populations_unchanged_d5c6
+  name: Alliaria petiolata spring populations
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: spring populations
+  state_or_change_qualifier: unchanged
+- id: causal_mosaic:fruit_set_decreased_e878
+  name: fruit set
+  entity_type: environmental_variable
+  entity_term: fruit set
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:alliaria_petiolata_populations_decreased_610f
+  name: Alliaria petiolata populations
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: populations
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:restoration_efforts_occurred_e882
+  name: restoration efforts
+  entity_type: management_intervention
+  entity_term: restoration efforts
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:immigration_of_new_seeds_occurred_6762
+  name: immigration of new seeds
+  entity_type: environmental_process
+  entity_term: immigration of new seeds
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:competition_with_alliaria_petiolata_success_increa_2cd7
+  name: competition with Alliaria petiolata success
+  entity_type: environmental_process
+  entity_term: competition with Alliaria petiolata
+  measured_attribute: success
+  state_or_change_qualifier: increased
+- id: causal_mosaic:sanguinaria_canadensis_density_introduced_44a6
+  name: Sanguinaria canadensis density
+  entity_type: taxon
+  entity_term: NCBITaxon:3472
+  measured_attribute: density
+  state_or_change_qualifier: introduced
+- id: causal_mosaic:alliaria_petiolata_dominance_decreased_da51
+  name: Alliaria petiolata dominance
+  entity_type: taxon
+  entity_term: NCBITaxon:126270
+  measured_attribute: dominance
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:other_native_species_reestablishment_increased_b120
+  name: other native species reestablishment
+  entity_type: composite_variable
+  entity_term: other native species
+  measured_attribute: reestablishment
+  state_or_change_qualifier: increased
+- id: causal_mosaic:ecological_restoration_impact_increased_043f
+  name: ecological restoration impact
+  entity_type: management_intervention
+  entity_term: ecological restoration
+  measured_attribute: impact
+  state_or_change_qualifier: increased
+- id: causal_mosaic:existing_propagules_present_d6b7
+  name: existing propagules
+  entity_type: environmental_variable
+  entity_term: existing propagules
+  state_or_change_qualifier: present
+- id: causal_mosaic:other_native_species_regeneration_absent_fe0c
+  name: other native species regeneration
+  entity_type: composite_variable
+  entity_term: other native species
+  measured_attribute: regeneration
+  state_or_change_qualifier: absent
+- id: causal_mosaic:treatments_occurred_ae26
+  name: treatments
+  entity_type: management_intervention
+  entity_term: treatments
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:other_native_species_unchanged_9d66
+  name: other native species
+  entity_type: composite_variable
+  entity_term: other native species
+  state_or_change_qualifier: unchanged
+- id: causal_mosaic:other_exotics_unchanged_743d
+  name: other exotics
+  entity_type: composite_variable
+  entity_term: other exotics
+  state_or_change_qualifier: unchanged
+- id: causal_mosaic:ecological_restoration_timing_present_667d
+  name: ecological restoration timing
+  entity_type: management_intervention
+  entity_term: ecological restoration
+  measured_attribute: timing
+  state_or_change_qualifier: present
+- id: causal_mosaic:species_other_than_the_transplanted_sanguinaria_ca_12a5
+  name: species other than the transplanted Sanguinaria canadensis changes
+  entity_type: composite_variable
+  entity_term: species other than the transplanted Sanguinaria canadensis
+  measured_attribute: changes
+  state_or_change_qualifier: absent
+- id: causal_mosaic:planting_of_species_like_sanguinaria_canadensis_oc_dca3
+  name: planting of species like Sanguinaria canadensis
+  entity_type: management_intervention
+  entity_term: planting of species like Sanguinaria canadensis
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:spread_of_alliaria_petiolata_decreased_fbe8
+  name: spread of Alliaria petiolata
+  entity_type: environmental_process
+  entity_term: spread of Alliaria petiolata
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:local_barriers_present_45c6
+  name: local barriers
+  entity_type: environmental_process
+  entity_term: local barriers
+  state_or_change_qualifier: present
+- id: causal_mosaic:shrubs_and_trees_increased_7e65
+  name: shrubs and trees
+  entity_type: composite_variable
+  entity_term: shrubs and trees
+  state_or_change_qualifier: increased
+- id: causal_mosaic:forest_edge_ecosystem_structure_increased_1aa2
+  name: forest edge ecosystem structure
+  entity_type: composite_variable
+  entity_term: forest edge ecosystem
+  measured_attribute: structure
+  state_or_change_qualifier: increased
+- id: causal_mosaic:regeneration_of_other_native_species_occurred_9f19
+  name: regeneration of other native species
+  entity_type: environmental_process
+  entity_term: regeneration of other native species
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:restoration_occurred_e897
+  name: restoration
+  entity_type: management_intervention
+  entity_term: restoration
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:conservation_of_interior_forest_ecosystems_occurre_e30f
+  name: conservation of interior forest ecosystems
+  entity_type: management_intervention
+  entity_term: conservation of interior forest ecosystems
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:rate_of_active_and_passive_restoration_of_forest_e_ca4f
+  name: rate of active and passive restoration of forest edges
+  entity_type: environmental_process
+  entity_term: rate of active and passive restoration of forest edges
+  state_or_change_qualifier: increased
+- id: causal_mosaic:reduction_of_fragmentation_occurred_852d
+  name: reduction of fragmentation
+  entity_type: management_intervention
+  entity_term: reduction of fragmentation
+  state_or_change_qualifier: occurred
+edges:
+- id: causal_mosaic:edge_235a257f
+  subject: causal_mosaic:sanguinaria_canadensis_densities_introduced_f8e1
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_decreased_3c64
+  causal_language: direct_causal
+  original_sentence: As of 2000, multivariate analyses of variance with repeated measures
+    and simple analyses of variance indicated that initial S. canadensis densities
+    of as little as 5 ramets/m^2 suppressed A. petiolata.
+  philosophical_accounts:
+  - interventionist
+  - counterfactual
+  direction:
+    status: asserted
+    evidence_for_direction: experimental
+  strength:
+    status: explicitly_asserted
+    significance: significant
+    analysis_method: manova
+  comparator:
+  - status: implicitly_assumed
+    comparator_type: alternative_dose_level
+  dose_level: low
+  scope: assertional
+  context_dependence:
+    status: explicitly_asserted
+    scope_conditions:
+    - initial
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'amount: as little as 5 ramets/m^2; condition: initial; claim:
+    659c814880-2-6-c1'
+- id: causal_mosaic:edge_34d0a651
+  subject: causal_mosaic:sanguinaria_canadensis_densities_introduced_f8e1
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_numbers_of_late_spring_seedling_1cbd
+  causal_language: direct_causal
+  original_sentence: Initial S. canadensis densities of 9 and 11 ramets/m^2 resulted
+    in the lowest numbers of late-spring seedlings, numbers and sizes of year 1 and
+    2 rosettes, numbers and gross areas of stem leaves, numbers of flowering individuals,
+    number of flowers, number of fruits (siliques), and height at flowering.
+  philosophical_accounts:
+  - interventionist
+  - counterfactual
+  direction:
+    status: asserted
+    evidence_for_direction: experimental
+  comparator:
+  - status: implicitly_assumed
+    comparator_type: alternative_dose_level
+  dose_level: high
+  scope: assertional
+  context_dependence:
+    status: explicitly_asserted
+    scope_conditions:
+    - initial
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'condition: initial; claim: 659c814880-2-7-c1'
+- id: causal_mosaic:edge_746f31cc
+  subject: causal_mosaic:sanguinaria_canadensis_densities_introduced_f8e1
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_numbers_of_year_1_and_2_rosette_4625
+  causal_language: direct_causal
+  original_sentence: Initial S. canadensis densities of 9 and 11 ramets/m^2 resulted
+    in the lowest numbers of late-spring seedlings, numbers and sizes of year 1 and
+    2 rosettes, numbers and gross areas of stem leaves, numbers of flowering individuals,
+    number of flowers, number of fruits (siliques), and height at flowering.
+  philosophical_accounts:
+  - interventionist
+  - counterfactual
+  direction:
+    status: asserted
+    evidence_for_direction: experimental
+  comparator:
+  - status: implicitly_assumed
+    comparator_type: alternative_dose_level
+  dose_level: high
+  scope: assertional
+  context_dependence:
+    status: explicitly_asserted
+    scope_conditions:
+    - initial
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'condition: initial; claim: 659c814880-2-7-c2'
+- id: causal_mosaic:edge_a88875e5
+  subject: causal_mosaic:sanguinaria_canadensis_densities_introduced_f8e1
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_sizes_of_year_1_and_2_rosettes__1cde
+  causal_language: direct_causal
+  original_sentence: Initial S. canadensis densities of 9 and 11 ramets/m^2 resulted
+    in the lowest numbers of late-spring seedlings, numbers and sizes of year 1 and
+    2 rosettes, numbers and gross areas of stem leaves, numbers of flowering individuals,
+    number of flowers, number of fruits (siliques), and height at flowering.
+  philosophical_accounts:
+  - interventionist
+  - counterfactual
+  direction:
+    status: asserted
+    evidence_for_direction: experimental
+  comparator:
+  - status: implicitly_assumed
+    comparator_type: alternative_dose_level
+  dose_level: high
+  scope: assertional
+  context_dependence:
+    status: explicitly_asserted
+    scope_conditions:
+    - initial
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'condition: initial; claim: 659c814880-2-7-c3'
+- id: causal_mosaic:edge_78602587
+  subject: causal_mosaic:sanguinaria_canadensis_densities_introduced_f8e1
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_numbers_of_stem_leaves_decrease_7e75
+  causal_language: direct_causal
+  original_sentence: Initial S. canadensis densities of 9 and 11 ramets/m^2 resulted
+    in the lowest numbers of late-spring seedlings, numbers and sizes of year 1 and
+    2 rosettes, numbers and gross areas of stem leaves, numbers of flowering individuals,
+    number of flowers, number of fruits (siliques), and height at flowering.
+  philosophical_accounts:
+  - interventionist
+  - counterfactual
+  direction:
+    status: asserted
+    evidence_for_direction: experimental
+  comparator:
+  - status: implicitly_assumed
+    comparator_type: alternative_dose_level
+  dose_level: high
+  scope: assertional
+  context_dependence:
+    status: explicitly_asserted
+    scope_conditions:
+    - initial
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'condition: initial; claim: 659c814880-2-7-c4'
+- id: causal_mosaic:edge_4365475f
+  subject: causal_mosaic:sanguinaria_canadensis_densities_introduced_f8e1
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_gross_areas_of_stem_leaves_decr_655f
+  causal_language: direct_causal
+  original_sentence: Initial S. canadensis densities of 9 and 11 ramets/m^2 resulted
+    in the lowest numbers of late-spring seedlings, numbers and sizes of year 1 and
+    2 rosettes, numbers and gross areas of stem leaves, numbers of flowering individuals,
+    number of flowers, number of fruits (siliques), and height at flowering.
+  philosophical_accounts:
+  - interventionist
+  - counterfactual
+  direction:
+    status: asserted
+    evidence_for_direction: experimental
+  comparator:
+  - status: implicitly_assumed
+    comparator_type: alternative_dose_level
+  dose_level: high
+  scope: assertional
+  context_dependence:
+    status: explicitly_asserted
+    scope_conditions:
+    - initial
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'condition: initial; claim: 659c814880-2-7-c5'
+- id: causal_mosaic:edge_9817b599
+  subject: causal_mosaic:sanguinaria_canadensis_densities_introduced_f8e1
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_numbers_of_flowering_individual_5d00
+  causal_language: direct_causal
+  original_sentence: Initial S. canadensis densities of 9 and 11 ramets/m^2 resulted
+    in the lowest numbers of late-spring seedlings, numbers and sizes of year 1 and
+    2 rosettes, numbers and gross areas of stem leaves, numbers of flowering individuals,
+    number of flowers, number of fruits (siliques), and height at flowering.
+  philosophical_accounts:
+  - interventionist
+  - counterfactual
+  direction:
+    status: asserted
+    evidence_for_direction: experimental
+  comparator:
+  - status: implicitly_assumed
+    comparator_type: alternative_dose_level
+  dose_level: high
+  scope: assertional
+  context_dependence:
+    status: explicitly_asserted
+    scope_conditions:
+    - initial
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'condition: initial; claim: 659c814880-2-7-c6'
+- id: causal_mosaic:edge_53511082
+  subject: causal_mosaic:sanguinaria_canadensis_densities_introduced_f8e1
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_number_of_flowers_decreased_9266
+  causal_language: direct_causal
+  original_sentence: Initial S. canadensis densities of 9 and 11 ramets/m^2 resulted
+    in the lowest numbers of late-spring seedlings, numbers and sizes of year 1 and
+    2 rosettes, numbers and gross areas of stem leaves, numbers of flowering individuals,
+    number of flowers, number of fruits (siliques), and height at flowering.
+  philosophical_accounts:
+  - interventionist
+  - counterfactual
+  direction:
+    status: asserted
+    evidence_for_direction: experimental
+  comparator:
+  - status: implicitly_assumed
+    comparator_type: alternative_dose_level
+  dose_level: high
+  scope: assertional
+  context_dependence:
+    status: explicitly_asserted
+    scope_conditions:
+    - initial
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'condition: initial; claim: 659c814880-2-7-c7'
+- id: causal_mosaic:edge_d93eb9ac
+  subject: causal_mosaic:sanguinaria_canadensis_densities_introduced_f8e1
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_number_of_fruits_siliques_decre_e151
+  causal_language: direct_causal
+  original_sentence: Initial S. canadensis densities of 9 and 11 ramets/m^2 resulted
+    in the lowest numbers of late-spring seedlings, numbers and sizes of year 1 and
+    2 rosettes, numbers and gross areas of stem leaves, numbers of flowering individuals,
+    number of flowers, number of fruits (siliques), and height at flowering.
+  philosophical_accounts:
+  - interventionist
+  - counterfactual
+  direction:
+    status: asserted
+    evidence_for_direction: experimental
+  comparator:
+  - status: implicitly_assumed
+    comparator_type: alternative_dose_level
+  dose_level: high
+  scope: assertional
+  context_dependence:
+    status: explicitly_asserted
+    scope_conditions:
+    - initial
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'condition: initial; claim: 659c814880-2-7-c8'
+- id: causal_mosaic:edge_2d01e3ec
+  subject: causal_mosaic:sanguinaria_canadensis_densities_introduced_f8e1
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_height_at_flowering_decreased_3197
+  causal_language: direct_causal
+  original_sentence: Initial S. canadensis densities of 9 and 11 ramets/m^2 resulted
+    in the lowest numbers of late-spring seedlings, numbers and sizes of year 1 and
+    2 rosettes, numbers and gross areas of stem leaves, numbers of flowering individuals,
+    number of flowers, number of fruits (siliques), and height at flowering.
+  philosophical_accounts:
+  - interventionist
+  - counterfactual
+  direction:
+    status: asserted
+    evidence_for_direction: experimental
+  comparator:
+  - status: implicitly_assumed
+    comparator_type: alternative_dose_level
+  dose_level: high
+  scope: assertional
+  context_dependence:
+    status: explicitly_asserted
+    scope_conditions:
+    - initial
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'condition: initial; claim: 659c814880-2-7-c9'
+- id: causal_mosaic:edge_567ee2fb
+  subject: causal_mosaic:transplanting_sanguinaria_canadensis_occurred_e9a8
+  predicate: prevents
+  object: causal_mosaic:spread_of_alliaria_petiolata_occurred_6d0a
+  causal_language: direct_causal
+  original_sentence: While it remains to be tested whether this will continue and
+    if the reestablishment of S. canadensis will help reassemble forest ecosystems,
+    the experiments indicated that transplanting S. canadensis was effective at mitigating
+    the spread of A. petiolata.
+  philosophical_accounts:
+  - interventionist
+  - counterfactual
+  direction:
+    status: asserted
+    evidence_for_direction: experimental
+  comparator:
+  - status: implicitly_assumed
+    comparator_type: untreated_control
+  scope: assertional
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'claim: 659c814880-2-8-c1'
+- id: causal_mosaic:edge_42e84716
+  subject: causal_mosaic:exotic_species_occurred_a1a5
+  predicate: causes
+  object: causal_mosaic:spring_ephemerals_decreased_edf5
+  causal_language: uncertain_causal
+  original_sentence: Of particular concern is that exotic species may extirpate spring
+    ephemerals comprising the "vernal dam."
+  philosophical_accounts:
+  - counterfactual
+  direction:
+    status: uncertain
+    evidence_for_direction: theoretical
+  scope: contingent
+  evidential_basis:
+    evidence_types:
+    - theoretical
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'hedge: may; claim: 659c814880-3-6-c1'
+- id: causal_mosaic:edge_699c42b3
+  subject: causal_mosaic:alliaria_petiolata_occurred_e015
+  predicate: causes
+  object: causal_mosaic:microclimate_increased_731d
+  causal_language: uncertain_causal
+  original_sentence: When an exotic species like A. petiolata invades and dominates,
+    it tends to alter the microclimate to its own benefit.
+  philosophical_accounts:
+  - mechanistic
+  direction:
+    status: uncertain
+    evidence_for_direction: theoretical
+  scope: prototypical
+  context_dependence:
+    status: explicitly_asserted
+    scope_conditions:
+    - to its own benefit
+  evidential_basis:
+    evidence_types:
+    - theoretical
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'hedge: tends to; condition: to its own benefit; claim: 659c814880-3-10-c1'
+- id: causal_mosaic:edge_765d56e6
+  subject: causal_mosaic:alliaria_petiolata_occurred_e015
+  predicate: causes
+  object: causal_mosaic:open_edges_increased_8ab2
+  causal_language: direct_causal
+  original_sentence: The open edges that A. petiolata colonize and then exacerbate
+    leave the forests more vulnerable to windthrow and to more permanent changes in
+    temperature, humidity, and light that promote further invasion of exotics and
+    retreat of natives adapted to forest environments.
+  philosophical_accounts:
+  - mechanistic
+  direction:
+    status: asserted
+    evidence_for_direction: theoretical
+  scope: prototypical
+  evidential_basis:
+    evidence_types:
+    - theoretical
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'claim: 659c814880-3-13-c1'
+- id: causal_mosaic:edge_69042d45
+  subject: causal_mosaic:open_edges_increased_8ab2
+  predicate: causes
+  object: causal_mosaic:forests_vulnerability_to_windthrow_increased_4fe7
+  causal_language: direct_causal
+  original_sentence: The open edges that A. petiolata colonize and then exacerbate
+    leave the forests more vulnerable to windthrow and to more permanent changes in
+    temperature, humidity, and light that promote further invasion of exotics and
+    retreat of natives adapted to forest environments.
+  philosophical_accounts:
+  - mechanistic
+  direction:
+    status: asserted
+    evidence_for_direction: theoretical
+  scope: prototypical
+  evidential_basis:
+    evidence_types:
+    - theoretical
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'claim: 659c814880-3-13-c2'
+- id: causal_mosaic:edge_7023b35c
+  subject: causal_mosaic:open_edges_increased_8ab2
+  predicate: causes
+  object: causal_mosaic:temperature_increased_e798
+  causal_language: direct_causal
+  original_sentence: The open edges that A. petiolata colonize and then exacerbate
+    leave the forests more vulnerable to windthrow and to more permanent changes in
+    temperature, humidity, and light that promote further invasion of exotics and
+    retreat of natives adapted to forest environments.
+  philosophical_accounts:
+  - mechanistic
+  direction:
+    status: asserted
+    evidence_for_direction: theoretical
+  scope: prototypical
+  context_dependence:
+    status: explicitly_asserted
+    scope_conditions:
+    - more permanent changes
+  evidential_basis:
+    evidence_types:
+    - theoretical
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'condition: more permanent changes; claim: 659c814880-3-13-c3'
+- id: causal_mosaic:edge_fa3c6e19
+  subject: causal_mosaic:open_edges_increased_8ab2
+  predicate: causes
+  object: causal_mosaic:humidity_increased_14e0
+  causal_language: direct_causal
+  original_sentence: The open edges that A. petiolata colonize and then exacerbate
+    leave the forests more vulnerable to windthrow and to more permanent changes in
+    temperature, humidity, and light that promote further invasion of exotics and
+    retreat of natives adapted to forest environments.
+  philosophical_accounts:
+  - mechanistic
+  direction:
+    status: asserted
+    evidence_for_direction: theoretical
+  scope: prototypical
+  context_dependence:
+    status: explicitly_asserted
+    scope_conditions:
+    - more permanent changes
+  evidential_basis:
+    evidence_types:
+    - theoretical
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'condition: more permanent changes; claim: 659c814880-3-13-c4'
+- id: causal_mosaic:edge_9f30e2cd
+  subject: causal_mosaic:open_edges_increased_8ab2
+  predicate: causes
+  object: causal_mosaic:light_increased_1730
+  causal_language: direct_causal
+  original_sentence: The open edges that A. petiolata colonize and then exacerbate
+    leave the forests more vulnerable to windthrow and to more permanent changes in
+    temperature, humidity, and light that promote further invasion of exotics and
+    retreat of natives adapted to forest environments.
+  philosophical_accounts:
+  - mechanistic
+  direction:
+    status: asserted
+    evidence_for_direction: theoretical
+  scope: prototypical
+  context_dependence:
+    status: explicitly_asserted
+    scope_conditions:
+    - more permanent changes
+  evidential_basis:
+    evidence_types:
+    - theoretical
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'condition: more permanent changes; claim: 659c814880-3-13-c5'
+- id: causal_mosaic:edge_1bddb5a4
+  subject: causal_mosaic:changes_in_temperature_humidity_and_light_occurred_a983
+  predicate: causes
+  object: causal_mosaic:invasion_of_exotics_increased_38ba
+  causal_language: direct_causal
+  original_sentence: The open edges that A. petiolata colonize and then exacerbate
+    leave the forests more vulnerable to windthrow and to more permanent changes in
+    temperature, humidity, and light that promote further invasion of exotics and
+    retreat of natives adapted to forest environments.
+  philosophical_accounts:
+  - mechanistic
+  direction:
+    status: asserted
+    evidence_for_direction: theoretical
+  scope: prototypical
+  evidential_basis:
+    evidence_types:
+    - theoretical
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'claim: 659c814880-3-13-c6'
+- id: causal_mosaic:edge_5e82942a
+  subject: causal_mosaic:changes_in_temperature_humidity_and_light_occurred_a983
+  predicate: causes
+  object: causal_mosaic:natives_adapted_to_forest_environments_decreased_8e4e
+  causal_language: direct_causal
+  original_sentence: The open edges that A. petiolata colonize and then exacerbate
+    leave the forests more vulnerable to windthrow and to more permanent changes in
+    temperature, humidity, and light that promote further invasion of exotics and
+    retreat of natives adapted to forest environments.
+  philosophical_accounts:
+  - mechanistic
+  direction:
+    status: asserted
+    evidence_for_direction: theoretical
+  scope: prototypical
+  evidential_basis:
+    evidence_types:
+    - theoretical
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'claim: 659c814880-3-13-c7'
+- id: causal_mosaic:edge_45e4c5a4
+  subject: causal_mosaic:invasion_by_alliaria_petiolata_occurred_585f
+  predicate: associated_with
+  object: causal_mosaic:sanguinaria_canadensis_present_8c29
+  causal_language: associational
+  original_sentence: There is some support for my anecdotal observation that S. canadensis
+    seems to be one of the few species that can withstand invasion by A. petiolata.
+  philosophical_accounts:
+  - regularity
+  scope: assertional
+  evidential_basis:
+    evidence_types:
+    - practitioner_experience
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'hedge: seems to be; adjusted to fit the schema: causal_language
+    uncertain_causal -> associational (associated_with); claim: 659c814880-3-19-c1'
+- id: causal_mosaic:edge_c2ac2503
+  subject: causal_mosaic:sanguinaria_canadensis_present_8c29
+  predicate: enables
+  object: causal_mosaic:competition_with_alliaria_petiolata_occurred_73db
+  causal_language: uncertain_causal
+  original_sentence: S. canadensis could be used to successfully compete with exotic
+    A. petiolata.
+  philosophical_accounts:
+  - agency
+  direction:
+    status: uncertain
+    evidence_for_direction: theoretical
+  scope: contingent
+  evidential_basis:
+    evidence_types:
+    - theoretical
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'hedge: could be used to; claim: 659c814880-3-23-c1'
+- id: causal_mosaic:edge_c94f9d3c
+  subject: causal_mosaic:sanguinaria_canadensis_absent_adf1
+  predicate: associated_with
+  object: causal_mosaic:competitive_exclusion_occurred_53d6
+  causal_language: associational
+  original_sentence: This may have been because S. canadensis was competitively excluded,
+    the microenvironment could not support this species, or it may have been a stochastic
+    event.
+  philosophical_accounts:
+  - mechanistic
+  scope: contingent
+  evidential_basis:
+    evidence_types:
+    - theoretical
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'hedge: may have been; adjusted to fit the schema: causal_language
+    uncertain_causal -> associational (associated_with); claim: 659c814880-5-5-c1'
+- id: causal_mosaic:edge_ccfdb0f5
+  subject: causal_mosaic:microenvironment_ec41
+  predicate: prevents
+  object: causal_mosaic:sanguinaria_canadensis_absent_adf1
+  causal_language: uncertain_causal
+  original_sentence: This may have been because S. canadensis was competitively excluded,
+    the microenvironment could not support this species, or it may have been a stochastic
+    event.
+  philosophical_accounts:
+  - mechanistic
+  direction:
+    status: uncertain
+    evidence_for_direction: theoretical
+  scope: contingent
+  evidential_basis:
+    evidence_types:
+    - theoretical
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'hedge: could not; claim: 659c814880-5-5-c2'
+- id: causal_mosaic:edge_110f75b2
+  subject: causal_mosaic:stochastic_event_occurred_a695
+  predicate: causes
+  object: causal_mosaic:sanguinaria_canadensis_absent_adf1
+  causal_language: uncertain_causal
+  original_sentence: This may have been because S. canadensis was competitively excluded,
+    the microenvironment could not support this species, or it may have been a stochastic
+    event.
+  philosophical_accounts:
+  - probabilistic
+  direction:
+    status: uncertain
+    evidence_for_direction: theoretical
+  scope: contingent
+  evidential_basis:
+    evidence_types:
+    - theoretical
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'hedge: may have been; claim: 659c814880-5-5-c3'
+- id: causal_mosaic:edge_11443c74
+  subject: causal_mosaic:transplanting_within_same_clod_occurred_5c8c
+  predicate: enables
+  object: causal_mosaic:assessment_initial_size_occurred_827c
+  causal_language: direct_causal
+  original_sentence: This allowed assessment of initial size, facilitated survival,
+    and reduced transplant shock.
+  philosophical_accounts:
+  - interventionist
+  direction:
+    status: asserted
+    evidence_for_direction: experimental
+  scope: assertional
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'claim: 659c814880-6-9-c1'
+- id: causal_mosaic:edge_43805766
+  subject: causal_mosaic:transplanting_within_same_clod_occurred_5c8c
+  predicate: enables
+  object: causal_mosaic:survival_increased_8c88
+  causal_language: direct_causal
+  original_sentence: This allowed assessment of initial size, facilitated survival,
+    and reduced transplant shock.
+  philosophical_accounts:
+  - interventionist
+  direction:
+    status: asserted
+    evidence_for_direction: experimental
+  scope: assertional
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'claim: 659c814880-6-9-c2'
+- id: causal_mosaic:edge_7710fe58
+  subject: causal_mosaic:transplanting_within_same_clod_occurred_5c8c
+  predicate: causes
+  object: causal_mosaic:transplant_shock_decreased_17f0
+  causal_language: direct_causal
+  original_sentence: This allowed assessment of initial size, facilitated survival,
+    and reduced transplant shock.
+  philosophical_accounts:
+  - interventionist
+  direction:
+    status: asserted
+    evidence_for_direction: experimental
+  scope: assertional
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'claim: 659c814880-6-9-c3'
+- id: causal_mosaic:edge_6b5d6ffe
+  subject: causal_mosaic:densities_introduced_5242
+  predicate: enables
+  object: causal_mosaic:alliaria_petiolata_decreased_3c64
+  causal_language: uncertain_causal
+  original_sentence: The two highest densities chosen were beyond what is found locally,
+    but these densities might be useful or even necessary in restoration approaches
+    designed to manage A. petiolata.
+  philosophical_accounts:
+  - interventionist
+  direction:
+    status: uncertain
+    evidence_for_direction: theoretical
+  dose_level: high
+  scope: contingent
+  context_dependence:
+    status: explicitly_asserted
+    scope_conditions:
+    - in restoration approaches designed to manage A. petiolata
+  evidential_basis:
+    evidence_types:
+    - expert_judgment
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'hedge: might be; condition: in restoration approaches designed
+    to manage A. petiolata; claim: 659c814880-6-14-c1'
+- id: causal_mosaic:edge_bfddd227
+  subject: causal_mosaic:destructive_sampling_occurred_b822
+  predicate: causes
+  object: causal_mosaic:population_dynamics_decreased_2bd5
+  causal_language: direct_causal
+  original_sentence: This was because the destructive sampling and soil disturbance
+    required would have affected the population dynamics of both the species and made
+    it difficult to assess the impact of planting S. canadensis on A. petiolata.
+  philosophical_accounts:
+  - mechanistic
+  direction:
+    status: asserted
+    evidence_for_direction: theoretical
+  scope: contingent
+  evidential_basis:
+    evidence_types:
+    - theoretical
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'claim: 659c814880-7-11-c1'
+- id: causal_mosaic:edge_d9fbf94a
+  subject: causal_mosaic:destructive_sampling_occurred_b822
+  predicate: prevents
+  object: causal_mosaic:assessment_impact_of_planting_s_canadensis_on_a_pe_46f9
+  causal_language: direct_causal
+  original_sentence: This was because the destructive sampling and soil disturbance
+    required would have affected the population dynamics of both the species and made
+    it difficult to assess the impact of planting S. canadensis on A. petiolata.
+  philosophical_accounts:
+  - mechanistic
+  direction:
+    status: asserted
+    evidence_for_direction: theoretical
+  scope: contingent
+  evidential_basis:
+    evidence_types:
+    - theoretical
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'claim: 659c814880-7-11-c2'
+- id: causal_mosaic:edge_9e38d912
+  subject: causal_mosaic:sanguinaria_canadensis_occurred_2f69
+  predicate: causes
+  object: causal_mosaic:sanguinaria_canadensis_number_of_leaves_increased_8fa1
+  causal_language: direct_causal
+  original_sentence: With time the numbers of leaves emerging from S. canadensis rose
+    most rapidly from the ramets planted in initial densities of 7, 9, and 11 ramets/m^2
+    (Fig. 2).
+  philosophical_accounts:
+  - interventionist
+  - probabilistic
+  direction:
+    status: asserted
+    evidence_for_direction: experimental
+  comparator:
+  - status: implicitly_assumed
+    comparator_type: alternative_dose_level
+  dose_level: intermediate
+  scope: assertional
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'claim: 659c814880-9-2-c1'
+- id: causal_mosaic:edge_b8a51e0a
+  subject: causal_mosaic:sanguinaria_canadensis_initial_density_occurred_f1d5
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_occurred_e015
+  causal_language: direct_causal
+  original_sentence: The results for the competition experiments generally showed
+    that the initial densities of S. canadensis had different effects on A. petiolata
+    in subsequent years (Table 1).
+  philosophical_accounts:
+  - interventionist
+  - probabilistic
+  direction:
+    status: asserted
+    evidence_for_direction: experimental
+  comparator:
+  - status: implicitly_assumed
+    comparator_type: alternative_dose_level
+  scope: assertional
+  context_dependence:
+    status: explicitly_asserted
+    scope_conditions:
+    - in subsequent years
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'hedge: generally; condition: in subsequent years; claim: 659c814880-9-3-c1'
+- id: causal_mosaic:edge_00a0f024
+  subject: causal_mosaic:competition_with_sanguinaria_canadensis_occurred_e21b
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_population_occurred_9dd1
+  causal_language: direct_causal
+  original_sentence: The significant time × density interactions indicated that the
+    effects of initial densities changed over time as the populations of A. petiolata
+    were affected by competition with S. canadensis after the first season.
+  philosophical_accounts:
+  - interventionist
+  - mechanistic
+  direction:
+    status: asserted
+    evidence_for_direction: experimental
+  strength:
+    status: explicitly_asserted
+    significance: significant
+  comparator:
+  - status: implicitly_assumed
+    comparator_type: spatial_or_temporal_control
+  scope: assertional
+  context_dependence:
+    status: explicitly_asserted
+    scope_conditions:
+    - after the first season
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'condition: after the first season; claim: 659c814880-9-4-c1'
+- id: causal_mosaic:edge_97ccc5c3
+  subject: causal_mosaic:sanguinaria_canadensis_initial_density_occurred_f1d5
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_number_of_seedlings_unchanged_ea6d
+  negated: true
+  causal_language: no_relationship
+  original_sentence: The only variables not affected were number of seedlings in early
+    spring, number of seedlings in autumn, change in numbers of seedlings from autumn
+    to spring, change in number of year 2 rosettes from early to late spring.
+  philosophical_accounts:
+  - interventionist
+  - counterfactual
+  strength:
+    status: explicitly_asserted
+    significance: not_significant
+  comparator:
+  - status: implicitly_assumed
+    comparator_type: alternative_dose_level
+  scope: assertional
+  context_dependence:
+    status: explicitly_asserted
+    scope_conditions:
+    - in early spring
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'condition: in early spring; claim: 659c814880-9-5-c1'
+- id: causal_mosaic:edge_8de33632
+  subject: causal_mosaic:sanguinaria_canadensis_initial_density_occurred_f1d5
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_change_in_numbers_of_seedlings__8778
+  negated: true
+  causal_language: no_relationship
+  original_sentence: The only variables not affected were number of seedlings in early
+    spring, number of seedlings in autumn, change in numbers of seedlings from autumn
+    to spring, change in number of year 2 rosettes from early to late spring.
+  philosophical_accounts:
+  - interventionist
+  - counterfactual
+  strength:
+    status: explicitly_asserted
+    significance: not_significant
+  comparator:
+  - status: implicitly_assumed
+    comparator_type: alternative_dose_level
+  scope: assertional
+  context_dependence:
+    status: explicitly_asserted
+    scope_conditions:
+    - from autumn to spring
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'condition: from autumn to spring; claim: 659c814880-9-5-c3'
+- id: causal_mosaic:edge_434cbbd4
+  subject: causal_mosaic:sanguinaria_canadensis_initial_density_occurred_f1d5
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_change_in_number_of_year_2_rose_d8f2
+  negated: true
+  causal_language: no_relationship
+  original_sentence: The only variables not affected were number of seedlings in early
+    spring, number of seedlings in autumn, change in numbers of seedlings from autumn
+    to spring, change in number of year 2 rosettes from early to late spring.
+  philosophical_accounts:
+  - interventionist
+  - counterfactual
+  strength:
+    status: explicitly_asserted
+    significance: not_significant
+  comparator:
+  - status: implicitly_assumed
+    comparator_type: alternative_dose_level
+  scope: assertional
+  context_dependence:
+    status: explicitly_asserted
+    scope_conditions:
+    - from early to late spring
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'condition: from early to late spring; claim: 659c814880-9-5-c4'
+- id: causal_mosaic:edge_68b5b3eb
+  subject: causal_mosaic:sanguinaria_canadensis_initial_density_occurred_f1d5
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_decreased_3c64
+  causal_language: direct_causal
+  original_sentence: Generally, initial S. canadensis densities of 7, 9, and 11 ramets/m^2
+    suppressed A. petiolata most (Tables 1-3; Figs. 3 & 4).
+  philosophical_accounts:
+  - interventionist
+  - counterfactual
+  direction:
+    status: asserted
+    evidence_for_direction: experimental
+  comparator:
+  - status: implicitly_assumed
+    comparator_type: alternative_dose_level
+  dose_level: intermediate
+  scope: assertional
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'hedge: Generally; claim: 659c814880-9-7-c1'
+- id: causal_mosaic:edge_baf3016c
+  subject: causal_mosaic:sanguinaria_canadensis_initial_density_occurred_f1d5
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_variables_unchanged_14aa
+  negated: true
+  causal_language: no_relationship
+  original_sentence: When within-year ANOVAs were run for the 2000 data, there were
+    no significant differences on most variables measured for A. petiolata among initial
+    S. canadensis densities of 9, 11, 15, and 20 ramets/m^2, though 9 and 11 ramets/m^2
+    tended to be the most effective, e.g., see the response of the numbers of seedlings
+    in late spring and leaf area in Tables 1–3.
+  philosophical_accounts:
+  - interventionist
+  - counterfactual
+  strength:
+    status: explicitly_asserted
+    significance: not_significant
+    analysis_method: anova
+  comparator:
+  - status: implicitly_assumed
+    comparator_type: alternative_dose_level
+  dose_level: high
+  scope: assertional
+  context_dependence:
+    status: explicitly_asserted
+    scope_conditions:
+    - in 2000
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'condition: in 2000; claim: 659c814880-9-8-c1'
+- id: causal_mosaic:edge_89254d35
+  subject: causal_mosaic:sanguinaria_canadensis_present_8c29
+  predicate: prevents
+  object: causal_mosaic:alliaria_petiolata_present_882e
+  negated: true
+  causal_language: no_relationship
+  original_sentence: At lower initial densities (3 ramets/m^2 or less), S. canadensis
+    usually could not compete with A. petiolata.
+  philosophical_accounts:
+  - interventionist
+  - counterfactual
+  comparator:
+  - status: implicitly_assumed
+    comparator_type: alternative_dose_level
+  dose_level: low
+  scope: assertional
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'hedge: usually; amount: 3 ramets/m^2 or less; claim: 659c814880-9-9-c1'
+- id: causal_mosaic:edge_cbc96983
+  subject: causal_mosaic:sanguinaria_canadensis_present_8c29
+  predicate: causes
+  object: causal_mosaic:sanguinaria_canadensis_decreased_bc37
+  causal_language: uncertain_causal
+  original_sentence: At the two highest initial densities (15 and 20 ramets/m^2),
+    S. canadensis ultimately declined, probably through density-dependent intraspecific
+    competition, and more seedlings and rosettes of A. petiolata survived to compete
+    with S. canadensis.
+  philosophical_accounts:
+  - interventionist
+  - mechanistic
+  direction:
+    status: uncertain
+    evidence_for_direction: experimental
+  comparator:
+  - status: implicitly_assumed
+    comparator_type: alternative_dose_level
+  dose_level: high
+  mediation:
+    status: explicitly_asserted
+    mediator_node_ids:
+    - causal_mosaic:density_dependent_intraspecific_competition_occurr_a926
+    pathway_description: High initial densities lead to density-dependent intraspecific
+      competition, causing the S. canadensis population to decline.
+  scope: assertional
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - mechanism
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'hedge: probably; amount: 15 and 20 ramets/m^2; claim: 659c814880-9-10-c1'
+- id: causal_mosaic:edge_876c143a
+  subject: causal_mosaic:sanguinaria_canadensis_present_8c29
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_survival_increased_f0dd
+  causal_language: direct_causal
+  original_sentence: At the two highest initial densities (15 and 20 ramets/m^2),
+    S. canadensis ultimately declined, probably through density-dependent intraspecific
+    competition, and more seedlings and rosettes of A. petiolata survived to compete
+    with S. canadensis.
+  philosophical_accounts:
+  - interventionist
+  - counterfactual
+  direction:
+    status: asserted
+    evidence_for_direction: experimental
+  comparator:
+  - status: implicitly_assumed
+    comparator_type: alternative_dose_level
+  dose_level: high
+  scope: assertional
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'amount: 15 and 20 ramets/m^2; claim: 659c814880-9-10-c2'
+- id: causal_mosaic:edge_852c9bd8
+  subject: causal_mosaic:sanguinaria_canadensis_present_8c29
+  predicate: prevents
+  object: causal_mosaic:alliaria_petiolata_present_882e
+  negated: true
+  causal_language: no_relationship
+  original_sentence: By 2000, this meant that the higher densities of S. canadensis
+    provided no additional benefit in suppressing A. petiolata and fared slightly,
+    but not significantly, worse than densities of 5, 7, 9, and 11 ramets/m^2.
+  philosophical_accounts:
+  - interventionist
+  - counterfactual
+  strength:
+    status: explicitly_asserted
+    significance: not_significant
+  comparator:
+  - status: explicitly_asserted
+    comparator_type: alternative_dose_level
+    comparator_description: densities of 5, 7, 9, and 11 ramets/m^2
+  dose_level: high
+  scope: assertional
+  context_dependence:
+    status: explicitly_asserted
+    scope_conditions:
+    - by 2000
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'amount: higher densities; condition: by 2000; compared to: densities
+    of 5, 7, 9, and 11 ramets/m^2; claim: 659c814880-9-11-c1'
+- id: causal_mosaic:edge_42be6c59
+  subject: causal_mosaic:sanguinaria_canadensis_present_8c29
+  predicate: contributes_to
+  object: causal_mosaic:alliaria_petiolata_decreased_3c64
+  causal_language: direct_causal
+  original_sentence: The increase in the number of leaves of S. canadensis at initial
+    intermediate densities of 9 and 11 ramets/m^2 (Fig. 2) to levels equal to or near
+    the highest initial density of 20 ramets/m^2 indicates that these intermediate
+    densities were most useful in competing with A. petiolata.
+  philosophical_accounts:
+  - interventionist
+  - counterfactual
+  direction:
+    status: asserted
+    evidence_for_direction: experimental
+  dose_level: intermediate
+  mediation:
+    status: explicitly_asserted
+    mediator_node_ids:
+    - causal_mosaic:number_of_leaves_increased_244d
+    pathway_description: Intermediate densities of S. canadensis increased leaf number
+      to levels comparable to the highest density, enhancing competition against A.
+      petiolata.
+  scope: assertional
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - mechanism
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'amount: 9 and 11 ramets/m^2; claim: 659c814880-9-12-c1'
+- id: causal_mosaic:edge_3f66e297
+  subject: causal_mosaic:seed_bank_present_1a8c
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_emergence_unchanged_65fe
+  causal_language: uncertain_causal
+  original_sentence: Early-spring emergence of seedlings in A. petiolata remained
+    relatively constant, probably indicating that an existing, extensive seed bank
+    persisted throughout and was not affected after only 4 years.
+  philosophical_accounts:
+  - mechanistic
+  direction:
+    status: uncertain
+    evidence_for_direction: experimental
+  scope: contingent
+  context_dependence:
+    status: explicitly_asserted
+    scope_conditions:
+    - early-spring
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'hedge: probably; condition: early-spring; claim: 659c814880-9-14-c1'
+- id: causal_mosaic:edge_f5f3cfd4
+  subject: causal_mosaic:sanguinaria_canadensis_leafing_occurred_e921
+  predicate: prevents
+  object: causal_mosaic:alliaria_petiolata_germination_decreased_d0a1
+  negated: true
+  causal_language: no_relationship
+  original_sentence: Additionally, S. canadensis probably leafs too late to suppress
+    most seed germination and seedling emergence in A. petiolata.
+  philosophical_accounts:
+  - mechanistic
+  scope: contingent
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'hedge: probably; claim: 659c814880-9-16-c1'
+- id: causal_mosaic:edge_bb203097
+  subject: causal_mosaic:sanguinaria_canadensis_leafing_occurred_e921
+  predicate: prevents
+  object: causal_mosaic:alliaria_petiolata_emergence_decreased_3c2c
+  negated: true
+  causal_language: no_relationship
+  original_sentence: Additionally, S. canadensis probably leafs too late to suppress
+    most seed germination and seedling emergence in A. petiolata.
+  philosophical_accounts:
+  - mechanistic
+  scope: contingent
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'hedge: probably; claim: 659c814880-9-16-c2'
+- id: causal_mosaic:edge_1164a401
+  subject: causal_mosaic:sanguinaria_canadensis_densities_present_9f72
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_seedlings_decreased_697d
+  causal_language: direct_causal
+  original_sentence: However, leafing at (initial) densities of S. canadensis above
+    7 ramets/m^2 was early enough to kill significantly more seedlings of A. petiolata
+    before they matured; both the numbers of late-spring seedlings and the change
+    in numbers of seedlings between early and late spring declined significantly at
+    these densities by 2000 (Tables 1 & 3; Fig. 3).
+  philosophical_accounts:
+  - interventionist
+  - mechanistic
+  - probabilistic
+  direction:
+    status: asserted
+    evidence_for_direction: experimental
+  strength:
+    status: explicitly_asserted
+    significance: significant
+  comparator:
+  - status: implicitly_assumed
+    comparator_type: alternative_dose_level
+  dose_level: high
+  mediation:
+    status: explicitly_asserted
+    mediator_node_ids:
+    - causal_mosaic:early_leafing_of_sanguinaria_canadensis_occurred_9f22
+    pathway_description: Early leafing of S. canadensis at high densities kills A.
+      petiolata seedlings before they mature.
+  scope: assertional
+  context_dependence:
+    status: explicitly_asserted
+    scope_conditions:
+    - before they matured
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - mechanism
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'amount: above 7 ramets/m^2; condition: before they matured; claim:
+    659c814880-9-18-c1'
+- id: causal_mosaic:edge_38ee6815
+  subject: causal_mosaic:sanguinaria_canadensis_densities_present_9f72
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_numbers_of_late_spring_seedling_1cbd
+  causal_language: direct_causal
+  original_sentence: However, leafing at (initial) densities of S. canadensis above
+    7 ramets/m^2 was early enough to kill significantly more seedlings of A. petiolata
+    before they matured; both the numbers of late-spring seedlings and the change
+    in numbers of seedlings between early and late spring declined significantly at
+    these densities by 2000 (Tables 1 & 3; Fig. 3).
+  philosophical_accounts:
+  - interventionist
+  - mechanistic
+  - probabilistic
+  direction:
+    status: asserted
+    evidence_for_direction: experimental
+  strength:
+    status: explicitly_asserted
+    significance: significant
+  comparator:
+  - status: implicitly_assumed
+    comparator_type: alternative_dose_level
+  dose_level: high
+  mediation:
+    status: explicitly_asserted
+    mediator_node_ids:
+    - causal_mosaic:early_leafing_of_sanguinaria_canadensis_occurred_9f22
+    pathway_description: Early leafing of S. canadensis at high densities reduces
+      the number of late-spring A. petiolata seedlings.
+  scope: assertional
+  context_dependence:
+    status: explicitly_asserted
+    scope_conditions:
+    - by 2000
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - mechanism
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'amount: above 7 ramets/m^2; condition: by 2000; claim: 659c814880-9-18-c2'
+- id: causal_mosaic:edge_da7016fd
+  subject: causal_mosaic:sanguinaria_canadensis_densities_present_9f72
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_change_in_numbers_of_seedlings__6cf2
+  causal_language: direct_causal
+  original_sentence: However, leafing at (initial) densities of S. canadensis above
+    7 ramets/m^2 was early enough to kill significantly more seedlings of A. petiolata
+    before they matured; both the numbers of late-spring seedlings and the change
+    in numbers of seedlings between early and late spring declined significantly at
+    these densities by 2000 (Tables 1 & 3; Fig. 3).
+  philosophical_accounts:
+  - interventionist
+  - mechanistic
+  - probabilistic
+  direction:
+    status: asserted
+    evidence_for_direction: experimental
+  strength:
+    status: explicitly_asserted
+    significance: significant
+  comparator:
+  - status: implicitly_assumed
+    comparator_type: alternative_dose_level
+  dose_level: high
+  mediation:
+    status: explicitly_asserted
+    mediator_node_ids:
+    - causal_mosaic:early_leafing_of_sanguinaria_canadensis_occurred_9f22
+    pathway_description: Early leafing of S. canadensis at high densities reduces
+      the change in A. petiolata seedling numbers between early and late spring.
+  scope: assertional
+  context_dependence:
+    status: explicitly_asserted
+    scope_conditions:
+    - by 2000
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - mechanism
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'amount: above 7 ramets/m^2; condition: by 2000; claim: 659c814880-9-18-c3'
+- id: causal_mosaic:edge_1287a41b
+  subject: causal_mosaic:sanguinaria_canadensis_densities_present_9f72
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_numbers_of_autumn_seedlings_unc_c0fe
+  negated: true
+  causal_language: no_relationship
+  original_sentence: By summer, however, the leaves of S. canadensis senesced and,
+    with such a large seed bank, there were no differences between density treatments
+    in the numbers of autumn seedlings that emerged during summer or change in numbers
+    of seedlings of A. petiolata between late spring and autumn (Tables 1 & 3).
+  philosophical_accounts:
+  - interventionist
+  - mechanistic
+  - probabilistic
+  strength:
+    status: explicitly_asserted
+    significance: not_significant
+  comparator:
+  - status: explicitly_asserted
+    comparator_type: alternative_dose_level
+    comparator_description: density treatments
+  mediation:
+    status: explicitly_asserted
+    mediator_node_ids:
+    - causal_mosaic:senescence_of_sanguinaria_canadensis_leaves_occurr_ccd6
+    pathway_description: Senescence of S. canadensis leaves by summer removes the
+      suppressive effect, allowing autumn seedling emergence to remain unchanged across
+      densities.
+  scope: assertional
+  context_dependence:
+    status: explicitly_asserted
+    scope_conditions:
+    - during summer
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - mechanism
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'condition: during summer; compared to: density treatments; claim:
+    659c814880-9-19-c1'
+- id: causal_mosaic:edge_6549d2b0
+  subject: causal_mosaic:sanguinaria_canadensis_densities_present_9f72
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_change_in_numbers_of_seedlings__a214
+  negated: true
+  causal_language: no_relationship
+  original_sentence: By summer, however, the leaves of S. canadensis senesced and,
+    with such a large seed bank, there were no differences between density treatments
+    in the numbers of autumn seedlings that emerged during summer or change in numbers
+    of seedlings of A. petiolata between late spring and autumn (Tables 1 & 3).
+  philosophical_accounts:
+  - interventionist
+  - mechanistic
+  - probabilistic
+  strength:
+    status: explicitly_asserted
+    significance: not_significant
+  comparator:
+  - status: explicitly_asserted
+    comparator_type: alternative_dose_level
+    comparator_description: density treatments
+  mediation:
+    status: explicitly_asserted
+    mediator_node_ids:
+    - causal_mosaic:senescence_of_sanguinaria_canadensis_leaves_occurr_ccd6
+    pathway_description: Senescence of S. canadensis leaves by summer removes the
+      suppressive effect, resulting in no difference in seedling number change between
+      late spring and autumn across densities.
+  scope: assertional
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - mechanism
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'compared to: density treatments; claim: 659c814880-9-19-c2'
+- id: causal_mosaic:edge_0e63913c
+  subject: causal_mosaic:sanguinaria_canadensis_introduced_baaa
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_rosette_numbers_decreased_e12b
+  causal_language: direct_causal
+  original_sentence: The numbers and sizes of rosettes of A. petiolata were affected
+    more seriously in the sense that, by 2000, the initial densities of even 5 ramets/m^2
+    of S. canadensis significantly harmed early-spring, late-spring, and autumn rosettes
+    (Tables 2 & 3; Figs. 3 & 4).
+  philosophical_accounts:
+  - interventionist
+  - probabilistic
+  direction:
+    status: asserted
+    evidence_for_direction: experimental
+  strength:
+    status: explicitly_asserted
+    significance: significant
+  comparator:
+  - status: implicitly_assumed
+    comparator_type: alternative_dose_level
+  dose_level: low
+  scope: assertional
+  context_dependence:
+    status: explicitly_asserted
+    scope_conditions:
+    - by 2000
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'amount: 5 ramets/m^2; condition: by 2000; claim: 659c814880-9-20-c1'
+- id: causal_mosaic:edge_49736afc
+  subject: causal_mosaic:sanguinaria_canadensis_introduced_baaa
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_rosette_sizes_decreased_10fb
+  causal_language: direct_causal
+  original_sentence: The numbers and sizes of rosettes of A. petiolata were affected
+    more seriously in the sense that, by 2000, the initial densities of even 5 ramets/m^2
+    of S. canadensis significantly harmed early-spring, late-spring, and autumn rosettes
+    (Tables 2 & 3; Figs. 3 & 4).
+  philosophical_accounts:
+  - interventionist
+  - probabilistic
+  direction:
+    status: asserted
+    evidence_for_direction: experimental
+  strength:
+    status: explicitly_asserted
+    significance: significant
+  comparator:
+  - status: implicitly_assumed
+    comparator_type: alternative_dose_level
+  dose_level: low
+  scope: assertional
+  context_dependence:
+    status: explicitly_asserted
+    scope_conditions:
+    - by 2000
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'amount: 5 ramets/m^2; condition: by 2000; claim: 659c814880-9-20-c2'
+- id: causal_mosaic:edge_9f890457
+  subject: causal_mosaic:sanguinaria_canadensis_occurred_2f69
+  predicate: contributes_to
+  object: causal_mosaic:alliaria_petiolata_rosette_numbers_decreased_e12b
+  causal_language: uncertain_causal
+  original_sentence: Because there were no significant changes in the numbers of rosettes
+    between year 1 autumn and year 2 early spring or year 2 early spring and year
+    2 late spring, it means that the impact was probably related to the effect of
+    S. canadensis on seedlings as opposed to any direct suppression of rosettes of
+    A. petiolata.
+  philosophical_accounts:
+  - mechanistic
+  - probabilistic
+  direction:
+    status: uncertain
+    evidence_for_direction: experimental
+  mediation:
+    status: explicitly_asserted
+    mediator_node_ids:
+    - causal_mosaic:effect_on_seedlings_occurred_804b
+    pathway_description: The impact on rosette numbers is attributed to the effect
+      of S. canadensis on seedlings rather than direct suppression of rosettes.
+  scope: contingent
+  context_dependence:
+    status: explicitly_asserted
+    scope_conditions:
+    - via effect on seedlings
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - mechanism
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'hedge: probably; condition: via effect on seedlings; claim: 659c814880-9-22-c1'
+- id: causal_mosaic:edge_39c45ed5
+  subject: causal_mosaic:sanguinaria_canadensis_densities_increased_5420
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_survival_decreased_7455
+  causal_language: uncertain_causal
+  original_sentence: Higher densities of S. canadensis likely killed or harmed enough
+    seedlings of A. petiolata so that there were fewer survivors to produce year 1
+    rosettes, and those that survived produced smaller rosettes (Tables 1 & 2; Figs.
+    3 & 4).
+  philosophical_accounts:
+  - interventionist
+  - counterfactual
+  - mechanistic
+  direction:
+    status: uncertain
+    evidence_for_direction: experimental
+  comparator:
+  - status: implicitly_assumed
+    comparator_type: alternative_dose_level
+  dose_level: higher_than_comparator
+  mediation:
+    status: explicitly_asserted
+    mediator_node_ids:
+    - causal_mosaic:seedling_mortality_or_harm_increased_3384
+    pathway_description: Higher densities of S. canadensis kill or harm A. petiolata
+      seedlings, reducing the number of survivors that develop into rosettes.
+  scope: assertional
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - mechanism
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'hedge: likely; amount: Higher densities; claim: 659c814880-9-23-c1'
+- id: causal_mosaic:edge_b7226d2f
+  subject: causal_mosaic:sanguinaria_canadensis_densities_increased_5420
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_rosettes_decreased_4acd
+  causal_language: uncertain_causal
+  original_sentence: Higher densities of S. canadensis likely killed or harmed enough
+    seedlings of A. petiolata so that there were fewer survivors to produce year 1
+    rosettes, and those that survived produced smaller rosettes (Tables 1 & 2; Figs.
+    3 & 4).
+  philosophical_accounts:
+  - interventionist
+  - counterfactual
+  - mechanistic
+  direction:
+    status: uncertain
+    evidence_for_direction: experimental
+  comparator:
+  - status: implicitly_assumed
+    comparator_type: alternative_dose_level
+  dose_level: higher_than_comparator
+  mediation:
+    status: explicitly_asserted
+    mediator_node_ids:
+    - causal_mosaic:seedling_survival_decreased_d74d
+    pathway_description: Higher densities of S. canadensis reduce seedling survival,
+      resulting in fewer year 1 rosettes and smaller rosette size among survivors.
+  scope: assertional
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - mechanism
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'hedge: likely; amount: Higher densities; claim: 659c814880-9-23-c2'
+- id: causal_mosaic:edge_2117cba8
+  subject: causal_mosaic:sanguinaria_canadensis_densities_increased_5420
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_stem_leaves_decreased_69cd
+  causal_language: direct_causal
+  original_sentence: The number of stem leaves, gross leaf area, number of flowers,
+    number of siliques, and height at final flowering were all significantly suppressed
+    by S. canadensis at intermediate and higher densities of 7, 9, 11, 15, and 20
+    ramets/m2 (Tables 1 & 3).
+  philosophical_accounts:
+  - interventionist
+  - counterfactual
+  direction:
+    status: asserted
+    evidence_for_direction: experimental
+  strength:
+    status: explicitly_asserted
+    significance: significant
+  comparator:
+  - status: implicitly_assumed
+    comparator_type: alternative_dose_level
+  dose_level: intermediate
+  scope: assertional
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'amount: intermediate; claim: 659c814880-9-36-c1'
+- id: causal_mosaic:edge_fdc6dce8
+  subject: causal_mosaic:sanguinaria_canadensis_densities_increased_5420
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_stem_leaves_decreased_69cd
+  causal_language: direct_causal
+  original_sentence: The number of stem leaves, gross leaf area, number of flowers,
+    number of siliques, and height at final flowering were all significantly suppressed
+    by S. canadensis at intermediate and higher densities of 7, 9, 11, 15, and 20
+    ramets/m2 (Tables 1 & 3).
+  philosophical_accounts:
+  - interventionist
+  - counterfactual
+  direction:
+    status: asserted
+    evidence_for_direction: experimental
+  strength:
+    status: explicitly_asserted
+    significance: significant
+  comparator:
+  - status: implicitly_assumed
+    comparator_type: alternative_dose_level
+  dose_level: high
+  scope: assertional
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'amount: higher; claim: 659c814880-9-36-c2'
+- id: causal_mosaic:edge_da44ea55
+  subject: causal_mosaic:sanguinaria_canadensis_densities_increased_5420
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_gross_leaf_area_decreased_d5e0
+  causal_language: direct_causal
+  original_sentence: The number of stem leaves, gross leaf area, number of flowers,
+    number of siliques, and height at final flowering were all significantly suppressed
+    by S. canadensis at intermediate and higher densities of 7, 9, 11, 15, and 20
+    ramets/m2 (Tables 1 & 3).
+  philosophical_accounts:
+  - interventionist
+  - counterfactual
+  direction:
+    status: asserted
+    evidence_for_direction: experimental
+  strength:
+    status: explicitly_asserted
+    significance: significant
+  comparator:
+  - status: implicitly_assumed
+    comparator_type: alternative_dose_level
+  dose_level: intermediate
+  scope: assertional
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'amount: intermediate; claim: 659c814880-9-36-c3'
+- id: causal_mosaic:edge_2ac11f10
+  subject: causal_mosaic:sanguinaria_canadensis_densities_increased_5420
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_gross_leaf_area_decreased_d5e0
+  causal_language: direct_causal
+  original_sentence: The number of stem leaves, gross leaf area, number of flowers,
+    number of siliques, and height at final flowering were all significantly suppressed
+    by S. canadensis at intermediate and higher densities of 7, 9, 11, 15, and 20
+    ramets/m2 (Tables 1 & 3).
+  philosophical_accounts:
+  - interventionist
+  - counterfactual
+  direction:
+    status: asserted
+    evidence_for_direction: experimental
+  strength:
+    status: explicitly_asserted
+    significance: significant
+  comparator:
+  - status: implicitly_assumed
+    comparator_type: alternative_dose_level
+  dose_level: high
+  scope: assertional
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'amount: higher; claim: 659c814880-9-36-c4'
+- id: causal_mosaic:edge_e50d3d32
+  subject: causal_mosaic:sanguinaria_canadensis_densities_increased_5420
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_flowers_decreased_10c9
+  causal_language: direct_causal
+  original_sentence: The number of stem leaves, gross leaf area, number of flowers,
+    number of siliques, and height at final flowering were all significantly suppressed
+    by S. canadensis at intermediate and higher densities of 7, 9, 11, 15, and 20
+    ramets/m2 (Tables 1 & 3).
+  philosophical_accounts:
+  - interventionist
+  - counterfactual
+  direction:
+    status: asserted
+    evidence_for_direction: experimental
+  strength:
+    status: explicitly_asserted
+    significance: significant
+  comparator:
+  - status: implicitly_assumed
+    comparator_type: alternative_dose_level
+  dose_level: intermediate
+  scope: assertional
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'amount: intermediate; claim: 659c814880-9-36-c5'
+- id: causal_mosaic:edge_3d11a74a
+  subject: causal_mosaic:sanguinaria_canadensis_densities_increased_5420
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_flowers_decreased_10c9
+  causal_language: direct_causal
+  original_sentence: The number of stem leaves, gross leaf area, number of flowers,
+    number of siliques, and height at final flowering were all significantly suppressed
+    by S. canadensis at intermediate and higher densities of 7, 9, 11, 15, and 20
+    ramets/m2 (Tables 1 & 3).
+  philosophical_accounts:
+  - interventionist
+  - counterfactual
+  direction:
+    status: asserted
+    evidence_for_direction: experimental
+  strength:
+    status: explicitly_asserted
+    significance: significant
+  comparator:
+  - status: implicitly_assumed
+    comparator_type: alternative_dose_level
+  dose_level: high
+  scope: assertional
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'amount: higher; claim: 659c814880-9-36-c6'
+- id: causal_mosaic:edge_a0a0e534
+  subject: causal_mosaic:sanguinaria_canadensis_densities_increased_5420
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_siliques_decreased_d0d1
+  causal_language: direct_causal
+  original_sentence: The number of stem leaves, gross leaf area, number of flowers,
+    number of siliques, and height at final flowering were all significantly suppressed
+    by S. canadensis at intermediate and higher densities of 7, 9, 11, 15, and 20
+    ramets/m2 (Tables 1 & 3).
+  philosophical_accounts:
+  - interventionist
+  - counterfactual
+  direction:
+    status: asserted
+    evidence_for_direction: experimental
+  strength:
+    status: explicitly_asserted
+    significance: significant
+  comparator:
+  - status: implicitly_assumed
+    comparator_type: alternative_dose_level
+  dose_level: intermediate
+  scope: assertional
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'amount: intermediate; claim: 659c814880-9-36-c7'
+- id: causal_mosaic:edge_5c6ef441
+  subject: causal_mosaic:sanguinaria_canadensis_densities_increased_5420
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_siliques_decreased_d0d1
+  causal_language: direct_causal
+  original_sentence: The number of stem leaves, gross leaf area, number of flowers,
+    number of siliques, and height at final flowering were all significantly suppressed
+    by S. canadensis at intermediate and higher densities of 7, 9, 11, 15, and 20
+    ramets/m2 (Tables 1 & 3).
+  philosophical_accounts:
+  - interventionist
+  - counterfactual
+  direction:
+    status: asserted
+    evidence_for_direction: experimental
+  strength:
+    status: explicitly_asserted
+    significance: significant
+  comparator:
+  - status: implicitly_assumed
+    comparator_type: alternative_dose_level
+  dose_level: high
+  scope: assertional
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'amount: higher; claim: 659c814880-9-36-c8'
+- id: causal_mosaic:edge_c6b5c0a0
+  subject: causal_mosaic:sanguinaria_canadensis_densities_increased_5420
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_height_decreased_ebc4
+  causal_language: direct_causal
+  original_sentence: The number of stem leaves, gross leaf area, number of flowers,
+    number of siliques, and height at final flowering were all significantly suppressed
+    by S. canadensis at intermediate and higher densities of 7, 9, 11, 15, and 20
+    ramets/m2 (Tables 1 & 3).
+  philosophical_accounts:
+  - interventionist
+  - counterfactual
+  direction:
+    status: asserted
+    evidence_for_direction: experimental
+  strength:
+    status: explicitly_asserted
+    significance: significant
+  comparator:
+  - status: implicitly_assumed
+    comparator_type: alternative_dose_level
+  dose_level: intermediate
+  scope: assertional
+  context_dependence:
+    status: explicitly_asserted
+    scope_conditions:
+    - at final flowering
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'amount: intermediate; condition: at final flowering; claim: 659c814880-9-36-c9'
+- id: causal_mosaic:edge_56e4ca12
+  subject: causal_mosaic:sanguinaria_canadensis_densities_increased_5420
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_height_decreased_ebc4
+  causal_language: direct_causal
+  original_sentence: The number of stem leaves, gross leaf area, number of flowers,
+    number of siliques, and height at final flowering were all significantly suppressed
+    by S. canadensis at intermediate and higher densities of 7, 9, 11, 15, and 20
+    ramets/m2 (Tables 1 & 3).
+  philosophical_accounts:
+  - interventionist
+  - counterfactual
+  direction:
+    status: asserted
+    evidence_for_direction: experimental
+  strength:
+    status: explicitly_asserted
+    significance: significant
+  comparator:
+  - status: implicitly_assumed
+    comparator_type: alternative_dose_level
+  dose_level: high
+  scope: assertional
+  context_dependence:
+    status: explicitly_asserted
+    scope_conditions:
+    - at final flowering
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'amount: higher; condition: at final flowering; claim: 659c814880-9-36-c10'
+- id: causal_mosaic:edge_e4df8e52
+  subject: causal_mosaic:sanguinaria_canadensis_occurred_2f69
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_decreased_3c64
+  causal_language: direct_causal
+  original_sentence: These are all good indicators that density-dependent competition
+    from S. canadensis had a significant effect on A. petiolata.
+  philosophical_accounts:
+  - interventionist
+  - mechanistic
+  direction:
+    status: asserted
+    evidence_for_direction: experimental
+  strength:
+    status: explicitly_asserted
+    significance: significant
+  comparator:
+  - status: implicitly_assumed
+    comparator_type: alternative_dose_level
+  dose_level: intermediate
+  mediation:
+    status: explicitly_asserted
+    mediator_node_ids:
+    - causal_mosaic:density_dependent_competition_increased_3061
+    pathway_description: Density-dependent competition from S. canadensis at intermediate
+      levels suppresses A. petiolata.
+  scope: assertional
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - mechanism
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'amount: intermediate; claim: 659c814880-9-37-c1'
+- id: causal_mosaic:edge_6e4c81c1
+  subject: causal_mosaic:sanguinaria_canadensis_occurred_2f69
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_decreased_3c64
+  causal_language: direct_causal
+  original_sentence: These are all good indicators that density-dependent competition
+    from S. canadensis had a significant effect on A. petiolata.
+  philosophical_accounts:
+  - interventionist
+  - mechanistic
+  direction:
+    status: asserted
+    evidence_for_direction: experimental
+  strength:
+    status: explicitly_asserted
+    significance: significant
+  comparator:
+  - status: implicitly_assumed
+    comparator_type: alternative_dose_level
+  dose_level: high
+  mediation:
+    status: explicitly_asserted
+    mediator_node_ids:
+    - causal_mosaic:density_dependent_competition_increased_3061
+    pathway_description: Density-dependent competition from S. canadensis at higher
+      levels suppresses A. petiolata.
+  scope: assertional
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - mechanism
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'amount: higher; claim: 659c814880-9-37-c2'
+- id: causal_mosaic:edge_a12bf586
+  subject: causal_mosaic:sanguinaria_canadensis_occurred_2f69
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_leaf_size_decreased_4a31
+  causal_language: uncertain_causal
+  original_sentence: It appears that intermediate and higher densities of S. canadensis
+    deprived A. petiolata of sufficient resources to produce large leaves, flowers,
+    and fruits, indicating that both vegetative and reproductive allocations were
+    affected.
+  philosophical_accounts:
+  - interventionist
+  - mechanistic
+  direction:
+    status: uncertain
+    evidence_for_direction: experimental
+  comparator:
+  - status: implicitly_assumed
+    comparator_type: alternative_dose_level
+  dose_level: intermediate
+  mediation:
+    status: explicitly_asserted
+    mediator_node_ids:
+    - causal_mosaic:resource_availability_decreased_3f3c
+    pathway_description: S. canadensis at intermediate densities deprives A. petiolata
+      of sufficient resources, reducing leaf size.
+  scope: assertional
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - mechanism
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'hedge: appears; amount: intermediate; claim: 659c814880-9-38-c1'
+- id: causal_mosaic:edge_86a9c17e
+  subject: causal_mosaic:sanguinaria_canadensis_occurred_2f69
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_leaf_size_decreased_4a31
+  causal_language: uncertain_causal
+  original_sentence: It appears that intermediate and higher densities of S. canadensis
+    deprived A. petiolata of sufficient resources to produce large leaves, flowers,
+    and fruits, indicating that both vegetative and reproductive allocations were
+    affected.
+  philosophical_accounts:
+  - interventionist
+  - mechanistic
+  direction:
+    status: uncertain
+    evidence_for_direction: experimental
+  comparator:
+  - status: implicitly_assumed
+    comparator_type: alternative_dose_level
+  dose_level: high
+  mediation:
+    status: explicitly_asserted
+    mediator_node_ids:
+    - causal_mosaic:resource_availability_decreased_3f3c
+    pathway_description: S. canadensis at higher densities deprives A. petiolata of
+      sufficient resources, reducing leaf size.
+  scope: assertional
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - mechanism
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'hedge: appears; amount: higher; claim: 659c814880-9-38-c2'
+- id: causal_mosaic:edge_61780ff8
+  subject: causal_mosaic:sanguinaria_canadensis_occurred_2f69
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_flower_production_decreased_1eb5
+  causal_language: uncertain_causal
+  original_sentence: It appears that intermediate and higher densities of S. canadensis
+    deprived A. petiolata of sufficient resources to produce large leaves, flowers,
+    and fruits, indicating that both vegetative and reproductive allocations were
+    affected.
+  philosophical_accounts:
+  - interventionist
+  - mechanistic
+  direction:
+    status: uncertain
+    evidence_for_direction: experimental
+  comparator:
+  - status: implicitly_assumed
+    comparator_type: alternative_dose_level
+  dose_level: intermediate
+  mediation:
+    status: explicitly_asserted
+    mediator_node_ids:
+    - causal_mosaic:resource_availability_decreased_3f3c
+    pathway_description: S. canadensis at intermediate densities deprives A. petiolata
+      of sufficient resources, reducing flower production.
+  scope: assertional
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - mechanism
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'hedge: appears; amount: intermediate; claim: 659c814880-9-38-c3'
+- id: causal_mosaic:edge_e4fed0d1
+  subject: causal_mosaic:sanguinaria_canadensis_occurred_2f69
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_flower_production_decreased_1eb5
+  causal_language: uncertain_causal
+  original_sentence: It appears that intermediate and higher densities of S. canadensis
+    deprived A. petiolata of sufficient resources to produce large leaves, flowers,
+    and fruits, indicating that both vegetative and reproductive allocations were
+    affected.
+  philosophical_accounts:
+  - interventionist
+  - mechanistic
+  direction:
+    status: uncertain
+    evidence_for_direction: experimental
+  comparator:
+  - status: implicitly_assumed
+    comparator_type: alternative_dose_level
+  dose_level: high
+  mediation:
+    status: explicitly_asserted
+    mediator_node_ids:
+    - causal_mosaic:resource_availability_decreased_3f3c
+    pathway_description: S. canadensis at higher densities deprives A. petiolata of
+      sufficient resources, reducing flower production.
+  scope: assertional
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - mechanism
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'hedge: appears; amount: higher; claim: 659c814880-9-38-c4'
+- id: causal_mosaic:edge_310162f3
+  subject: causal_mosaic:sanguinaria_canadensis_occurred_2f69
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_fruit_production_decreased_3a77
+  causal_language: uncertain_causal
+  original_sentence: It appears that intermediate and higher densities of S. canadensis
+    deprived A. petiolata of sufficient resources to produce large leaves, flowers,
+    and fruits, indicating that both vegetative and reproductive allocations were
+    affected.
+  philosophical_accounts:
+  - interventionist
+  - mechanistic
+  direction:
+    status: uncertain
+    evidence_for_direction: experimental
+  comparator:
+  - status: implicitly_assumed
+    comparator_type: alternative_dose_level
+  dose_level: intermediate
+  mediation:
+    status: explicitly_asserted
+    mediator_node_ids:
+    - causal_mosaic:resource_availability_decreased_3f3c
+    pathway_description: S. canadensis at intermediate densities deprives A. petiolata
+      of sufficient resources, reducing fruit production.
+  scope: assertional
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - mechanism
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'hedge: appears; amount: intermediate; claim: 659c814880-9-38-c5'
+- id: causal_mosaic:edge_5e524624
+  subject: causal_mosaic:sanguinaria_canadensis_occurred_2f69
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_fruit_production_decreased_3a77
+  causal_language: uncertain_causal
+  original_sentence: It appears that intermediate and higher densities of S. canadensis
+    deprived A. petiolata of sufficient resources to produce large leaves, flowers,
+    and fruits, indicating that both vegetative and reproductive allocations were
+    affected.
+  philosophical_accounts:
+  - interventionist
+  - mechanistic
+  direction:
+    status: uncertain
+    evidence_for_direction: experimental
+  comparator:
+  - status: implicitly_assumed
+    comparator_type: alternative_dose_level
+  dose_level: high
+  mediation:
+    status: explicitly_asserted
+    mediator_node_ids:
+    - causal_mosaic:resource_availability_decreased_3f3c
+    pathway_description: S. canadensis at higher densities deprives A. petiolata of
+      sufficient resources, reducing fruit production.
+  scope: assertional
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - mechanism
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'hedge: appears; amount: higher; claim: 659c814880-9-38-c6'
+- id: causal_mosaic:edge_c38198c3
+  subject: causal_mosaic:sanguinaria_canadensis_occurred_2f69
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_height_decreased_ebc4
+  causal_language: direct_causal
+  original_sentence: The inability of A. petiolata to allocate more resources to grow
+    taller under intermediate and higher densities of S. canadensis means that it
+    either had insufficient resources or could not reallocate resources quickly enough
+    when in competition.
+  philosophical_accounts:
+  - interventionist
+  - mechanistic
+  direction:
+    status: asserted
+    evidence_for_direction: experimental
+  comparator:
+  - status: implicitly_assumed
+    comparator_type: alternative_dose_level
+  dose_level: intermediate
+  mediation:
+    status: explicitly_asserted
+    mediator_node_ids:
+    - causal_mosaic:resource_availability_decreased_3f3c
+    pathway_description: Intermediate densities of S. canadensis deprive A. petiolata
+      of sufficient resources, preventing it from allocating resources to grow taller.
+  scope: assertional
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - mechanism
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'amount: intermediate; claim: 659c814880-9-39-c1'
+- id: causal_mosaic:edge_64a1bb92
+  subject: causal_mosaic:sanguinaria_canadensis_occurred_2f69
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_height_decreased_ebc4
+  causal_language: direct_causal
+  original_sentence: The inability of A. petiolata to allocate more resources to grow
+    taller under intermediate and higher densities of S. canadensis means that it
+    either had insufficient resources or could not reallocate resources quickly enough
+    when in competition.
+  philosophical_accounts:
+  - interventionist
+  - mechanistic
+  direction:
+    status: asserted
+    evidence_for_direction: experimental
+  comparator:
+  - status: implicitly_assumed
+    comparator_type: alternative_dose_level
+  dose_level: high
+  mediation:
+    status: explicitly_asserted
+    mediator_node_ids:
+    - causal_mosaic:resource_availability_decreased_3f3c
+    pathway_description: Higher densities of S. canadensis deprive A. petiolata of
+      sufficient resources, preventing it from allocating resources to grow taller.
+  scope: assertional
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - mechanism
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'amount: higher; claim: 659c814880-9-39-c2'
+- id: causal_mosaic:edge_5d020762
+  subject: causal_mosaic:planting_sanguinaria_canadensis_occurred_8e94
+  predicate: prevents
+  object: causal_mosaic:alliaria_petiolata_invasion_decreased_2bd0
+  causal_language: uncertain_causal
+  original_sentence: For ecological restoration, the results suggest that planting
+    intermediate densities of Sanguinaria canadensis is a good strategy in managing
+    invasions by Alliaria petiolata.
+  philosophical_accounts:
+  - agency
+  direction:
+    status: uncertain
+    evidence_for_direction: theoretical
+  dose_level: intermediate
+  scope: prototypical
+  context_dependence:
+    status: explicitly_asserted
+    scope_conditions:
+    - for ecological restoration
+  evidential_basis:
+    evidence_types:
+    - expert_judgment
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'hedge: suggest; amount: intermediate densities; condition: for
+    ecological restoration; claim: 659c814880-10-1-c1'
+- id: causal_mosaic:edge_e4873589
+  subject: causal_mosaic:sanguinaria_canadensis_introduced_baaa
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_spring_populations_unchanged_d5c6
+  negated: true
+  causal_language: no_relationship
+  original_sentence: Even though the spring populations of A. petiolata remained high,
+    they did not worsen when densities of five or more ramets per square meter of
+    S. canadensis were transplanted.
+  philosophical_accounts:
+  - interventionist
+  - counterfactual
+  comparator:
+  - status: implicitly_assumed
+    comparator_type: untreated_control
+  dose_level: high
+  scope: assertional
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'amount: five or more ramets per square meter; claim: 659c814880-10-4-c1'
+- id: causal_mosaic:edge_ff1bb84e
+  subject: causal_mosaic:fruit_set_decreased_e878
+  predicate: causes
+  object: causal_mosaic:alliaria_petiolata_populations_decreased_610f
+  causal_language: uncertain_causal
+  original_sentence: Given the reduced fruit set, a long-term implication is that
+    populations of A. petiolata will decrease locally as long as immigration of new
+    seeds does not counter this.
+  philosophical_accounts:
+  - mechanistic
+  direction:
+    status: uncertain
+    evidence_for_direction: theoretical
+  scope: contingent
+  context_dependence:
+    status: explicitly_asserted
+    scope_conditions:
+    - locally
+  evidential_basis:
+    evidence_types:
+    - theoretical
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'hedge: likely; condition: locally; claim: 659c814880-10-5-c1'
+- id: causal_mosaic:edge_b4d95a8f
+  subject: causal_mosaic:restoration_efforts_occurred_e882
+  predicate: enables
+  object: causal_mosaic:immigration_of_new_seeds_occurred_6762
+  causal_language: uncertain_causal
+  original_sentence: In a small woodlot, this is likely to occur with restoration
+    efforts.
+  philosophical_accounts:
+  - agency
+  - counterfactual
+  direction:
+    status: uncertain
+    evidence_for_direction: theoretical
+  scope: contingent
+  context_dependence:
+    status: explicitly_asserted
+    scope_conditions:
+    - in a small woodlot
+  evidential_basis:
+    evidence_types:
+    - expert_judgment
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'hedge: likely; condition: in a small woodlot; claim: 659c814880-10-6-c1'
+- id: causal_mosaic:edge_6f9ddd26
+  subject: causal_mosaic:sanguinaria_canadensis_densities_present_9f72
+  predicate: causes
+  object: causal_mosaic:competition_with_alliaria_petiolata_success_increa_2cd7
+  causal_language: direct_causal
+  original_sentence: All else being equal, densities of 9 and 11 ramets/m2 of S. canadensis
+    resulted in more successful competition with A. petiolata.
+  philosophical_accounts:
+  - interventionist
+  - counterfactual
+  direction:
+    status: asserted
+    evidence_for_direction: experimental
+  comparator:
+  - status: implicitly_assumed
+    comparator_type: alternative_dose_level
+  dose_level: intermediate
+  scope: assertional
+  context_dependence:
+    status: explicitly_asserted
+    scope_conditions:
+    - all else being equal
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'condition: all else being equal; claim: 659c814880-10-8-c1'
+- id: causal_mosaic:edge_c924795b
+  subject: causal_mosaic:sanguinaria_canadensis_density_introduced_44a6
+  predicate: prevents
+  object: causal_mosaic:alliaria_petiolata_dominance_decreased_da51
+  causal_language: direct_causal
+  original_sentence: My study has determined that some densities of S. canadensis
+    were indeed successful at halting the dominance of A. petiolata in early to late
+    spring, and S. canadensis established itself to begin ecological restoration.
+  philosophical_accounts:
+  - interventionist
+  - counterfactual
+  direction:
+    status: asserted
+    evidence_for_direction: experimental
+  comparator:
+  - status: implicitly_assumed
+    comparator_type: untreated_control
+  dose_level: intermediate
+  scope: assertional
+  context_dependence:
+    status: explicitly_asserted
+    scope_conditions:
+    - in early to late spring
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'amount: some densities; condition: in early to late spring; claim:
+    659c814880-10-15-c1'
+- id: causal_mosaic:edge_61d7c965
+  subject: causal_mosaic:sanguinaria_canadensis_occurred_2f69
+  predicate: enables
+  object: causal_mosaic:other_native_species_reestablishment_increased_b120
+  causal_language: uncertain_causal
+  original_sentence: This success may provide opportunity for other native species
+    to reestablish from nearby propagules sources and increase the impact of ecological
+    restoration, but thus remains to be tested explicitly.
+  philosophical_accounts:
+  - mechanistic
+  - counterfactual
+  direction:
+    status: uncertain
+    evidence_for_direction: theoretical
+  scope: contingent
+  evidential_basis:
+    evidence_types:
+    - theoretical
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'hedge: may; claim: 659c814880-10-16-c1'
+- id: causal_mosaic:edge_0e38bcf9
+  subject: causal_mosaic:sanguinaria_canadensis_occurred_2f69
+  predicate: contributes_to
+  object: causal_mosaic:ecological_restoration_impact_increased_043f
+  causal_language: uncertain_causal
+  original_sentence: This success may provide opportunity for other native species
+    to reestablish from nearby propagules sources and increase the impact of ecological
+    restoration, but thus remains to be tested explicitly.
+  philosophical_accounts:
+  - mechanistic
+  - counterfactual
+  direction:
+    status: uncertain
+    evidence_for_direction: theoretical
+  scope: contingent
+  evidential_basis:
+    evidence_types:
+    - theoretical
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'hedge: may; claim: 659c814880-10-16-c2'
+- id: causal_mosaic:edge_a8609494
+  subject: causal_mosaic:existing_propagules_present_d6b7
+  predicate: causes
+  object: causal_mosaic:other_native_species_regeneration_absent_fe0c
+  negated: true
+  causal_language: no_relationship
+  original_sentence: In my study, there is no evidence yet of regeneration of other
+    native species from the existing propagules.
+  philosophical_accounts:
+  - counterfactual
+  scope: assertional
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'claim: 659c814880-10-17-c1'
+- id: causal_mosaic:edge_9e55d9ca
+  subject: causal_mosaic:treatments_occurred_ae26
+  predicate: causes
+  object: causal_mosaic:other_native_species_unchanged_9d66
+  negated: true
+  causal_language: no_relationship
+  original_sentence: By 2000, I had not detected any increase in other native species
+    or other exotics in any treatments; the data were not reported because of the
+    lack of any large numbers of individuals and the subsequent lack of any trends.
+  philosophical_accounts:
+  - interventionist
+  - counterfactual
+  comparator:
+  - status: implicitly_assumed
+    comparator_type: pre_treatment_baseline
+  scope: assertional
+  context_dependence:
+    status: explicitly_asserted
+    scope_conditions:
+    - by 2000
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'condition: by 2000; claim: 659c814880-10-18-c1'
+- id: causal_mosaic:edge_3b209db3
+  subject: causal_mosaic:treatments_occurred_ae26
+  predicate: causes
+  object: causal_mosaic:other_exotics_unchanged_743d
+  negated: true
+  causal_language: no_relationship
+  original_sentence: By 2000, I had not detected any increase in other native species
+    or other exotics in any treatments; the data were not reported because of the
+    lack of any large numbers of individuals and the subsequent lack of any trends.
+  philosophical_accounts:
+  - interventionist
+  - counterfactual
+  comparator:
+  - status: implicitly_assumed
+    comparator_type: pre_treatment_baseline
+  scope: assertional
+  context_dependence:
+    status: explicitly_asserted
+    scope_conditions:
+    - by 2000
+  evidential_basis:
+    evidence_types:
+    - randomized_experiment
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'condition: by 2000; claim: 659c814880-10-18-c2'
+- id: causal_mosaic:edge_bc62a10c
+  subject: causal_mosaic:ecological_restoration_timing_present_667d
+  predicate: prevents
+  object: causal_mosaic:species_other_than_the_transplanted_sanguinaria_ca_12a5
+  causal_language: uncertain_causal
+  original_sentence: Of course, it may be a simple case if being too early in ecological
+    restoration to expect and detect any changes for species other than the transplanted
+    S. canadensis.
+  philosophical_accounts:
+  - mechanistic
+  direction:
+    status: uncertain
+    evidence_for_direction: theoretical
+  scope: contingent
+  evidential_basis:
+    evidence_types:
+    - theoretical
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'hedge: may be; amount: too early; claim: 659c814880-10-20-c1'
+- id: causal_mosaic:edge_99188a88
+  subject: causal_mosaic:planting_of_species_like_sanguinaria_canadensis_oc_dca3
+  predicate: contributes_to
+  object: causal_mosaic:spread_of_alliaria_petiolata_decreased_fbe8
+  causal_language: uncertain_causal
+  original_sentence: Longer-term, if many locales adopt the planting of species like
+    S. canadensis, it may help establish local barriers that mitigate the spread of
+    A. petiolata.
+  philosophical_accounts:
+  - agency
+  - mechanistic
+  direction:
+    status: uncertain
+    evidence_for_direction: theoretical
+  mediation:
+    status: explicitly_asserted
+    mediator_node_ids:
+    - causal_mosaic:local_barriers_present_45c6
+    pathway_description: Planting species like S. canadensis helps establish local
+      barriers that mitigate the spread of A. petiolata.
+  scope: contingent
+  context_dependence:
+    status: explicitly_asserted
+    scope_conditions:
+    - Longer-term, if many locales adopt
+  evidential_basis:
+    evidence_types:
+    - theoretical
+    evidence_objects:
+    - mechanism
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'hedge: may; condition: Longer-term, if many locales adopt; claim:
+    659c814880-10-25-c1'
+- id: causal_mosaic:edge_793492ef
+  subject: causal_mosaic:shrubs_and_trees_increased_7e65
+  predicate: causes
+  object: causal_mosaic:forest_edge_ecosystem_structure_increased_1aa2
+  causal_language: uncertain_causal
+  original_sentence: If so, a forest edge ecosystem may redevelop one that is less
+    hostile to native species, including the shrubs and trees that will give it a
+    more impermeable structure.
+  philosophical_accounts:
+  - mechanistic
+  direction:
+    status: uncertain
+    evidence_for_direction: theoretical
+  scope: contingent
+  evidential_basis:
+    evidence_types:
+    - theoretical
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'hedge: may; claim: 659c814880-10-27-c1'
+- id: causal_mosaic:edge_7d473c80
+  subject: causal_mosaic:sanguinaria_canadensis_present_8c29
+  predicate: enables
+  object: causal_mosaic:regeneration_of_other_native_species_occurred_9f19
+  causal_language: uncertain_causal
+  original_sentence: If S. canadensis ultimately can be demonstrated to encourage
+    regeneration of other native species and create nodes producing emigrants able
+    to colonize other areas, then restoration, like invasion, may self-organize and
+    become passive in that sense.
+  philosophical_accounts:
+  - agency
+  direction:
+    status: uncertain
+    evidence_for_direction: theoretical
+  scope: contingent
+  evidential_basis:
+    evidence_types:
+    - theoretical
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'hedge: may; claim: 659c814880-10-28-c1'
+- id: causal_mosaic:edge_a9ee3f67
+  subject: causal_mosaic:sanguinaria_canadensis_present_8c29
+  predicate: enables
+  object: causal_mosaic:restoration_occurred_e897
+  causal_language: uncertain_causal
+  original_sentence: If S. canadensis ultimately can be demonstrated to encourage
+    regeneration of other native species and create nodes producing emigrants able
+    to colonize other areas, then restoration, like invasion, may self-organize and
+    become passive in that sense.
+  philosophical_accounts:
+  - agency
+  direction:
+    status: uncertain
+    evidence_for_direction: theoretical
+  scope: contingent
+  evidential_basis:
+    evidence_types:
+    - theoretical
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'hedge: may; claim: 659c814880-10-28-c2'
+- id: causal_mosaic:edge_ba4ce73f
+  subject: causal_mosaic:conservation_of_interior_forest_ecosystems_occurre_e30f
+  predicate: contributes_to
+  object: causal_mosaic:rate_of_active_and_passive_restoration_of_forest_e_ca4f
+  causal_language: uncertain_causal
+  original_sentence: Though it remains to be determined whether the necessary ecosystem
+    functions will return and how much active restoration will be needed (doc:c02aef3342;
+    doc:3332cf6f4e; doc:01af9bebc6; doc:16fcb3e23b; doc:d447dcfc98), if there are
+    simultaneous larger-scale efforts to conserve interior forest ecosystems and reduce
+    fragmentation, then the rate of active and passive restoration of forest edges
+    eventually will be able to catch up and overtake the rate of damage.
+  philosophical_accounts:
+  - agency
+  direction:
+    status: uncertain
+    evidence_for_direction: theoretical
+  comparator:
+  - status: explicitly_asserted
+    comparator_type: not_reported
+    comparator_description: rate of damage
+  scope: contingent
+  context_dependence:
+    status: explicitly_asserted
+    scope_conditions:
+    - if there are simultaneous larger-scale efforts
+  evidential_basis:
+    evidence_types:
+    - theoretical
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'hedge: may; condition: if there are simultaneous larger-scale
+    efforts; compared to: rate of damage; claim: 659c814880-10-31-c1'
+- id: causal_mosaic:edge_03589ad2
+  subject: causal_mosaic:reduction_of_fragmentation_occurred_852d
+  predicate: contributes_to
+  object: causal_mosaic:rate_of_active_and_passive_restoration_of_forest_e_ca4f
+  causal_language: uncertain_causal
+  original_sentence: Though it remains to be determined whether the necessary ecosystem
+    functions will return and how much active restoration will be needed (doc:c02aef3342;
+    doc:3332cf6f4e; doc:01af9bebc6; doc:16fcb3e23b; doc:d447dcfc98), if there are
+    simultaneous larger-scale efforts to conserve interior forest ecosystems and reduce
+    fragmentation, then the rate of active and passive restoration of forest edges
+    eventually will be able to catch up and overtake the rate of damage.
+  philosophical_accounts:
+  - agency
+  direction:
+    status: uncertain
+    evidence_for_direction: theoretical
+  comparator:
+  - status: explicitly_asserted
+    comparator_type: not_reported
+    comparator_description: rate of damage
+  scope: contingent
+  context_dependence:
+    status: explicitly_asserted
+    scope_conditions:
+    - if there are simultaneous larger-scale efforts
+  evidential_basis:
+    evidence_types:
+    - theoretical
+    evidence_objects:
+    - correlation
+  annotator: ecolink/qwen/qwen3.8-27b
+  annotation_notes: 'hedge: may; condition: if there are simultaneous larger-scale
+    efforts; compared to: rate of damage; claim: 659c814880-10-31-c2'

@@ -1,0 +1,37 @@
+Species named in this paper. When an entity is one of these species, write its full name as listed:
+- Salix pedicellaris (also written S. pedicellaris)
+- Polytrichum strictum (also written P. strictum)
+- Pohlia nutans (also written P. nutans)
+- Carex aquatilis (also written C. aquatilis)
+- Sphagnum angustifolium (also written S. angustifolium)
+- Lophozia ventricosa (also written L. ventricosa)
+- Carex canescens (also written C. canescens)
+- Eriophorum vaginatum (also written E. vaginatum)
+- Picea mariana
+- Oxycoccus microcarpus
+
+Extract claims from the lines marked Sentence only; Before is context.
+
+[1] Section: 4.1. Ecohydrological conditions
+Before: Water table position was significantly positively related to graminoid cover (linear regression, R2(adj) = 0.43, p = 0.012) but was not a significant predictor of total plant cover, total vascular cover, moss cover or shrub cover.
+Sentence: Comparing wet and dry restored plots, moss and shrub cover was generally higher in dry restored plots, while total vascular plant cover and graminoid cover was higher in wet restored plots.
+
+[2] Section: 4.1. Ecohydrological conditions
+Before: Comparing wet and dry restored plots, moss and shrub cover was generally higher in dry restored plots, while total vascular plant cover and graminoid cover was higher in wet restored plots.
+Sentence: However, only graminoid cover was statistically significantly different between wet and dry restored plots (t-test, T = −3.36, p = 0.007).
+
+[3] Section: 4.2. Carbon dioxide fluxes
+Before: F=16.15, p<0.001; NEE: df=2, F=14.55, p=0.001).
+Sentence: In both cases, the unrestored site was significantly different from the restored site, while wet and dry restored plots were different for GEPmax, but not statistically significantly different for NEEmax (p=0.06).
+
+[4] Section: 4.2. Carbon dioxide fluxes
+Before: In both cases, the unrestored site was significantly different from the restored site, while wet and dry restored plots were different for GEPmax, but not statistically significantly different for NEEmax (p=0.06).
+Sentence: Ecosystem respiration was also significantly different between sites (df=2, F=5.56, p=0.02) with wet restored plots being significantly higher than unrestored plots.
+
+[5] Section: 4.2. Carbon dioxide fluxes
+Before: Ecosystem respiration was also significantly different between sites (df=2, F=5.56, p=0.02) with wet restored plots being significantly higher than unrestored plots.
+Sentence: Dry restored plots were not statistically significantly different from either wet restored or unrestored plots (Fig. 2).
+
+[6] Section: 4.2. Carbon dioxide fluxes
+Before: Dry restored plots were not statistically significantly different from either wet restored or unrestored plots (Fig. 2).
+Sentence: Combining all sites and using mean growing season values of CO2 exchange and water table position, GEPmax (Fig. 3b) and NEEmax were both significantly related to water table (linear regression, p < 0.05).

@@ -1,0 +1,309 @@
+{
+ "results": [
+  {
+   "n": 1,
+   "claims": [
+    {
+     "cause": {
+      "entity": "northern peatlands",
+      "entity_type": "environmental_variable",
+      "attribute": null,
+      "change": "present"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "atmospheric cooling",
+      "entity_type": "environmental_process",
+      "attribute": null,
+      "change": "occurred"
+     },
+     "negated": false,
+     "causal_language": "direct_causal",
+     "hedge": null,
+     "amount": null,
+     "levels": [],
+     "condition": "over the Holocene",
+     "compared_to": null,
+     "source": "cited_work"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "claims": [
+    {
+     "cause": {
+      "entity": "extracted peatlands",
+      "entity_type": "environmental_variable",
+      "attribute": null,
+      "change": "present"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "CO2",
+      "entity_type": "environmental_variable",
+      "attribute": null,
+      "change": "increased"
+     },
+     "negated": false,
+     "causal_language": "direct_causal",
+     "hedge": null,
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "cited_work"
+    },
+    {
+     "cause": {
+      "entity": "greenhouse gases",
+      "entity_type": "environmental_variable",
+      "attribute": null,
+      "change": null
+     },
+     "predicate": "contributes_to",
+     "effect": {
+      "entity": "climate change",
+      "entity_type": "environmental_process",
+      "attribute": null,
+      "change": "increased"
+     },
+     "negated": false,
+     "causal_language": "direct_causal",
+     "hedge": null,
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "background"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "claims": [
+    {
+     "cause": {
+      "entity": "vegetation",
+      "entity_type": "composite_variable",
+      "attribute": null,
+      "change": "removed"
+     },
+     "predicate": "contributes_to",
+     "effect": {
+      "entity": "CO2",
+      "entity_type": "environmental_variable",
+      "attribute": "emission",
+      "change": "increased"
+     },
+     "negated": false,
+     "causal_language": "direct_causal",
+     "hedge": null,
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "background"
+    },
+    {
+     "cause": {
+      "entity": "water table",
+      "entity_type": "environmental_variable",
+      "attribute": null,
+      "change": "decreased"
+     },
+     "predicate": "contributes_to",
+     "effect": {
+      "entity": "CO2",
+      "entity_type": "environmental_variable",
+      "attribute": "emission",
+      "change": "increased"
+     },
+     "negated": false,
+     "causal_language": "direct_causal",
+     "hedge": null,
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "background"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "claims": [
+    {
+     "cause": {
+      "entity": "spontaneous revegetation",
+      "entity_type": "environmental_process",
+      "attribute": null,
+      "change": "occurred"
+     },
+     "predicate": "contributes_to",
+     "effect": {
+      "entity": "carbon sequestration",
+      "entity_type": "environmental_process",
+      "attribute": null,
+      "change": "increased"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "may",
+     "amount": null,
+     "levels": [],
+     "condition": "harvested peatlands",
+     "compared_to": null,
+     "source": "cited_work"
+    },
+    {
+     "cause": {
+      "entity": "active restoration practices",
+      "entity_type": "management_intervention",
+      "attribute": null,
+      "change": "occurred"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "recovery",
+      "entity_type": "environmental_process",
+      "attribute": null,
+      "change": "increased"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "may",
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "cited_work"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "claims": []
+  },
+  {
+   "n": 6,
+   "claims": [
+    {
+     "cause": {
+      "entity": "restoration",
+      "entity_type": "management_intervention",
+      "attribute": null,
+      "change": "occurred"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "CO2 source",
+      "entity_type": "environmental_process",
+      "attribute": null,
+      "change": "decreased"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "we hypothesized",
+     "amount": null,
+     "levels": [],
+     "condition": "from peat fields",
+     "compared_to": null,
+     "source": "this_study"
+    },
+    {
+     "cause": {
+      "entity": "restoration",
+      "entity_type": "management_intervention",
+      "attribute": null,
+      "change": "occurred"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "CO2 sink",
+      "entity_type": "environmental_process",
+      "attribute": null,
+      "change": "present"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "we hypothesized; possibly",
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    },
+    {
+     "cause": {
+      "entity": "restoration",
+      "entity_type": "management_intervention",
+      "attribute": null,
+      "change": "occurred"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "CH4",
+      "entity_type": "environmental_variable",
+      "attribute": "efflux",
+      "change": "increased"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "we hypothesized",
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    },
+    {
+     "cause": {
+      "entity": "water table",
+      "entity_type": "environmental_variable",
+      "attribute": null,
+      "change": null
+     },
+     "predicate": "contributes_to",
+     "effect": {
+      "entity": "GHG exchange",
+      "entity_type": "environmental_process",
+      "attribute": "rates",
+      "change": null
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "we hypothesized",
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    },
+    {
+     "cause": {
+      "entity": "plants",
+      "entity_type": "composite_variable",
+      "attribute": "cover",
+      "change": null
+     },
+     "predicate": "contributes_to",
+     "effect": {
+      "entity": "GHG exchange",
+      "entity_type": "environmental_process",
+      "attribute": "rates",
+      "change": null
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "we hypothesized",
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    }
+   ]
+  }
+ ]
+}

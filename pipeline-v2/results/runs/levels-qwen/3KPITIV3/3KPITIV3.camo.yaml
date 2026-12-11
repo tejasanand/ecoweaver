@@ -1,0 +1,1788 @@
+graph_id: ecolink:3KPITIV3
+schema_version: 0.10.0
+provenance:
+  ontology_framework: ELMO + CAMO
+  causal_mosaic_version: 0.10.0
+  created: '2026-12-10T21:42:51+00:00'
+  source_corpus: corpus/3KPITIV3.md
+  exporter_version: ecolink-0.1.0
+source_document:
+  document_id: 1ed6463fe6
+  doi: 10.3389/fpls.2020.00208
+  title: 'Xylem Anomalies as Indicators of Maladaptation to Climate in Forest Trees:
+    Implications for Assisted Migration'
+  journal: Frontiers in Plant Science
+  authors: &id001
+  - Sebastian-Azcona, Jaime
+  - Hacke, Uwe
+  - Hamann, Andreas
+  year: 2020
+source_documents:
+- document_id: 1ed6463fe6
+  doi: 10.3389/fpls.2020.00208
+  title: 'Xylem Anomalies as Indicators of Maladaptation to Climate in Forest Trees:
+    Implications for Assisted Migration'
+  journal: Frontiers in Plant Science
+  authors: *id001
+  year: 2020
+nodes:
+- id: causal_mosaic:issues_with_synchronizing_the_onset_of_growth_with_5184
+  name: issues with synchronizing the onset of growth with the start of the growing
+    season
+  entity_type: environmental_process
+  entity_term: issues with synchronizing the onset of growth with the start of the
+    growing season
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:frost_rings_occurred_ae2c
+  name: frost rings
+  entity_type: composite_variable
+  entity_term: frost rings
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:growing_season_length_decreased_f994
+  name: growing season length
+  entity_type: environmental_variable
+  entity_term: growing season length
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:cell_walls_thickness_decreased_32c1
+  name: cell walls thickness
+  entity_type: composite_variable
+  entity_term: cell walls
+  measured_attribute: thickness
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:growing_season_length_decreased_c632
+  name: growing season length
+  entity_type: environmental_variable
+  entity_term: growing season
+  measured_attribute: length
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:lignification_of_new_wood_decreased_ec7b
+  name: lignification of new wood
+  entity_type: environmental_process
+  entity_term: lignification of new wood
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:failure_to_complete_lignification_of_new_wood_occu_c96a
+  name: failure to complete lignification of new wood
+  entity_type: environmental_process
+  entity_term: failure to complete lignification of new wood
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:blue_rings_occurred_40ac
+  name: blue rings
+  entity_type: composite_variable
+  entity_term: blue rings
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:summers_dryness_increased_86f5
+  name: summers dryness
+  entity_type: environmental_variable
+  entity_term: summers
+  measured_attribute: dryness
+  state_or_change_qualifier: increased
+- id: causal_mosaic:density_occurred_a862
+  name: density
+  entity_type: environmental_variable
+  entity_term: density
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:density_fluctuations_occurred_d77e
+  name: density fluctuations
+  entity_type: environmental_variable
+  entity_term: density fluctuations
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:double_rings_occurred_64ad
+  name: double rings
+  entity_type: composite_variable
+  entity_term: double rings
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:local_provenances_present_c523
+  name: local provenances
+  entity_type: composite_variable
+  entity_term: local provenances
+  state_or_change_qualifier: present
+- id: causal_mosaic:xylem_anomalies_amount_decreased_ed93
+  name: xylem anomalies amount
+  entity_type: composite_variable
+  entity_term: xylem anomalies
+  measured_attribute: amount
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:trees_moved_to_the_test_site_from_other_climate_re_0fd4
+  name: trees moved to the test site from other climate regions
+  entity_type: composite_variable
+  entity_term: trees moved to the test site from other climate regions
+  state_or_change_qualifier: present
+- id: causal_mosaic:xylem_anomalies_present_eea5
+  name: xylem anomalies
+  entity_type: composite_variable
+  entity_term: xylem anomalies
+  state_or_change_qualifier: present
+- id: causal_mosaic:populations_originating_from_warmer_regions_presen_cd9c
+  name: populations originating from warmer regions
+  entity_type: composite_variable
+  entity_term: populations originating from warmer regions
+  state_or_change_qualifier: present
+- id: causal_mosaic:latewood_anomalies_presence_increased_ffed
+  name: latewood anomalies presence
+  entity_type: composite_variable
+  entity_term: latewood anomalies
+  measured_attribute: presence
+  state_or_change_qualifier: increased
+- id: causal_mosaic:maladaptation_to_climate_present_6a09
+  name: maladaptation to climate
+  entity_type: environmental_process
+  entity_term: maladaptation to climate
+  state_or_change_qualifier: present
+- id: causal_mosaic:xylem_anomalies_present_0e24
+  name: xylem anomalies
+  entity_type: environmental_variable
+  entity_term: xylem anomalies
+  state_or_change_qualifier: present
+- id: causal_mosaic:natural_populations_health_b012
+  name: natural populations health
+  entity_type: composite_variable
+  entity_term: natural populations
+  measured_attribute: health
+- id: causal_mosaic:assisted_migration_success_47d5
+  name: assisted migration success
+  entity_type: management_intervention
+  entity_term: assisted migration
+  measured_attribute: success
+- id: causal_mosaic:maladaptation_of_tree_populations_detection_occurr_003c
+  name: maladaptation of tree populations detection
+  entity_type: composite_variable
+  entity_term: maladaptation of tree populations
+  measured_attribute: detection
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:susceptibility_to_formation_of_spring_frost_rings__98bd
+  name: susceptibility to formation of spring frost rings
+  entity_type: composite_variable
+  entity_term: susceptibility to formation of spring frost rings
+  state_or_change_qualifier: present
+- id: causal_mosaic:cambial_activity_timing_increased_d7eb
+  name: cambial activity timing
+  entity_type: environmental_process
+  entity_term: cambial activity
+  measured_attribute: timing
+  state_or_change_qualifier: increased
+- id: causal_mosaic:seed_transfer_occurred_4292
+  name: seed transfer
+  entity_type: management_intervention
+  entity_term: seed transfer
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:new_climate_conditions_introduced_6827
+  name: new climate conditions
+  entity_type: environmental_variable
+  entity_term: new climate conditions
+  state_or_change_qualifier: introduced
+- id: causal_mosaic:xylem_anomalies_occurred_e39f
+  name: xylem anomalies
+  entity_type: composite_variable
+  entity_term: xylem anomalies
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:damage_in_the_cambium_occurred_7a81
+  name: damage in the cambium
+  entity_type: environmental_process
+  entity_term: damage in the cambium
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:initial_frost_rings_occurred_6811
+  name: initial frost rings
+  entity_type: composite_variable
+  entity_term: initial frost rings
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:late_spring_frost_event_occurred_2dab
+  name: late spring frost event
+  entity_type: environmental_process
+  entity_term: late spring frost event
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:spring_frost_rings_occurred_9f0e
+  name: spring frost rings
+  entity_type: composite_variable
+  entity_term: spring frost rings
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:frost_event_time_2f61
+  name: frost event time
+  entity_type: environmental_process
+  entity_term: frost event
+  measured_attribute: time
+- id: causal_mosaic:frost_wounds_distance_from_the_growth_ring_border_918e
+  name: frost wounds distance from the growth ring border
+  entity_type: composite_variable
+  entity_term: frost wounds
+  measured_attribute: distance from the growth ring border
+- id: causal_mosaic:tree_s_age_8a30
+  name: tree's age
+  entity_type: environmental_variable
+  entity_term: tree's age
+- id: causal_mosaic:light_rings_formation_unchanged_9f75
+  name: light rings formation
+  entity_type: composite_variable
+  entity_term: light rings
+  measured_attribute: formation
+  state_or_change_qualifier: unchanged
+- id: causal_mosaic:tree_s_size_76f7
+  name: tree's size
+  entity_type: environmental_variable
+  entity_term: tree's size
+- id: causal_mosaic:double_rings_formation_unchanged_ca59
+  name: double rings formation
+  entity_type: composite_variable
+  entity_term: double rings
+  measured_attribute: formation
+  state_or_change_qualifier: unchanged
+- id: causal_mosaic:spring_temperatures_ea34
+  name: spring temperatures
+  entity_type: environmental_variable
+  entity_term: spring temperatures
+- id: causal_mosaic:frost_rings_formation_occurred_954f
+  name: frost rings formation
+  entity_type: composite_variable
+  entity_term: frost rings
+  measured_attribute: formation
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:temperature_patterns_bad1
+  name: temperature patterns
+  entity_type: environmental_variable
+  entity_term: temperature patterns
+- id: causal_mosaic:initial_frost_rings_formation_occurred_b11b
+  name: initial frost rings formation
+  entity_type: composite_variable
+  entity_term: initial frost rings
+  measured_attribute: formation
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:spring_frost_rings_formation_occurred_68c6
+  name: spring frost rings formation
+  entity_type: composite_variable
+  entity_term: spring frost rings
+  measured_attribute: formation
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:minimum_temperatures_1f4b
+  name: minimum temperatures
+  entity_type: environmental_variable
+  entity_term: minimum temperatures
+- id: causal_mosaic:temperatures_4c15
+  name: temperatures
+  entity_type: environmental_variable
+  entity_term: temperatures
+- id: causal_mosaic:temperatures_decreased_5e9f
+  name: temperatures
+  entity_type: environmental_variable
+  entity_term: temperatures
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:light_rings_percentage_increased_17ae
+  name: light rings percentage
+  entity_type: composite_variable
+  entity_term: light rings
+  measured_attribute: percentage
+  state_or_change_qualifier: increased
+- id: causal_mosaic:temperatures_average_increased_9533
+  name: temperatures average
+  entity_type: environmental_variable
+  entity_term: temperatures
+  measured_attribute: average
+  state_or_change_qualifier: increased
+- id: causal_mosaic:light_rings_presence_present_82af
+  name: light rings presence
+  entity_type: composite_variable
+  entity_term: light rings
+  measured_attribute: presence
+  state_or_change_qualifier: present
+- id: causal_mosaic:blue_rings_present_0349
+  name: blue rings
+  entity_type: composite_variable
+  entity_term: blue rings
+  state_or_change_qualifier: present
+- id: causal_mosaic:conditions_present_f21a
+  name: conditions
+  entity_type: environmental_variable
+  entity_term: conditions
+  state_or_change_qualifier: present
+- id: causal_mosaic:blue_rings_formation_occurred_b80f
+  name: blue rings formation
+  entity_type: composite_variable
+  entity_term: blue rings
+  measured_attribute: formation
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:climate_moisture_indices_decreased_6c21
+  name: climate moisture indices
+  entity_type: environmental_variable
+  entity_term: climate moisture indices
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:double_rings_formation_occurred_319f
+  name: double rings formation
+  entity_type: composite_variable
+  entity_term: double rings
+  measured_attribute: formation
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:precipitation_increased_96df
+  name: precipitation
+  entity_type: environmental_variable
+  entity_term: precipitation
+  state_or_change_qualifier: increased
+- id: causal_mosaic:summer_present_8dcd
+  name: summer
+  entity_type: environmental_variable
+  entity_term: summer
+  state_or_change_qualifier: present
+- id: causal_mosaic:latewood_tracheids_band_width_decreased_71b2
+  name: latewood tracheids band width
+  entity_type: composite_variable
+  entity_term: latewood tracheids
+  measured_attribute: band width
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:tracheids_width_increased_fe28
+  name: tracheids width
+  entity_type: composite_variable
+  entity_term: tracheids
+  measured_attribute: width
+  state_or_change_qualifier: increased
+- id: causal_mosaic:provenances_from_the_most_northern_ecozone_present_29dd
+  name: provenances from the most northern ecozone
+  entity_type: composite_variable
+  entity_term: provenances from the most northern ecozone
+  state_or_change_qualifier: present
+- id: causal_mosaic:spring_frosts_vulnerability_increased_347f
+  name: spring frosts vulnerability
+  entity_type: environmental_process
+  entity_term: spring frosts
+  measured_attribute: vulnerability
+  state_or_change_qualifier: increased
+- id: causal_mosaic:light_rings_instances_decreased_12e5
+  name: light rings instances
+  entity_type: environmental_process
+  entity_term: light rings
+  measured_attribute: instances
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:double_rings_instances_decreased_d0e7
+  name: double rings instances
+  entity_type: environmental_process
+  entity_term: double rings
+  measured_attribute: instances
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:blue_rings_instances_decreased_653d
+  name: blue rings instances
+  entity_type: environmental_process
+  entity_term: blue rings
+  measured_attribute: instances
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:provenances_originating_from_southern_ecozones_pre_1b7a
+  name: provenances originating from southern ecozones
+  entity_type: composite_variable
+  entity_term: provenances originating from southern ecozones
+  state_or_change_qualifier: present
+- id: causal_mosaic:frost_rings_percentage_decreased_92dc
+  name: frost rings percentage
+  entity_type: environmental_process
+  entity_term: frost rings
+  measured_attribute: percentage
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:other_xylem_anomalies_susceptibility_increased_6a09
+  name: other xylem anomalies susceptibility
+  entity_type: composite_variable
+  entity_term: other xylem anomalies
+  measured_attribute: susceptibility
+  state_or_change_qualifier: increased
+- id: causal_mosaic:provenances_from_the_temperate_mixedwood_and_the_m_91d0
+  name: provenances from the Temperate Mixedwood and the Mild Boreal ecozones
+  entity_type: composite_variable
+  entity_term: provenances from the Temperate Mixedwood and the Mild Boreal ecozones
+  state_or_change_qualifier: present
+- id: causal_mosaic:light_rings_proportion_increased_ec39
+  name: light rings proportion
+  entity_type: environmental_process
+  entity_term: light rings
+  measured_attribute: proportion
+  state_or_change_qualifier: increased
+- id: causal_mosaic:trees_from_the_humid_maritime_ecozone_present_7f46
+  name: trees from the humid Maritime ecozone
+  entity_type: composite_variable
+  entity_term: trees from the humid Maritime ecozone
+  state_or_change_qualifier: present
+- id: causal_mosaic:blue_rings_occurrence_increased_ed74
+  name: blue rings occurrence
+  entity_type: environmental_process
+  entity_term: blue rings
+  measured_attribute: occurrence
+  state_or_change_qualifier: increased
+- id: causal_mosaic:double_rings_occurrence_increased_7837
+  name: double rings occurrence
+  entity_type: environmental_process
+  entity_term: double rings
+  measured_attribute: occurrence
+  state_or_change_qualifier: increased
+- id: causal_mosaic:correlations_between_the_intensity_of_xylem_anomal_6216
+  name: correlations between the intensity of xylem anomalies and the climate of the
+    source location
+  entity_type: composite_variable
+  entity_term: correlations between the intensity of xylem anomalies and the climate
+    of the source location
+  state_or_change_qualifier: present
+- id: causal_mosaic:interpretation_of_how_populations_are_adapted_to_l_8df4
+  name: interpretation of how populations are adapted to local climate conditions
+  entity_type: composite_variable
+  entity_term: interpretation of how populations are adapted to local climate conditions
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:latitude_of_the_seed_sources_increased_0d67
+  name: latitude of the seed sources
+  entity_type: environmental_variable
+  entity_term: latitude of the seed sources
+  state_or_change_qualifier: increased
+- id: causal_mosaic:light_rings_intensity_decreased_5f09
+  name: light rings intensity
+  entity_type: environmental_process
+  entity_term: light rings
+  measured_attribute: intensity
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:blue_rings_intensity_decreased_3881
+  name: blue rings intensity
+  entity_type: environmental_process
+  entity_term: blue rings
+  measured_attribute: intensity
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:double_rings_intensity_decreased_97c1
+  name: double rings intensity
+  entity_type: environmental_process
+  entity_term: double rings
+  measured_attribute: intensity
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:mean_annual_temperature_increased_63ef
+  name: mean annual temperature
+  entity_type: environmental_variable
+  entity_term: mean annual temperature
+  state_or_change_qualifier: increased
+- id: causal_mosaic:latewood_anomalies_prevalence_increased_54b3
+  name: latewood anomalies prevalence
+  entity_type: composite_variable
+  entity_term: latewood anomalies
+  measured_attribute: prevalence
+  state_or_change_qualifier: increased
+- id: causal_mosaic:end_of_the_frost_free_period_increased_b189
+  name: end of the frost free period
+  entity_type: environmental_variable
+  entity_term: end of the frost free period
+  state_or_change_qualifier: increased
+- id: causal_mosaic:end_of_the_growing_season_present_4123
+  name: end of the growing season
+  entity_type: environmental_variable
+  entity_term: end of the growing season
+  state_or_change_qualifier: present
+- id: causal_mosaic:provenances_percentage_of_blue_rings_increased_7570
+  name: provenances percentage of blue rings
+  entity_type: composite_variable
+  entity_term: provenances
+  measured_attribute: percentage of blue rings
+  state_or_change_qualifier: increased
+- id: causal_mosaic:winters_present_94d5
+  name: winters
+  entity_type: environmental_variable
+  entity_term: winters
+  state_or_change_qualifier: present
+- id: causal_mosaic:precipitation_levels_increased_7f04
+  name: precipitation levels
+  entity_type: environmental_variable
+  entity_term: precipitation
+  measured_attribute: levels
+  state_or_change_qualifier: increased
+- id: causal_mosaic:temperatures_present_d1ee
+  name: temperatures
+  entity_type: environmental_variable
+  entity_term: temperatures
+  state_or_change_qualifier: present
+- id: causal_mosaic:frost_rings_present_72a2
+  name: frost rings
+  entity_type: environmental_process
+  entity_term: frost rings
+  state_or_change_qualifier: present
+- id: causal_mosaic:initial_frost_rings_present_68b0
+  name: initial frost rings
+  entity_type: environmental_process
+  entity_term: initial frost rings
+  state_or_change_qualifier: present
+- id: causal_mosaic:frost_occurred_8105
+  name: frost
+  entity_type: environmental_process
+  entity_term: frost
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:cambium_decreased_75a2
+  name: cambium
+  entity_type: composite_variable
+  entity_term: cambium
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:cells_decreased_82f1
+  name: cells
+  entity_type: composite_variable
+  entity_term: cells
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:temperatures_increased_bddc
+  name: temperatures
+  entity_type: environmental_variable
+  entity_term: temperatures
+  state_or_change_qualifier: increased
+- id: causal_mosaic:spring_frost_rings_present_476c
+  name: spring frost rings
+  entity_type: environmental_process
+  entity_term: spring frost rings
+  state_or_change_qualifier: present
+- id: causal_mosaic:start_of_the_growing_season_increased_a19a
+  name: start of the growing season
+  entity_type: environmental_variable
+  entity_term: start of the growing season
+  state_or_change_qualifier: increased
+- id: causal_mosaic:trees_vulnerability_increased_7860
+  name: trees vulnerability
+  entity_type: composite_variable
+  entity_term: trees
+  measured_attribute: vulnerability
+  state_or_change_qualifier: increased
+- id: causal_mosaic:light_rings_occurred_d604
+  name: light rings
+  entity_type: environmental_process
+  entity_term: light rings
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:conditions_69c7
+  name: conditions
+  entity_type: environmental_variable
+  entity_term: conditions
+- id: causal_mosaic:double_rings_occurred_b675
+  name: double rings
+  entity_type: environmental_process
+  entity_term: double rings
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:xylem_anomalies_frequency_increased_ec9a
+  name: xylem anomalies frequency
+  entity_type: composite_variable
+  entity_term: xylem anomalies
+  measured_attribute: frequency
+  state_or_change_qualifier: increased
+- id: causal_mosaic:provenances_origin_latitude_decreased_2d48
+  name: provenances origin latitude
+  entity_type: composite_variable
+  entity_term: provenances
+  measured_attribute: origin latitude
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:blue_rings_occurrence_present_9b9d
+  name: blue rings occurrence
+  entity_type: composite_variable
+  entity_term: blue rings
+  measured_attribute: occurrence
+  state_or_change_qualifier: present
+- id: causal_mosaic:precipitation_decreased_7f47
+  name: precipitation
+  entity_type: environmental_variable
+  entity_term: precipitation
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:life_strategies_cb50
+  name: life strategies
+  entity_type: composite_variable
+  entity_term: life strategies
+- id: causal_mosaic:blue_rings_percentage_decreased_9873
+  name: blue rings percentage
+  entity_type: composite_variable
+  entity_term: blue rings
+  measured_attribute: percentage
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:provenances_latitude_decreased_06b7
+  name: provenances latitude
+  entity_type: composite_variable
+  entity_term: provenances
+  measured_attribute: latitude
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:blue_rings_intensity_increased_1e7a
+  name: blue rings intensity
+  entity_type: composite_variable
+  entity_term: blue rings
+  measured_attribute: intensity
+  state_or_change_qualifier: increased
+- id: causal_mosaic:provenances_region_wetness_increased_eed8
+  name: provenances region wetness
+  entity_type: composite_variable
+  entity_term: provenances
+  measured_attribute: region wetness
+  state_or_change_qualifier: increased
+- id: causal_mosaic:adaptation_to_drought_decreased_1a86
+  name: adaptation to drought
+  entity_type: composite_variable
+  entity_term: adaptation to drought
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:blue_rings_formation_increased_a053
+  name: blue rings formation
+  entity_type: composite_variable
+  entity_term: blue rings
+  measured_attribute: formation
+  state_or_change_qualifier: increased
+- id: causal_mosaic:xylem_anomalies_present_fded
+  name: xylem anomalies
+  entity_type: environmental_process
+  entity_term: xylem anomalies
+  state_or_change_qualifier: present
+- id: causal_mosaic:maladaptation_to_climate_early_indicator_present_75ce
+  name: maladaptation to climate early indicator
+  entity_type: environmental_process
+  entity_term: maladaptation to climate
+  measured_attribute: early indicator
+  state_or_change_qualifier: present
+- id: causal_mosaic:provenances_present_6cf9
+  name: provenances
+  entity_type: composite_variable
+  entity_term: provenances
+  state_or_change_qualifier: present
+- id: causal_mosaic:xylem_anomalies_amount_decreased_0286
+  name: xylem anomalies amount
+  entity_type: environmental_process
+  entity_term: xylem anomalies
+  measured_attribute: amount
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:planting_stock_present_d98a
+  name: planting stock
+  entity_type: management_intervention
+  entity_term: planting stock
+  state_or_change_qualifier: present
+- id: causal_mosaic:xylem_anomalies_decreased_d741
+  name: xylem anomalies
+  entity_type: environmental_process
+  entity_term: xylem anomalies
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:latewood_anomalies_presence_increased_f0e7
+  name: latewood anomalies presence
+  entity_type: environmental_process
+  entity_term: latewood anomalies
+  measured_attribute: presence
+  state_or_change_qualifier: increased
+- id: causal_mosaic:cold_temperatures_occurred_5d0b
+  name: cold temperatures
+  entity_type: environmental_variable
+  entity_term: cold temperatures
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:cell_walls_lignification_decreased_c49c
+  name: cell walls lignification
+  entity_type: environmental_variable
+  entity_term: cell walls
+  measured_attribute: lignification
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:anomalies_present_2d83
+  name: anomalies
+  entity_type: environmental_process
+  entity_term: anomalies
+  state_or_change_qualifier: present
+- id: causal_mosaic:seed_sources_introduced_5fec
+  name: seed sources
+  entity_type: composite_variable
+  entity_term: seed sources
+  state_or_change_qualifier: introduced
+- id: causal_mosaic:summer_drought_occurred_ee0c
+  name: summer drought
+  entity_type: environmental_variable
+  entity_term: summer drought
+  state_or_change_qualifier: occurred
+- id: causal_mosaic:growth_decreased_0e25
+  name: growth
+  entity_type: environmental_process
+  entity_term: growth
+  state_or_change_qualifier: decreased
+- id: causal_mosaic:xylem_anomaly_present_1737
+  name: xylem anomaly
+  entity_type: environmental_process
+  entity_term: xylem anomaly
+  state_or_change_qualifier: present
+- id: causal_mosaic:maladaptation_present_cc82
+  name: maladaptation
+  entity_type: environmental_process
+  entity_term: maladaptation
+  state_or_change_qualifier: present
+edges:
+- id: causal_mosaic:edge_eb7c9017
+  subject: causal_mosaic:issues_with_synchronizing_the_onset_of_growth_with_5184
+  predicate: causes
+  object: causal_mosaic:frost_rings_occurred_ae2c
+  causal_language: direct_causal
+  original_sentence: 'Using a double stain and light microscopy analysis, four xylem
+    anomalies and their causes could be distinguished: (1) frost rings indicate issues
+    with synchronizing the onset of growth with the start of the growing season, and
+    were prevalent in young trees; (2) light rings represent thin cell walls caused
+    by an insufficient growing season length, most prevalent in southern sources;
+    (3) blue rings were caused by a failure to complete lignification of new wood
+    due to an early end of the growing season; and (4) double rings represent density
+    fluctuations due to drier than normal summers.'
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 1ed6463fe6-1-4-c1'
+- id: causal_mosaic:edge_fdae1b85
+  subject: causal_mosaic:growing_season_length_decreased_f994
+  predicate: causes
+  object: causal_mosaic:cell_walls_thickness_decreased_32c1
+  causal_language: direct_causal
+  original_sentence: 'Using a double stain and light microscopy analysis, four xylem
+    anomalies and their causes could be distinguished: (1) frost rings indicate issues
+    with synchronizing the onset of growth with the start of the growing season, and
+    were prevalent in young trees; (2) light rings represent thin cell walls caused
+    by an insufficient growing season length, most prevalent in southern sources;
+    (3) blue rings were caused by a failure to complete lignification of new wood
+    due to an early end of the growing season; and (4) double rings represent density
+    fluctuations due to drier than normal summers.'
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); amount: insufficient; claim: 1ed6463fe6-1-4-c2'
+- id: causal_mosaic:edge_9c370c8c
+  subject: causal_mosaic:growing_season_length_decreased_c632
+  predicate: causes
+  object: causal_mosaic:lignification_of_new_wood_decreased_ec7b
+  causal_language: direct_causal
+  original_sentence: 'Using a double stain and light microscopy analysis, four xylem
+    anomalies and their causes could be distinguished: (1) frost rings indicate issues
+    with synchronizing the onset of growth with the start of the growing season, and
+    were prevalent in young trees; (2) light rings represent thin cell walls caused
+    by an insufficient growing season length, most prevalent in southern sources;
+    (3) blue rings were caused by a failure to complete lignification of new wood
+    due to an early end of the growing season; and (4) double rings represent density
+    fluctuations due to drier than normal summers.'
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); amount: early end; claim: 1ed6463fe6-1-4-c3'
+- id: causal_mosaic:edge_ab521867
+  subject: causal_mosaic:failure_to_complete_lignification_of_new_wood_occu_c96a
+  predicate: causes
+  object: causal_mosaic:blue_rings_occurred_40ac
+  causal_language: direct_causal
+  original_sentence: 'Using a double stain and light microscopy analysis, four xylem
+    anomalies and their causes could be distinguished: (1) frost rings indicate issues
+    with synchronizing the onset of growth with the start of the growing season, and
+    were prevalent in young trees; (2) light rings represent thin cell walls caused
+    by an insufficient growing season length, most prevalent in southern sources;
+    (3) blue rings were caused by a failure to complete lignification of new wood
+    due to an early end of the growing season; and (4) double rings represent density
+    fluctuations due to drier than normal summers.'
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 1ed6463fe6-1-4-c4'
+- id: causal_mosaic:edge_bd21ccbd
+  subject: causal_mosaic:summers_dryness_increased_86f5
+  predicate: causes
+  object: causal_mosaic:density_occurred_a862
+  causal_language: direct_causal
+  original_sentence: 'Using a double stain and light microscopy analysis, four xylem
+    anomalies and their causes could be distinguished: (1) frost rings indicate issues
+    with synchronizing the onset of growth with the start of the growing season, and
+    were prevalent in young trees; (2) light rings represent thin cell walls caused
+    by an insufficient growing season length, most prevalent in southern sources;
+    (3) blue rings were caused by a failure to complete lignification of new wood
+    due to an early end of the growing season; and (4) double rings represent density
+    fluctuations due to drier than normal summers.'
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); amount: drier than normal; claim: 1ed6463fe6-1-4-c5'
+- id: causal_mosaic:edge_c56fd233
+  subject: causal_mosaic:density_fluctuations_occurred_d77e
+  predicate: causes
+  object: causal_mosaic:double_rings_occurred_64ad
+  causal_language: direct_causal
+  original_sentence: 'Using a double stain and light microscopy analysis, four xylem
+    anomalies and their causes could be distinguished: (1) frost rings indicate issues
+    with synchronizing the onset of growth with the start of the growing season, and
+    were prevalent in young trees; (2) light rings represent thin cell walls caused
+    by an insufficient growing season length, most prevalent in southern sources;
+    (3) blue rings were caused by a failure to complete lignification of new wood
+    due to an early end of the growing season; and (4) double rings represent density
+    fluctuations due to drier than normal summers.'
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 1ed6463fe6-1-4-c6'
+- id: causal_mosaic:edge_ea7cc59c
+  subject: causal_mosaic:local_provenances_present_c523
+  predicate: associated_with
+  object: causal_mosaic:xylem_anomalies_amount_decreased_ed93
+  causal_language: associational
+  original_sentence: Local provenances showed the least amount of xylem anomalies,
+    indicating that they are correctly adapted to the environment in which they occur.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); amount: least; claim: 1ed6463fe6-1-5-c1'
+- id: causal_mosaic:edge_cabbb459
+  subject: causal_mosaic:trees_moved_to_the_test_site_from_other_climate_re_0fd4
+  predicate: associated_with
+  object: causal_mosaic:xylem_anomalies_present_eea5
+  causal_language: associational
+  original_sentence: In contrast, trees moved to the test site from other climate
+    regions showed various types of xylem anomalies depending on their origin.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); compared to: local provenances; claim: 1ed6463fe6-1-6-c1'
+- id: causal_mosaic:edge_24ac595e
+  subject: causal_mosaic:populations_originating_from_warmer_regions_presen_cd9c
+  predicate: associated_with
+  object: causal_mosaic:latewood_anomalies_presence_increased_ffed
+  causal_language: associational
+  original_sentence: In particular, populations originating from warmer regions showed
+    an increased presence of latewood anomalies, consistent with a more extensive
+    use of the growing season in the fall.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 1ed6463fe6-1-7-c1'
+- id: causal_mosaic:edge_9b7d14bb
+  subject: causal_mosaic:xylem_anomalies_present_eea5
+  predicate: enables
+  object: causal_mosaic:maladaptation_to_climate_present_6a09
+  causal_language: uncertain_causal
+  original_sentence: We conclude that xylem anomalies may serve as a sensitive early
+    indicator of maladaptation to climate before populations experience tree dieback
+    or mortality.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: may; condition: before populations experience tree dieback
+    or mortality; claim: 1ed6463fe6-1-8-c1'
+- id: causal_mosaic:edge_6b2e3370
+  subject: causal_mosaic:xylem_anomalies_present_0e24
+  predicate: enables
+  object: causal_mosaic:natural_populations_health_b012
+  causal_language: uncertain_causal
+  original_sentence: They may therefore be useful to monitor the health of natural
+    populations, or to evaluate the success of assisted migration in reforestation
+    to address climate change.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: may; claim: 1ed6463fe6-1-9-c1'
+- id: causal_mosaic:edge_f2d52f4f
+  subject: causal_mosaic:xylem_anomalies_present_0e24
+  predicate: enables
+  object: causal_mosaic:assisted_migration_success_47d5
+  causal_language: uncertain_causal
+  original_sentence: They may therefore be useful to monitor the health of natural
+    populations, or to evaluate the success of assisted migration in reforestation
+    to address climate change.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: may; condition: in reforestation to address climate change;
+    claim: 1ed6463fe6-1-9-c2'
+- id: causal_mosaic:edge_cc09034d
+  subject: causal_mosaic:xylem_anomalies_present_eea5
+  predicate: enables
+  object: causal_mosaic:maladaptation_of_tree_populations_detection_occurr_003c
+  causal_language: uncertain_causal
+  original_sentence: However, such anomalies may also be useful tools to detect maladaptation
+    of tree populations in the context of climate change.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: may; condition: in the context of climate change; claim:
+    1ed6463fe6-7-11-c1'
+- id: causal_mosaic:edge_0cfdc2d7
+  subject: causal_mosaic:susceptibility_to_formation_of_spring_frost_rings__98bd
+  predicate: contributes_to
+  object: causal_mosaic:cambial_activity_timing_increased_d7eb
+  causal_language: uncertain_causal
+  original_sentence: For instance, if certain populations were particularly susceptible
+    to the formation of spring frost rings, then this could indicate that cambial
+    activity begins too early in the spring.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: could indicate; condition: in certain populations; claim:
+    1ed6463fe6-7-12-c1'
+- id: causal_mosaic:edge_be8db7dc
+  subject: causal_mosaic:xylem_anomalies_present_eea5
+  predicate: enables
+  object: causal_mosaic:seed_transfer_occurred_4292
+  causal_language: uncertain_causal
+  original_sentence: We hypothesized that xylem anomalies can be viewed as symptoms
+    of maladaptation to local growing conditions, and that they can be used as a tool
+    to guide seed transfer in the light of climate change.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: hypothesized; condition: in the light of climate change;
+    claim: 1ed6463fe6-7-17-c1'
+- id: causal_mosaic:edge_b738a398
+  subject: causal_mosaic:new_climate_conditions_introduced_6827
+  predicate: causes
+  object: causal_mosaic:xylem_anomalies_occurred_e39f
+  causal_language: uncertain_causal
+  original_sentence: We expect that subjecting seed sources to new climate conditions
+    will leave signature xylem anomalies that can indicate the type of maladaptation.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: expect; condition: for seed sources; claim: 1ed6463fe6-7-19-c1'
+- id: causal_mosaic:edge_8b0bc942
+  subject: causal_mosaic:damage_in_the_cambium_occurred_7a81
+  predicate: causes
+  object: causal_mosaic:initial_frost_rings_occurred_6811
+  causal_language: uncertain_causal
+  original_sentence: The position depended on whether the damaged xylem was observed
+    within the first three tracheid rows of the year (initial frost rings), likely
+    caused by damage in the cambium prior to the onset of xylem formation (Figure
+    2a), or after the third tracheid row (spring frost rings) which corresponds to
+    damage induce by a late spring frost event (Figure 2b).
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: likely; condition: prior to the onset of xylem formation;
+    claim: 1ed6463fe6-11-5-c1'
+- id: causal_mosaic:edge_31046819
+  subject: causal_mosaic:late_spring_frost_event_occurred_2dab
+  predicate: causes
+  object: causal_mosaic:spring_frost_rings_occurred_9f0e
+  causal_language: direct_causal
+  original_sentence: The position depended on whether the damaged xylem was observed
+    within the first three tracheid rows of the year (initial frost rings), likely
+    caused by damage in the cambium prior to the onset of xylem formation (Figure
+    2a), or after the third tracheid row (spring frost rings) which corresponds to
+    damage induce by a late spring frost event (Figure 2b).
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 1ed6463fe6-11-5-c2'
+- id: causal_mosaic:edge_e437cc06
+  subject: causal_mosaic:frost_event_time_2f61
+  predicate: causes
+  object: causal_mosaic:frost_wounds_distance_from_the_growth_ring_border_918e
+  causal_language: direct_causal
+  original_sentence: These frost wounds were located at different distances from the
+    growth ring border (Figures 2a,b), depending on the time of the frost event.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 1ed6463fe6-15-7-c1'
+- id: causal_mosaic:edge_70c8d457
+  subject: causal_mosaic:tree_s_age_8a30
+  predicate: associated_with
+  object: causal_mosaic:light_rings_formation_unchanged_9f75
+  negated: true
+  causal_language: no_relationship
+  original_sentence: Light and double rings appeared throughout the lifetime of the
+    trees (Figure 3), i.e. their formation was independent of a tree's age or size.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 1ed6463fe6-15-9-c1'
+- id: causal_mosaic:edge_536e6ba8
+  subject: causal_mosaic:tree_s_size_76f7
+  predicate: associated_with
+  object: causal_mosaic:light_rings_formation_unchanged_9f75
+  negated: true
+  causal_language: no_relationship
+  original_sentence: Light and double rings appeared throughout the lifetime of the
+    trees (Figure 3), i.e. their formation was independent of a tree's age or size.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 1ed6463fe6-15-9-c2'
+- id: causal_mosaic:edge_7bae86da
+  subject: causal_mosaic:tree_s_age_8a30
+  predicate: associated_with
+  object: causal_mosaic:double_rings_formation_unchanged_ca59
+  negated: true
+  causal_language: no_relationship
+  original_sentence: Light and double rings appeared throughout the lifetime of the
+    trees (Figure 3), i.e. their formation was independent of a tree's age or size.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 1ed6463fe6-15-9-c3'
+- id: causal_mosaic:edge_61fd29ad
+  subject: causal_mosaic:tree_s_size_76f7
+  predicate: associated_with
+  object: causal_mosaic:double_rings_formation_unchanged_ca59
+  negated: true
+  causal_language: no_relationship
+  original_sentence: Light and double rings appeared throughout the lifetime of the
+    trees (Figure 3), i.e. their formation was independent of a tree's age or size.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 1ed6463fe6-15-9-c4'
+- id: causal_mosaic:edge_f58642e3
+  subject: causal_mosaic:spring_temperatures_ea34
+  predicate: associated_with
+  object: causal_mosaic:frost_rings_formation_occurred_954f
+  causal_language: associational
+  original_sentence: The formation of frost rings was generally linked to spring temperatures
+    (March to May), but the formation of initial versus spring frost rings was caused
+    by unique temperature patterns (Figure 4).
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: generally; condition: March to May; claim: 1ed6463fe6-16-2-c1'
+- id: causal_mosaic:edge_e9e1927b
+  subject: causal_mosaic:temperature_patterns_bad1
+  predicate: causes
+  object: causal_mosaic:initial_frost_rings_formation_occurred_b11b
+  causal_language: direct_causal
+  original_sentence: The formation of frost rings was generally linked to spring temperatures
+    (March to May), but the formation of initial versus spring frost rings was caused
+    by unique temperature patterns (Figure 4).
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 1ed6463fe6-16-2-c2'
+- id: causal_mosaic:edge_adde107c
+  subject: causal_mosaic:temperature_patterns_bad1
+  predicate: causes
+  object: causal_mosaic:spring_frost_rings_formation_occurred_68c6
+  causal_language: direct_causal
+  original_sentence: The formation of frost rings was generally linked to spring temperatures
+    (March to May), but the formation of initial versus spring frost rings was caused
+    by unique temperature patterns (Figure 4).
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 1ed6463fe6-16-2-c3'
+- id: causal_mosaic:edge_89e679e0
+  subject: causal_mosaic:minimum_temperatures_1f4b
+  predicate: associated_with
+  object: causal_mosaic:initial_frost_rings_formation_occurred_b11b
+  causal_language: associational
+  original_sentence: Initial frost rings were associated to cold minimum temperatures
+    in March (pseudo-R ^2 = 0.12, p < 0.001).
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); amount: cold; condition: in March; claim: 1ed6463fe6-16-3-c1'
+- id: causal_mosaic:edge_5e8debcb
+  subject: causal_mosaic:temperatures_4c15
+  predicate: associated_with
+  object: causal_mosaic:spring_frost_rings_formation_occurred_68c6
+  causal_language: associational
+  original_sentence: By contrast, spring frost rings were associated with mild temperatures
+    in April (R ^2 = 0.38, p < 0.001) and May (Figure 4).
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); amount: mild; condition: in April; claim: 1ed6463fe6-16-4-c1'
+- id: causal_mosaic:edge_5195e0d3
+  subject: causal_mosaic:temperatures_decreased_5e9f
+  predicate: associated_with
+  object: causal_mosaic:light_rings_percentage_increased_17ae
+  causal_language: associational
+  original_sentence: As shown in Figures 4, 5, a high percentage of light rings was
+    formed in years that were characterized by cold temperatures at the beginning
+    and end of the growing season (see large pink circles in Figure 5 for 1996, 2000,
+    and 2004).
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); amount: cold; condition: at the beginning and end of the growing
+    season; claim: 1ed6463fe6-16-5-c1'
+- id: causal_mosaic:edge_53e18526
+  subject: causal_mosaic:temperatures_decreased_5e9f
+  predicate: causes
+  object: causal_mosaic:light_rings_formation_unchanged_9f75
+  negated: true
+  causal_language: no_relationship
+  original_sentence: A cold beginning of the growing season alone (e.g. 2009 in Figure
+    5A) or cold end of the growing season alone (e.g. 1992 in Figure 5B) did not induce
+    the formation of light rings.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); amount: cold; condition: at the beginning of the growing season
+    alone; claim: 1ed6463fe6-16-6-c1'
+- id: causal_mosaic:edge_ab7d2a8b
+  subject: causal_mosaic:temperatures_average_increased_9533
+  predicate: associated_with
+  object: causal_mosaic:light_rings_presence_present_82af
+  causal_language: associational
+  original_sentence: The monthly variables that were most related to the presence
+    of light rings were high average temperatures in May (R ^2 = 0.30, p < 0.001),
+    June (R ^2 = 0.31, p < 0.001), and September (R ^2 = 0.19, p < 0.001).
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); amount: high; condition: in May; claim: 1ed6463fe6-16-7-c1'
+- id: causal_mosaic:edge_07e63c0b
+  subject: causal_mosaic:temperatures_decreased_5e9f
+  predicate: associated_with
+  object: causal_mosaic:blue_rings_present_0349
+  causal_language: associational
+  original_sentence: Blue rings were associated with cool temperatures in September
+    (R ^2 = 0.17, p < 0.001); dry conditions in August also contributed to their formation
+    (R ^2 = 0.12, p < 0.001).
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); amount: cool; condition: in September; claim: 1ed6463fe6-16-8-c1'
+- id: causal_mosaic:edge_aed0f41e
+  subject: causal_mosaic:conditions_present_f21a
+  predicate: contributes_to
+  object: causal_mosaic:blue_rings_formation_occurred_b80f
+  causal_language: direct_causal
+  original_sentence: Blue rings were associated with cool temperatures in September
+    (R ^2 = 0.17, p < 0.001); dry conditions in August also contributed to their formation
+    (R ^2 = 0.12, p < 0.001).
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); amount: dry; condition: in August; claim: 1ed6463fe6-16-8-c2'
+- id: causal_mosaic:edge_7333fc69
+  subject: causal_mosaic:climate_moisture_indices_decreased_6c21
+  predicate: enables
+  object: causal_mosaic:double_rings_formation_occurred_319f
+  causal_language: direct_causal
+  original_sentence: Finally, the formation of double rings was favored by warm and
+    dry summers characterized by highly negative climate moisture indices, combined
+    with a sudden increase in precipitation in September.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); amount: highly negative; condition: in warm and dry summers; claim:
+    1ed6463fe6-16-9-c1'
+- id: causal_mosaic:edge_d104675b
+  subject: causal_mosaic:precipitation_increased_96df
+  predicate: enables
+  object: causal_mosaic:double_rings_formation_occurred_319f
+  causal_language: direct_causal
+  original_sentence: Finally, the formation of double rings was favored by warm and
+    dry summers characterized by highly negative climate moisture indices, combined
+    with a sudden increase in precipitation in September.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); amount: sudden; condition: in September; claim: 1ed6463fe6-16-9-c2'
+- id: causal_mosaic:edge_583a1fe2
+  subject: causal_mosaic:summer_present_8dcd
+  predicate: causes
+  object: causal_mosaic:latewood_tracheids_band_width_decreased_71b2
+  causal_language: direct_causal
+  original_sentence: The highest percentage of double rings was observed in 1998 and
+    2015 (Figure 3); years with a very dry summer causing the formation of a narrow
+    band of latewood tracheids, followed by a sudden increase in precipitation in
+    September, which led to the transient formation of wider tracheids (Figures 2c,
+    4).
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); amount: very dry; claim: 1ed6463fe6-16-10-c1'
+- id: causal_mosaic:edge_1a2b67ee
+  subject: causal_mosaic:precipitation_increased_96df
+  predicate: causes
+  object: causal_mosaic:tracheids_width_increased_fe28
+  causal_language: direct_causal
+  original_sentence: The highest percentage of double rings was observed in 1998 and
+    2015 (Figure 3); years with a very dry summer causing the formation of a narrow
+    band of latewood tracheids, followed by a sudden increase in precipitation in
+    September, which led to the transient formation of wider tracheids (Figures 2c,
+    4).
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); amount: sudden; condition: in September; claim: 1ed6463fe6-16-10-c2'
+- id: causal_mosaic:edge_59be3111
+  subject: causal_mosaic:provenances_from_the_most_northern_ecozone_present_29dd
+  predicate: associated_with
+  object: causal_mosaic:spring_frosts_vulnerability_increased_347f
+  causal_language: associational
+  original_sentence: Provenances from the most northern ecozone (Cold Boreal) were
+    the most vulnerable to spring frosts, but had very low instances of light, double,
+    and blue rings.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 1ed6463fe6-17-4-c1'
+- id: causal_mosaic:edge_4271c16a
+  subject: causal_mosaic:provenances_from_the_most_northern_ecozone_present_29dd
+  predicate: associated_with
+  object: causal_mosaic:light_rings_instances_decreased_12e5
+  causal_language: associational
+  original_sentence: Provenances from the most northern ecozone (Cold Boreal) were
+    the most vulnerable to spring frosts, but had very low instances of light, double,
+    and blue rings.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); amount: very low; claim: 1ed6463fe6-17-4-c2'
+- id: causal_mosaic:edge_b6cccd80
+  subject: causal_mosaic:provenances_from_the_most_northern_ecozone_present_29dd
+  predicate: associated_with
+  object: causal_mosaic:double_rings_instances_decreased_d0e7
+  causal_language: associational
+  original_sentence: Provenances from the most northern ecozone (Cold Boreal) were
+    the most vulnerable to spring frosts, but had very low instances of light, double,
+    and blue rings.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); amount: very low; claim: 1ed6463fe6-17-4-c3'
+- id: causal_mosaic:edge_5ba47ecf
+  subject: causal_mosaic:provenances_from_the_most_northern_ecozone_present_29dd
+  predicate: associated_with
+  object: causal_mosaic:blue_rings_instances_decreased_653d
+  causal_language: associational
+  original_sentence: Provenances from the most northern ecozone (Cold Boreal) were
+    the most vulnerable to spring frosts, but had very low instances of light, double,
+    and blue rings.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); amount: very low; claim: 1ed6463fe6-17-4-c4'
+- id: causal_mosaic:edge_fbe9b2c1
+  subject: causal_mosaic:provenances_originating_from_southern_ecozones_pre_1b7a
+  predicate: associated_with
+  object: causal_mosaic:frost_rings_percentage_decreased_92dc
+  causal_language: associational
+  original_sentence: Provenances originating from southern ecozones showed a relatively
+    low percentage of frost rings, but were susceptible to other xylem anomalies.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); amount: relatively low; claim: 1ed6463fe6-17-5-c1'
+- id: causal_mosaic:edge_71a9b4f9
+  subject: causal_mosaic:provenances_originating_from_southern_ecozones_pre_1b7a
+  predicate: associated_with
+  object: causal_mosaic:other_xylem_anomalies_susceptibility_increased_6a09
+  causal_language: associational
+  original_sentence: Provenances originating from southern ecozones showed a relatively
+    low percentage of frost rings, but were susceptible to other xylem anomalies.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 1ed6463fe6-17-5-c2'
+- id: causal_mosaic:edge_c1365032
+  subject: causal_mosaic:provenances_from_the_temperate_mixedwood_and_the_m_91d0
+  predicate: associated_with
+  object: causal_mosaic:light_rings_proportion_increased_ec39
+  causal_language: associational
+  original_sentence: Specifically, provenances from the Temperate Mixedwood and the
+    Mild Boreal ecozones showed the highest proportion of light rings, while trees
+    from the humid Maritime ecozone had the highest occurrence of blue and double
+    rings (Table 1).
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); amount: highest; claim: 1ed6463fe6-17-6-c1'
+- id: causal_mosaic:edge_0adefa41
+  subject: causal_mosaic:trees_from_the_humid_maritime_ecozone_present_7f46
+  predicate: associated_with
+  object: causal_mosaic:blue_rings_occurrence_increased_ed74
+  causal_language: associational
+  original_sentence: Specifically, provenances from the Temperate Mixedwood and the
+    Mild Boreal ecozones showed the highest proportion of light rings, while trees
+    from the humid Maritime ecozone had the highest occurrence of blue and double
+    rings (Table 1).
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); amount: highest; claim: 1ed6463fe6-17-6-c2'
+- id: causal_mosaic:edge_f74cc305
+  subject: causal_mosaic:trees_from_the_humid_maritime_ecozone_present_7f46
+  predicate: associated_with
+  object: causal_mosaic:double_rings_occurrence_increased_7837
+  causal_language: associational
+  original_sentence: Specifically, provenances from the Temperate Mixedwood and the
+    Mild Boreal ecozones showed the highest proportion of light rings, while trees
+    from the humid Maritime ecozone had the highest occurrence of blue and double
+    rings (Table 1).
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); amount: highest; claim: 1ed6463fe6-17-6-c3'
+- id: causal_mosaic:edge_726eeab3
+  subject: causal_mosaic:correlations_between_the_intensity_of_xylem_anomal_6216
+  predicate: enables
+  object: causal_mosaic:interpretation_of_how_populations_are_adapted_to_l_8df4
+  causal_language: direct_causal
+  original_sentence: Correlations between the intensity of xylem anomalies and the
+    climate of the source location of the provenance can aid the interpretation of
+    how populations are adapted to local climate conditions.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); claim: 1ed6463fe6-17-7-c1'
+- id: causal_mosaic:edge_806ca295
+  subject: causal_mosaic:latitude_of_the_seed_sources_increased_0d67
+  predicate: associated_with
+  object: causal_mosaic:light_rings_intensity_decreased_5f09
+  causal_language: associational
+  original_sentence: The latitude of the seed sources was negatively correlated with
+    the intensity of light, blue, and double rings (Table 2).
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); adjusted to fit the schema: predicate causes -> associated_with
+    (associational language); claim: 1ed6463fe6-17-8-c1'
+- id: causal_mosaic:edge_8686e46f
+  subject: causal_mosaic:latitude_of_the_seed_sources_increased_0d67
+  predicate: associated_with
+  object: causal_mosaic:blue_rings_intensity_decreased_3881
+  causal_language: associational
+  original_sentence: The latitude of the seed sources was negatively correlated with
+    the intensity of light, blue, and double rings (Table 2).
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); adjusted to fit the schema: predicate causes -> associated_with
+    (associational language); claim: 1ed6463fe6-17-8-c2'
+- id: causal_mosaic:edge_82b7c7bd
+  subject: causal_mosaic:latitude_of_the_seed_sources_increased_0d67
+  predicate: associated_with
+  object: causal_mosaic:double_rings_intensity_decreased_97c1
+  causal_language: associational
+  original_sentence: The latitude of the seed sources was negatively correlated with
+    the intensity of light, blue, and double rings (Table 2).
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); adjusted to fit the schema: predicate causes -> associated_with
+    (associational language); claim: 1ed6463fe6-17-8-c3'
+- id: causal_mosaic:edge_2e645784
+  subject: causal_mosaic:mean_annual_temperature_increased_63ef
+  predicate: associated_with
+  object: causal_mosaic:latewood_anomalies_prevalence_increased_54b3
+  causal_language: associational
+  original_sentence: Mean annual temperature and the end of the frost free period
+    were positively correlated with these latewood anomalies, meaning that these anomalies
+    were more prevalent in provenances from regions with warm and long growing seasons.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); adjusted to fit the schema: predicate causes -> associated_with
+    (associational language); claim: 1ed6463fe6-17-9-c1'
+- id: causal_mosaic:edge_6ed54bb2
+  subject: causal_mosaic:end_of_the_frost_free_period_increased_b189
+  predicate: associated_with
+  object: causal_mosaic:latewood_anomalies_prevalence_increased_54b3
+  causal_language: associational
+  original_sentence: Mean annual temperature and the end of the frost free period
+    were positively correlated with these latewood anomalies, meaning that these anomalies
+    were more prevalent in provenances from regions with warm and long growing seasons.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); adjusted to fit the schema: predicate causes -> associated_with
+    (associational language); claim: 1ed6463fe6-17-9-c2'
+- id: causal_mosaic:edge_cf319c3a
+  subject: causal_mosaic:end_of_the_growing_season_present_4123
+  predicate: associated_with
+  object: causal_mosaic:provenances_percentage_of_blue_rings_increased_7570
+  causal_language: associational
+  original_sentence: Provenances that showed a higher percentage of blue rings usually
+    came from areas with a late end of the growing season, relatively mild winters
+    and high precipitation levels (Table 2).
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: usually; claim: 1ed6463fe6-17-10-c1'
+- id: causal_mosaic:edge_631c99c7
+  subject: causal_mosaic:winters_present_94d5
+  predicate: associated_with
+  object: causal_mosaic:provenances_percentage_of_blue_rings_increased_7570
+  causal_language: associational
+  original_sentence: Provenances that showed a higher percentage of blue rings usually
+    came from areas with a late end of the growing season, relatively mild winters
+    and high precipitation levels (Table 2).
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: usually; amount: relatively mild; claim: 1ed6463fe6-17-10-c2'
+- id: causal_mosaic:edge_97b548ae
+  subject: causal_mosaic:precipitation_levels_increased_7f04
+  predicate: associated_with
+  object: causal_mosaic:provenances_percentage_of_blue_rings_increased_7570
+  causal_language: associational
+  original_sentence: Provenances that showed a higher percentage of blue rings usually
+    came from areas with a late end of the growing season, relatively mild winters
+    and high precipitation levels (Table 2).
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: usually; claim: 1ed6463fe6-17-10-c3'
+- id: causal_mosaic:edge_ca19cfaf
+  subject: causal_mosaic:temperatures_present_d1ee
+  predicate: associated_with
+  object: causal_mosaic:frost_rings_present_72a2
+  causal_language: associational
+  original_sentence: These were mostly related to temperatures between March and June,
+    depending on the position of the frost ring.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: mostly; condition: between March and June; claim: 1ed6463fe6-19-2-c1'
+- id: causal_mosaic:edge_eec90c32
+  subject: causal_mosaic:temperatures_decreased_5e9f
+  predicate: associated_with
+  object: causal_mosaic:initial_frost_rings_present_68b0
+  causal_language: associational
+  original_sentence: Initial frost rings that appeared right at the beginning of the
+    tree ring were associated with low temperatures in March, i.e. before the beginning
+    of the growing season.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); condition: in March; claim: 1ed6463fe6-19-3-c1'
+- id: causal_mosaic:edge_be1aa4d9
+  subject: causal_mosaic:frost_occurred_8105
+  predicate: causes
+  object: causal_mosaic:cambium_decreased_75a2
+  causal_language: direct_causal
+  original_sentence: This indicates that the cambium can be damaged by a severe frost
+    before the tree starts that year's growth, so the very first cells produced by
+    the tree will be damaged.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: can be; amount: severe; condition: before the tree starts
+    that year''s growth; claim: 1ed6463fe6-19-4-c1'
+- id: causal_mosaic:edge_b560f843
+  subject: causal_mosaic:frost_occurred_8105
+  predicate: causes
+  object: causal_mosaic:cells_decreased_82f1
+  causal_language: direct_causal
+  original_sentence: This indicates that the cambium can be damaged by a severe frost
+    before the tree starts that year's growth, so the very first cells produced by
+    the tree will be damaged.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); condition: before the tree starts that year''s growth; claim:
+    1ed6463fe6-19-4-c2'
+- id: causal_mosaic:edge_d488e9d7
+  subject: causal_mosaic:temperatures_increased_bddc
+  predicate: associated_with
+  object: causal_mosaic:spring_frost_rings_present_476c
+  causal_language: associational
+  original_sentence: Spring frost rings on the other hand were related to high temperatures
+    in April and May.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); condition: in April and May; claim: 1ed6463fe6-19-5-c1'
+- id: causal_mosaic:edge_1f7b151e
+  subject: causal_mosaic:temperatures_increased_bddc
+  predicate: causes
+  object: causal_mosaic:start_of_the_growing_season_increased_a19a
+  causal_language: uncertain_causal
+  original_sentence: We suggest that these higher temperatures will advance the start
+    of the growing season for that year, making trees more vulnerable to a late spring
+    frost.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: suggest; claim: 1ed6463fe6-19-6-c1'
+- id: causal_mosaic:edge_0632c1be
+  subject: causal_mosaic:start_of_the_growing_season_increased_a19a
+  predicate: causes
+  object: causal_mosaic:trees_vulnerability_increased_7860
+  causal_language: uncertain_causal
+  original_sentence: We suggest that these higher temperatures will advance the start
+    of the growing season for that year, making trees more vulnerable to a late spring
+    frost.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: suggest; claim: 1ed6463fe6-19-6-c2'
+- id: causal_mosaic:edge_cbffafae
+  subject: causal_mosaic:temperatures_4c15
+  predicate: causes
+  object: causal_mosaic:light_rings_occurred_d604
+  causal_language: direct_causal
+  original_sentence: Light and double rings formed in response to low temperatures
+    and dry conditions, respectively.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); amount: low; claim: 1ed6463fe6-20-1-c1'
+- id: causal_mosaic:edge_7af26398
+  subject: causal_mosaic:conditions_69c7
+  predicate: causes
+  object: causal_mosaic:double_rings_occurred_b675
+  causal_language: direct_causal
+  original_sentence: Light and double rings formed in response to low temperatures
+    and dry conditions, respectively.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); amount: dry; claim: 1ed6463fe6-20-1-c2'
+- id: causal_mosaic:edge_2712ce99
+  subject: causal_mosaic:xylem_anomalies_frequency_increased_ec9a
+  predicate: associated_with
+  object: causal_mosaic:provenances_origin_latitude_decreased_2d48
+  causal_language: associational
+  original_sentence: The fact that these xylem anomalies were more frequent in provenances
+    originating from lower latitudes (Table 2 and Supplementary Figure S1) is consistent
+    with a more extensive use of the growing season and a later onset of cold hardiness
+    in these trees at our study site (doc:ee43a7dd7a).
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); condition: at our study site; claim: 1ed6463fe6-20-6-c1'
+- id: causal_mosaic:edge_2f7b6f3e
+  subject: causal_mosaic:temperatures_decreased_5e9f
+  predicate: associated_with
+  object: causal_mosaic:blue_rings_occurrence_present_9b9d
+  causal_language: associational
+  original_sentence: In our study, the occurrence of blue rings was correlated with
+    low temperatures in September and low precipitation in August.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); amount: low; condition: in September; claim: 1ed6463fe6-20-10-c1'
+- id: causal_mosaic:edge_828309c7
+  subject: causal_mosaic:precipitation_decreased_7f47
+  predicate: associated_with
+  object: causal_mosaic:blue_rings_occurrence_present_9b9d
+  causal_language: associational
+  original_sentence: In our study, the occurrence of blue rings was correlated with
+    low temperatures in September and low precipitation in August.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); amount: low; condition: in August; claim: 1ed6463fe6-20-10-c2'
+- id: causal_mosaic:edge_dff72043
+  subject: causal_mosaic:life_strategies_cb50
+  predicate: contributes_to
+  object: causal_mosaic:blue_rings_percentage_decreased_9873
+  causal_language: uncertain_causal
+  original_sentence: This may be related to differences in the "life strategies" of
+    pines and spruces (sensu doc:3de90955e2), and to the inherently short growing
+    season at our boreal planting site.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: may be related to; condition: in spruces compared to pines;
+    compared to: pines; claim: 1ed6463fe6-20-12-c1'
+- id: causal_mosaic:edge_07db1f9e
+  subject: causal_mosaic:growing_season_length_decreased_c632
+  predicate: contributes_to
+  object: causal_mosaic:blue_rings_percentage_decreased_9873
+  causal_language: uncertain_causal
+  original_sentence: This may be related to differences in the "life strategies" of
+    pines and spruces (sensu doc:3de90955e2), and to the inherently short growing
+    season at our boreal planting site.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: may be related to; amount: short; condition: at boreal
+    planting site; claim: 1ed6463fe6-20-12-c2'
+- id: causal_mosaic:edge_6e9e0e27
+  subject: causal_mosaic:provenances_latitude_decreased_06b7
+  predicate: associated_with
+  object: causal_mosaic:blue_rings_intensity_increased_1e7a
+  causal_language: associational
+  original_sentence: Similar to light and double rings, blue rings were more intense
+    in provenances from southern latitudes.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); compared to: provenances from northern latitudes; claim: 1ed6463fe6-20-13-c1'
+- id: causal_mosaic:edge_19d2c36c
+  subject: causal_mosaic:provenances_region_wetness_increased_eed8
+  predicate: associated_with
+  object: causal_mosaic:blue_rings_intensity_increased_1e7a
+  causal_language: associational
+  original_sentence: However, blue rings were also more intense in provenances coming
+    from wetter regions, suggesting that a lack of adaptation to drought might favor
+    the formation of blue rings.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); compared to: provenances from drier regions; claim: 1ed6463fe6-20-14-c1'
+- id: causal_mosaic:edge_af5e8b47
+  subject: causal_mosaic:adaptation_to_drought_decreased_1a86
+  predicate: enables
+  object: causal_mosaic:blue_rings_formation_increased_a053
+  causal_language: uncertain_causal
+  original_sentence: However, blue rings were also more intense in provenances coming
+    from wetter regions, suggesting that a lack of adaptation to drought might favor
+    the formation of blue rings.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: suggesting that; claim: 1ed6463fe6-20-14-c2'
+- id: causal_mosaic:edge_dc3f745a
+  subject: causal_mosaic:xylem_anomalies_present_fded
+  predicate: enables
+  object: causal_mosaic:maladaptation_to_climate_early_indicator_present_75ce
+  causal_language: direct_causal
+  original_sentence: The analysis supports that xylem anomalies can serve as an early
+    indicator of maladaptation to climate before populations experience dieback or
+    mortality.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); condition: before populations experience dieback or mortality;
+    claim: 1ed6463fe6-21-1-c1'
+- id: causal_mosaic:edge_3d47335c
+  subject: causal_mosaic:provenances_present_6cf9
+  predicate: associated_with
+  object: causal_mosaic:xylem_anomalies_amount_decreased_0286
+  causal_language: associational
+  original_sentence: Local provenances collected near the planting site showed the
+    least overall amount of xylem anomalies.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); condition: collected near the planting site; claim: 1ed6463fe6-21-2-c1'
+- id: causal_mosaic:edge_16d2ebf7
+  subject: causal_mosaic:planting_stock_present_d98a
+  predicate: causes
+  object: causal_mosaic:xylem_anomalies_decreased_d741
+  causal_language: direct_causal
+  original_sentence: This indicates that they are correctly adapted to the environment
+    in which they occur, and that xylem anomalies should be at a minimum when planting
+    stock is correctly matched to their optimal growing conditions.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); condition: when planting stock is correctly matched to their optimal
+    growing conditions; claim: 1ed6463fe6-21-3-c1'
+- id: causal_mosaic:edge_398c7806
+  subject: causal_mosaic:provenances_present_6cf9
+  predicate: associated_with
+  object: causal_mosaic:latewood_anomalies_presence_increased_f0e7
+  causal_language: associational
+  original_sentence: By contrast, provenances from southern regions with longer and
+    warmer growing conditions showed an increased presence of latewood anomalies.
+  philosophical_accounts:
+  - regularity
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); condition: from southern regions with longer and warmer growing
+    conditions; claim: 1ed6463fe6-21-4-c1'
+- id: causal_mosaic:edge_d9c81c4c
+  subject: causal_mosaic:cold_temperatures_occurred_5d0b
+  predicate: causes
+  object: causal_mosaic:cell_walls_lignification_decreased_c49c
+  causal_language: direct_causal
+  original_sentence: These southern populations showed thin and unlignified cell walls
+    in years when cold temperatures arrived before they could finish the last stages
+    of xylem formation, indicating a potential maladaptation to the shorter growing
+    seasons in the study site.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); condition: in years when cold temperatures arrived before they
+    could finish the last stages of xylem formation; claim: 1ed6463fe6-21-5-c1'
+- id: causal_mosaic:edge_9b0ccd7a
+  subject: causal_mosaic:anomalies_present_2d83
+  predicate: enables
+  object: causal_mosaic:seed_sources_introduced_5fec
+  causal_language: uncertain_causal
+  original_sentence: When such anomalies are observed in assisted migration schemes
+    to address climate change, it would indicate that seed sources have been moved
+    too far poleward or upward in elevation.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: would indicate; condition: in assisted migration schemes
+    to address climate change; claim: 1ed6463fe6-21-6-c1'
+- id: causal_mosaic:edge_6d68fb87
+  subject: causal_mosaic:xylem_anomalies_present_fded
+  predicate: enables
+  object: causal_mosaic:natural_populations_health_b012
+  causal_language: uncertain_causal
+  original_sentence: Xylem anomalies may also be useful to monitor the health of natural
+    populations.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); hedge: may; claim: 1ed6463fe6-21-7-c1'
+- id: causal_mosaic:edge_83c27145
+  subject: causal_mosaic:summer_drought_occurred_ee0c
+  predicate: causes
+  object: causal_mosaic:growth_decreased_0e25
+  causal_language: direct_causal
+  original_sentence: For example, in this study doublerings were an early sign of
+    growth cessation due to summer drought observed in populations adapted to cooler
+    and wetter environments.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); condition: in populations adapted to cooler and wetter environments;
+    claim: 1ed6463fe6-21-8-c1'
+- id: causal_mosaic:edge_4393f94c
+  subject: causal_mosaic:xylem_anomaly_present_1737
+  predicate: enables
+  object: causal_mosaic:maladaptation_present_cc82
+  causal_language: direct_causal
+  original_sentence: Under climate change toward warmer and drier conditions, this
+    xylem anomaly would serve as an early warning sign of maladaptation before dieback
+    and tree mortality occur.
+  philosophical_accounts:
+  - counterfactual
+  annotator: ecolink/Qwen3.8-27B
+  annotation_notes: 'philosophical_accounts is a placeholder (ecolink, before the
+    details stage); condition: under climate change toward warmer and drier conditions;
+    claim: 1ed6463fe6-21-9-c1'

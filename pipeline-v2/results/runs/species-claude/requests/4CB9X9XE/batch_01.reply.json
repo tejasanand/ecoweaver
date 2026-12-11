@@ -1,0 +1,333 @@
+{
+ "results": [
+  {
+   "n": 1,
+   "claims": [
+    {
+     "cause": {
+      "entity": "anthropogenic change",
+      "entity_type": "environmental_process",
+      "attribute": null,
+      "change": "occurred"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "food web",
+      "entity_type": "composite_variable",
+      "attribute": "dynamics",
+      "change": null
+     },
+     "negated": false,
+     "causal_language": "direct_causal",
+     "hedge": null,
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "background"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "claims": [
+    {
+     "cause": {
+      "entity": "species introductions",
+      "entity_type": "management_intervention",
+      "attribute": null,
+      "change": "occurred"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "plant communities",
+      "entity_type": "composite_variable",
+      "attribute": null,
+      "change": null
+     },
+     "negated": false,
+     "causal_language": "direct_causal",
+     "hedge": null,
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "background"
+    },
+    {
+     "cause": {
+      "entity": "species introductions",
+      "entity_type": "management_intervention",
+      "attribute": null,
+      "change": "occurred"
+     },
+     "predicate": "contributes_to",
+     "effect": {
+      "entity": "assembly outcomes",
+      "entity_type": "composite_variable",
+      "attribute": null,
+      "change": null
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "can",
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "background"
+    },
+    {
+     "cause": {
+      "entity": "consumer feeding preferences",
+      "entity_type": "environmental_process",
+      "attribute": null,
+      "change": null
+     },
+     "predicate": "contributes_to",
+     "effect": {
+      "entity": "assembly outcomes",
+      "entity_type": "composite_variable",
+      "attribute": null,
+      "change": null
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "can",
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "background"
+    },
+    {
+     "cause": {
+      "entity": "consumer feeding preferences",
+      "entity_type": "environmental_process",
+      "attribute": null,
+      "change": null
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "restoration",
+      "entity_type": "management_intervention",
+      "attribute": "success",
+      "change": "decreased"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "can",
+     "amount": null,
+     "levels": [],
+     "condition": "if planted species are preferentially targeted",
+     "compared_to": null,
+     "source": "background"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "claims": [
+    {
+     "cause": {
+      "entity": "food limitation",
+      "entity_type": "environmental_variable",
+      "attribute": null,
+      "change": null
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "diet",
+      "entity_type": "environmental_process",
+      "attribute": "seasonality",
+      "change": null
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "suggested",
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "claims": [
+    {
+     "cause": {
+      "entity": "non-targeted oldfield species",
+      "entity_type": "composite_variable",
+      "attribute": null,
+      "change": "present"
+     },
+     "predicate": "enables",
+     "effect": {
+      "entity": "rodent populations",
+      "entity_type": "composite_variable",
+      "attribute": null,
+      "change": "present"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "appeared",
+     "amount": null,
+     "levels": [],
+     "condition": "in summer",
+     "compared_to": null,
+     "source": "this_study"
+    },
+    {
+     "cause": {
+      "entity": "non-targeted oldfield species",
+      "entity_type": "composite_variable",
+      "attribute": null,
+      "change": "present"
+     },
+     "predicate": "prevents",
+     "effect": {
+      "entity": "targeted granivory",
+      "entity_type": "environmental_process",
+      "attribute": null,
+      "change": "unchanged"
+     },
+     "negated": true,
+     "causal_language": "no_relationship",
+     "hedge": null,
+     "amount": null,
+     "levels": [],
+     "condition": "for rarer prairie species",
+     "compared_to": null,
+     "source": "this_study"
+    },
+    {
+     "cause": {
+      "entity": "targeted granivory",
+      "entity_type": "environmental_process",
+      "attribute": null,
+      "change": "occurred"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "prairie",
+      "entity_type": "composite_variable",
+      "attribute": "diversity",
+      "change": "decreased"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "appeared",
+     "amount": null,
+     "levels": [],
+     "condition": "outside of experimental exclosures",
+     "compared_to": null,
+     "source": "this_study"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "claims": [
+    {
+     "cause": {
+      "entity": "anthropogenic-based changes to producer communities",
+      "entity_type": "management_intervention",
+      "attribute": null,
+      "change": "occurred"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "feeding pathways",
+      "entity_type": "environmental_process",
+      "attribute": null,
+      "change": null
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "may",
+     "amount": null,
+     "levels": [],
+     "condition": "in grassland food webs",
+     "compared_to": null,
+     "source": "this_study"
+    },
+    {
+     "cause": {
+      "entity": "indirect consumer effects",
+      "entity_type": "environmental_process",
+      "attribute": null,
+      "change": "occurred"
+     },
+     "predicate": "enables",
+     "effect": {
+      "entity": "non-target species",
+      "entity_type": "composite_variable",
+      "attribute": "establishment",
+      "change": "increased"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "potentially",
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "claims": [
+    {
+     "cause": {
+      "entity": "rodents",
+      "entity_type": "composite_variable",
+      "attribute": null,
+      "change": "present"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "tallgrass prairie",
+      "entity_type": "composite_variable",
+      "attribute": "restoration success",
+      "change": "decreased"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "suggest; may",
+     "amount": null,
+     "levels": [],
+     "condition": "in our region",
+     "compared_to": null,
+     "source": "this_study"
+    },
+    {
+     "cause": {
+      "entity": "granivory",
+      "entity_type": "environmental_process",
+      "attribute": null,
+      "change": "occurred"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "planted species",
+      "entity_type": "composite_variable",
+      "attribute": "recruitment",
+      "change": "decreased"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "likely",
+     "amount": null,
+     "levels": [],
+     "condition": "for some planted species, in the future",
+     "compared_to": null,
+     "source": "this_study"
+    }
+   ]
+  }
+ ]
+}

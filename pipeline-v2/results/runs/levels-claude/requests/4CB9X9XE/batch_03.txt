@@ -1,0 +1,25 @@
+Extract claims from the lines marked Sentence only; Before is context.
+
+[1] Section: Introduction
+Before: On one hand, these changes underlie the need for grassland restoration in many regions; on the other they create substantial challenges for defining and achieving restoration targets.
+Sentence: Of particular note has been the occurrence of so-called 'rodent-plagues' on plant diversity, where small mammal granivory and herbivory drives lost diversity and function including in restored sites (doc:fadd5cd80e; doc:4bd8199fe8; doc:7189a9ebd2; doc:5398b310e8; doc:3c8c83f624; doc:09e68e6215; MacDougall, doc:14fb07f858; doc:2ac030c6f2; doc:3636c680dd).
+
+[2] Section: Introduction
+Before: Of particular note has been the occurrence of so-called 'rodent-plagues' on plant diversity, where small mammal granivory and herbivory drives lost diversity and function including in restored sites (doc:fadd5cd80e; doc:4bd8199fe8; doc:7189a9ebd2; doc:5398b310e8; doc:3c8c83f624; doc:09e68e6215; MacDougall, doc:14fb07f858; doc:2ac030c6f2; doc:3636c680dd).
+Sentence: These events can unfold in a range of ways depending on the palatability preferences of consumers and whether predation is frequency-dependent, but have been difficult to test due to uncertainties regarding consumer diets.
+
+[3] Section: Introduction
+Before: These events can unfold in a range of ways depending on the palatability preferences of consumers and whether predation is frequency-dependent, but have been difficult to test due to uncertainties regarding consumer diets.
+Sentence: An increase in the frequency of unpalatable invasive plants, for example, can intensify consumer pressure on more palatable native species (doc:815b94237d), while increases in palatable invasive plants can escalate consumption of rarer native flora because consumers are 'subsidized' and become more abundant (Polis, doc:02f9df859f; Orrock, doc:5a366c09df).
+
+[4] Section: Introduction
+Before: An increase in the frequency of unpalatable invasive plants, for example, can intensify consumer pressure on more palatable native species (doc:815b94237d), while increases in palatable invasive plants can escalate consumption of rarer native flora because consumers are 'subsidized' and become more abundant (Polis, doc:02f9df859f; Orrock, doc:5a366c09df).
+Sentence: Alternatively, high abundance of palatable invasive flora may reduce predation of rarer native flora based simply on frequency (doc:e3644cb7db), while preferential feeding of consumers on palatable invasive plants could facilitate biotic resistance (Parker, doc:11312eb1d7).
+
+[5] Section: Introduction
+Before: The region is now dominated by settlement, oldfields, and agriculture, with <1% of prairie remaining and most of its species rare and at-risk; restoration of species-rich prairie has become one of the primary conservation tools although success can vary (e.g., doc:d134612cf1).
+Sentence: Rodents are known to significantly affect prairie diversity and function in this system (doc:7189a9ebd2), but impacts on largescale restorations are unknown especially whether rodents may facilitate success by consuming invaders or hamper it by targeting planted native species.
+
+[6] Section: Introduction
+Before: We examined whether the rodent diet may be associated more with seasonal variation in plant phenology (e.g. peak feeding during late summer seed production, as is the typical timing of seed set for native prairie plants of this system – doc:7b194ebe37), with changes in rodent densities (e.g., high densities in mid-summer typical for our region – Falls, doc:d3ef4b851a), or some interaction of the two.
+Sentence: We then explore the implications for restoring native plant diversity, in terms of impacts on non-targeted flora (i.e. the potential for rodent-based biotic resistance or acceptance) and for the planted native prairie plants that are currently regionally rare (e.g. the potential for increased rarity via rodent consumption, or potential protection via frequency-based rarity advantages).

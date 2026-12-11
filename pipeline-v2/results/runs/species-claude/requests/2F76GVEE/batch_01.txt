@@ -1,0 +1,37 @@
+Species named in this paper. When an entity is one of these species, write its full name as listed:
+- Salix pedicellaris (also written S. pedicellaris)
+- Polytrichum strictum (also written P. strictum)
+- Pohlia nutans (also written P. nutans)
+- Carex aquatilis (also written C. aquatilis)
+- Sphagnum angustifolium (also written S. angustifolium)
+- Lophozia ventricosa (also written L. ventricosa)
+- Carex canescens (also written C. canescens)
+- Eriophorum vaginatum (also written E. vaginatum)
+- Picea mariana
+- Oxycoccus microcarpus
+
+Extract claims from the lines marked Sentence only; Before is context.
+
+[1] Section: a b s t r a c t
+Before: (start of section)
+Sentence: Boreal peatlands represent globally important long term sinks of carbon; however, horticultural peat extraction disrupts this carbon sink function, converting these ecosystems to large sources of greenhouse gases.
+
+[2] Section: a b s t r a c t
+Before: Boreal peatlands represent globally important long term sinks of carbon; however, horticultural peat extraction disrupts this carbon sink function, converting these ecosystems to large sources of greenhouse gases.
+Sentence: Peatland restoration mitigates these emissions but to date no measurement of greenhouse gas exchange has been conducted on restored peatlands in western Canada, a region where continental climate could impact restoration success.
+
+[3] Section: a b s t r a c t
+Before: We measured CO2 and CH4 fluxes during the growing season in a restored, cutover peatland in northern Alberta (Boreal Plain Ecozone) and compared these to fluxes measured on a neighboring unrestored area.
+Sentence: Restoration resulted in a shiftin mean growing season fluxes from 378 g CO2 C and −0.2 g CH4 C at the unrestored site to −30 g CO2 C and 3.7 g CH4 C at the restored site, where positive values indicate flux of carbon from the peatland to the atmosphere.
+
+[4] Section: a b s t r a c t
+Before: Restoration resulted in a shiftin mean growing season fluxes from 378 g CO2 C and −0.2 g CH4 C at the unrestored site to −30 g CO2 C and 3.7 g CH4 C at the restored site, where positive values indicate flux of carbon from the peatland to the atmosphere.
+Sentence: Carbon dioxide exchange was correlated to vascular vegetation cover that varied depending on local water table position.
+
+[5] Section: a b s t r a c t
+Before: Carbon dioxide exchange was correlated to vascular vegetation cover that varied depending on local water table position.
+Sentence: Water table was also related to CH4 flux, with higher emissions from wet sites.
+
+[6] Section: a b s t r a c t
+Before: Water table was also related to CH4 flux, with higher emissions from wet sites.
+Sentence: Restoration activities should avoid creating very dry microsites where greenhouse gas emissions will remain high, while very wet sites may accumulate carbon as CO2 but will likely create areas of high CH4 flux.

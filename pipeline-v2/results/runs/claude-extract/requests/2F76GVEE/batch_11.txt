@@ -1,0 +1,25 @@
+Extract claims from the lines marked Sentence only; Before is context.
+
+[1] Section: 5. Discussion
+Before: This has been reported elsewhere, with E. vaginatum often playing an important role in initial high rates of CO2 uptake following restoration (e.g. doc:bee0331822).
+Sentence: Yli-Petäys et al. (doc:3017e15c97) even suggest that reduced rates of CO2 uptake several decades following restoration are partially linked to reduction in vascular plant cover.
+
+[2] Section: 5. Discussion
+Before: Yli-Petäys et al. (doc:3017e15c97) even suggest that reduced rates of CO2 uptake several decades following restoration are partially linked to reduction in vascular plant cover.
+Sentence: Thus, while a return to long-term ecohydrological function of restored peatlands, particularly bogs, likely requires successful moss establishment, vascular plants clearly play an important role in post-restoration carbon sequestration.
+
+[3] Section: 5. Discussion
+Before: However, Bauer et al. (doc:98847b518e) actually report greater rates of peat accumulation for rich fen areas compared to Sphagnum dominated areas in a peatland complex of the Western Boreal Plain.
+Sentence: While these differences were likely hydrologically driven as Sphagnum dominated areas tend to have deeper water tables than rich fens in this region, results do indicate that fen-type vegetation can result in relatively rapid accumulation of peat with large herbaceous contribution.
+
+[4] Section: 5. Discussion
+Before: Evaluating the importance of mosses for long term rates of peat accumulation will require both year round monitoring of carbon fluxes and monitoring of restored sites for longer periods post-restoration.
+Sentence: Graminoid cover accounted for a large proportion of total plant cover and was correlated to water table position, and this was likely an important driver for the relationship between water table and CO2 exchange (Fig. 3).
+
+[5] Section: 5. Discussion
+Before: Graminoid cover accounted for a large proportion of total plant cover and was correlated to water table position, and this was likely an important driver for the relationship between water table and CO2 exchange (Fig. 3).
+Sentence: However, Chimner and Cooper (doc:22cc363475) report water table control on graminoid net primary productivity in a mountain fen suggesting that shallow water table is also likely to result in higher GEP once plants are established.
+
+[6] Section: 5. Discussion
+Before: However, Chimner and Cooper (doc:22cc363475) report water table control on graminoid net primary productivity in a mountain fen suggesting that shallow water table is also likely to result in higher GEP once plants are established.
+Sentence: Water table also largely controls CH4 flux (this study, doc:4187681cc5) and thus, while wet restored sites were larger seasonal sinks for CO2, they were also much larger sources of CH4.

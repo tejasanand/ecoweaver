@@ -1,0 +1,264 @@
+{
+ "results": [
+  {
+   "n": 1,
+   "claims": [
+    {
+     "cause": {
+      "entity": "restoration",
+      "entity_type": "management_intervention",
+      "attribute": null,
+      "change": "occurred"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "CO2 and CH4",
+      "entity_type": "environmental_variable",
+      "attribute": "GWP",
+      "change": "decreased"
+     },
+     "negated": false,
+     "causal_language": "direct_causal",
+     "hedge": null,
+     "amount": null,
+     "levels": [],
+     "condition": "at both dry and wet restored plots",
+     "compared_to": null,
+     "source": "this_study"
+    },
+    {
+     "cause": {
+      "entity": "CO2",
+      "entity_type": "environmental_variable",
+      "attribute": "emissions",
+      "change": "increased"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "plots",
+      "entity_type": "environmental_variable",
+      "attribute": "GHG sources",
+      "change": "present"
+     },
+     "negated": false,
+     "causal_language": "direct_causal",
+     "hedge": null,
+     "amount": "continued high",
+     "levels": [],
+     "condition": "very dry plots",
+     "compared_to": null,
+     "source": "this_study"
+    },
+    {
+     "cause": {
+      "entity": "CH4",
+      "entity_type": "environmental_variable",
+      "attribute": "efflux",
+      "change": "increased"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "plots",
+      "entity_type": "environmental_variable",
+      "attribute": "GHG sources",
+      "change": "present"
+     },
+     "negated": false,
+     "causal_language": "direct_causal",
+     "hedge": null,
+     "amount": "high",
+     "levels": [],
+     "condition": "very wet plots",
+     "compared_to": null,
+     "source": "this_study"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "claims": [
+    {
+     "cause": {
+      "entity": "nitrous oxide",
+      "entity_type": "environmental_variable",
+      "attribute": "fluxes",
+      "change": null
+     },
+     "predicate": "contributes_to",
+     "effect": {
+      "entity": "peatland",
+      "entity_type": "environmental_variable",
+      "attribute": "total GHG balance",
+      "change": null
+     },
+     "negated": false,
+     "causal_language": "direct_causal",
+     "hedge": null,
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "background"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "claims": [
+    {
+     "cause": {
+      "entity": "drainage",
+      "entity_type": "management_intervention",
+      "attribute": null,
+      "change": "occurred"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "N2O",
+      "entity_type": "environmental_variable",
+      "attribute": "emissions",
+      "change": "increased"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "tends to",
+     "amount": null,
+     "levels": [],
+     "condition": "northern peatlands",
+     "compared_to": "undisturbed northern peatlands",
+     "source": "cited_work"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "claims": [
+    {
+     "cause": {
+      "entity": "N2O",
+      "entity_type": "environmental_variable",
+      "attribute": "fluxes",
+      "change": null
+     },
+     "predicate": "contributes_to",
+     "effect": {
+      "entity": "GWP",
+      "entity_type": "environmental_variable",
+      "attribute": null,
+      "change": "increased"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "would",
+     "amount": "18–27 g CO2-e m−2 yr−1",
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "claims": [
+    {
+     "cause": {
+      "entity": "vascular plants",
+      "entity_type": "composite_variable",
+      "attribute": null,
+      "change": "present"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "N2O",
+      "entity_type": "environmental_variable",
+      "attribute": "flux",
+      "change": "decreased"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "suggests, possibly",
+     "amount": null,
+     "levels": [],
+     "condition": "restored cutover bog in Finland",
+     "compared_to": null,
+     "source": "cited_work"
+    },
+    {
+     "cause": {
+      "entity": "vegetation",
+      "entity_type": "composite_variable",
+      "attribute": "establishment",
+      "change": "occurred"
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "N2O",
+      "entity_type": "environmental_variable",
+      "attribute": "flux",
+      "change": "decreased"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "suggesting, would",
+     "amount": null,
+     "levels": [],
+     "condition": "following restoration",
+     "compared_to": null,
+     "source": "this_study"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "claims": [
+    {
+     "cause": {
+      "entity": "soil",
+      "entity_type": "environmental_variable",
+      "attribute": "C/N ratio",
+      "change": null
+     },
+     "predicate": "associated_with",
+     "effect": {
+      "entity": "N2O",
+      "entity_type": "environmental_variable",
+      "attribute": "emission",
+      "change": null
+     },
+     "negated": false,
+     "causal_language": "associational",
+     "hedge": null,
+     "amount": null,
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "cited_work"
+    },
+    {
+     "cause": {
+      "entity": "soil",
+      "entity_type": "environmental_variable",
+      "attribute": "C/N ratio",
+      "change": "decreased"
+     },
+     "predicate": "associated_with",
+     "effect": {
+      "entity": "N2O",
+      "entity_type": "environmental_variable",
+      "attribute": "emission",
+      "change": "decreased"
+     },
+     "negated": false,
+     "causal_language": "associational",
+     "hedge": null,
+     "amount": "below a ratio of 25",
+     "levels": [],
+     "condition": null,
+     "compared_to": null,
+     "source": "cited_work"
+    }
+   ]
+  }
+ ]
+}

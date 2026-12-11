@@ -1,0 +1,25 @@
+Extract claims from the lines marked Sentence only; Before is context.
+
+[1] Section: Introduction
+Before: This term refers to species that prevent excess loss of nutrients in spring, following decomposition (doc:2502153ff0; doc:7390421b80; doc:ff2a28bb5f; doc:f82ed2b5dc; doc:b219b7af68; doc:dc39e766f5; doc:ef1752c203).
+Sentence: The loss of the spring ephemerals from fragmentation and concomitant invasion by competitive exotic species can mean that the nutrients are exploited by invasives and/or the nutrient cycle changes in a manner detrimental to the forest ecosystem (see doc:9cb232681c; doc:2fa064bb16; doc:1526e101b7; doc:340896c32b, for general discussion).
+
+[2] Section: Introduction
+Before: ^<sup>1 Department of Environment and Resource Studies, University of Waterloo, Waterloo, Ontario N2L 3G1, Canada.
+Sentence: When an exotic species like A. petiolata invades and dominates, it tends to alter the microclimate to its own benefit.
+
+[3] Section: Introduction
+Before: When an exotic species like A. petiolata invades and dominates, it tends to alter the microclimate to its own benefit.
+Sentence: Directly, A. petiolata changes the mycorrhizal community and perhaps the gross chemistry of soil via allelopathy (doc:80b340d70d; doc:bcca1c7a2d; doc:406827e12e).
+
+[4] Section: Introduction
+Before: Directly, A. petiolata changes the mycorrhizal community and perhaps the gross chemistry of soil via allelopathy (doc:80b340d70d; doc:bcca1c7a2d; doc:406827e12e).
+Sentence: Alliaria petiolata outcompetes herbs, shrubs, and trees, mainly at juvenile stages (doc:bcca1c7a2d), such that the forest edge becomes devoid of natives that used to regenerate a more complex and shaded structure.
+
+[5] Section: Introduction
+Before: Alliaria petiolata outcompetes herbs, shrubs, and trees, mainly at juvenile stages (doc:bcca1c7a2d), such that the forest edge becomes devoid of natives that used to regenerate a more complex and shaded structure.
+Sentence: The open edges that A. petiolata colonize and then exacerbate leave the forests more vulnerable to windthrow and to more permanent changes in temperature, humidity, and light that promote further invasion of exotics and retreat of natives adapted to forest environments.
+
+[6] Section: Introduction
+Before: It reproduces asexually via rhizomes and sexually via autogamy and facultative xenogamy, with "solitary bee" (Andrena L.) species as an agent for pollination (doc:a9c2f970c1).
+Sentence: Seeds are dispersed, and helped to germinate, by ants (doc:25877e78b6; doc:75f1fda17b; doc:bbcb9d6f0b; doc:f704e4aec3; doc:3575c2117e; doc:b31c3386e0; doc:1856c6751f; doc:384b9f3a51).

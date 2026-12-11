@@ -1,0 +1,207 @@
+{
+ "results": [
+  {
+   "n": 1,
+   "claims": []
+  },
+  {
+   "n": 2,
+   "claims": []
+  },
+  {
+   "n": 3,
+   "claims": []
+  },
+  {
+   "n": 4,
+   "claims": [
+    {
+     "cause": {
+      "entity": "water table",
+      "entity_type": "environmental_variable",
+      "attribute": "position",
+      "change": null
+     },
+     "predicate": "causes",
+     "effect": {
+      "entity": "CH4",
+      "entity_type": "environmental_variable",
+      "attribute": "flux",
+      "change": "increased"
+     },
+     "negated": false,
+     "causal_language": "uncertain_causal",
+     "hedge": "suggested",
+     "amount": "shallower than 20 cm below the surface",
+     "condition": null,
+     "compared_to": null,
+     "source": "cited_work"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "claims": [
+    {
+     "cause": {
+      "entity": "soil",
+      "entity_type": "environmental_variable",
+      "attribute": "temperature",
+      "change": null
+     },
+     "predicate": "associated_with",
+     "effect": {
+      "entity": "CH4",
+      "entity_type": "environmental_variable",
+      "attribute": "flux",
+      "change": "unchanged"
+     },
+     "negated": true,
+     "causal_language": "no_relationship",
+     "hedge": null,
+     "amount": null,
+     "condition": "at the majority of plots",
+     "compared_to": null,
+     "source": "this_study"
+    },
+    {
+     "cause": {
+      "entity": "water table",
+      "entity_type": "environmental_variable",
+      "attribute": "position",
+      "change": null
+     },
+     "predicate": "associated_with",
+     "effect": {
+      "entity": "CH4",
+      "entity_type": "environmental_variable",
+      "attribute": "flux",
+      "change": "unchanged"
+     },
+     "negated": true,
+     "causal_language": "no_relationship",
+     "hedge": null,
+     "amount": null,
+     "condition": "at the majority of plots",
+     "compared_to": null,
+     "source": "this_study"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "claims": [
+    {
+     "cause": {
+      "entity": "water table",
+      "entity_type": "environmental_variable",
+      "attribute": "position",
+      "change": "increased"
+     },
+     "predicate": "associated_with",
+     "effect": {
+      "entity": "graminoids",
+      "entity_type": "composite_variable",
+      "attribute": "cover",
+      "change": "increased"
+     },
+     "negated": false,
+     "causal_language": "associational",
+     "hedge": null,
+     "amount": null,
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    },
+    {
+     "cause": {
+      "entity": "water table",
+      "entity_type": "environmental_variable",
+      "attribute": "position",
+      "change": null
+     },
+     "predicate": "associated_with",
+     "effect": {
+      "entity": "plants",
+      "entity_type": "composite_variable",
+      "attribute": "total cover",
+      "change": "unchanged"
+     },
+     "negated": true,
+     "causal_language": "no_relationship",
+     "hedge": null,
+     "amount": null,
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    },
+    {
+     "cause": {
+      "entity": "water table",
+      "entity_type": "environmental_variable",
+      "attribute": "position",
+      "change": null
+     },
+     "predicate": "associated_with",
+     "effect": {
+      "entity": "vascular plants",
+      "entity_type": "composite_variable",
+      "attribute": "total cover",
+      "change": "unchanged"
+     },
+     "negated": true,
+     "causal_language": "no_relationship",
+     "hedge": null,
+     "amount": null,
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    },
+    {
+     "cause": {
+      "entity": "water table",
+      "entity_type": "environmental_variable",
+      "attribute": "position",
+      "change": null
+     },
+     "predicate": "associated_with",
+     "effect": {
+      "entity": "moss",
+      "entity_type": "composite_variable",
+      "attribute": "cover",
+      "change": "unchanged"
+     },
+     "negated": true,
+     "causal_language": "no_relationship",
+     "hedge": null,
+     "amount": null,
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    },
+    {
+     "cause": {
+      "entity": "water table",
+      "entity_type": "environmental_variable",
+      "attribute": "position",
+      "change": null
+     },
+     "predicate": "associated_with",
+     "effect": {
+      "entity": "shrubs",
+      "entity_type": "composite_variable",
+      "attribute": "cover",
+      "change": "unchanged"
+     },
+     "negated": true,
+     "causal_language": "no_relationship",
+     "hedge": null,
+     "amount": null,
+     "condition": null,
+     "compared_to": null,
+     "source": "this_study"
+    }
+   ]
+  }
+ ]
+}
